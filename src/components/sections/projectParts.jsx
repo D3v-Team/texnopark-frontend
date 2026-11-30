@@ -7,7 +7,13 @@ import { CONTEST_INFO, PROJECT_CATS } from '../../data/projects2026';
 
 export const projectHref = (p) => `/yonalishlar/tanlovlar/loyiha/${p.n}`;
 export const catOf = (id) => PROJECT_CATS.find((c) => c.id === id);
-export const fmt = (n, lang) => (n == null ? '—' : Number(n).toLocaleString(lang === 'ru' ? 'ru-RU' : 'uz-UZ', { maximumFractionDigits: 1 }).replace(/,/g, ' '));
+/** 7345.7 → "7 345.7" (ru: "7 345,7"); kasr 1 xonagacha. Brauzer locale'iga bog'liq emas. */
+export const fmt = (n, lang) => {
+  if (n == null || Number.isNaN(Number(n))) return '—';
+  const [int, dec] = Number(n).toFixed(1).replace(/\.0$/, '').split('.');
+  const grouped = int.replace(/\B(?=(\d{3})+(?!\d))/g, ' ');
+  return dec ? `${grouped}${lang === 'ru' ? ',' : '.'}${dec}` : grouped;
+};
 export const MLN = L('млн сўм', 'млн сум');
 export const QUARTERS = [L('Январ–март', 'Январь–март'), L('Апрел–июн', 'Апрель–июнь'), L('Июл–сентябр', 'Июль–сентябрь'), L('Октябр–декабр', 'Октябрь–декабрь')];
 export const SMETA_KEYS = [

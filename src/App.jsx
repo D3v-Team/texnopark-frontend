@@ -19,6 +19,7 @@ const InnoX = lazy(() => import('./pages/InnoX'));
 const StartupProject = lazy(() => import('./pages/StartupProject'));
 const InnovationProject = lazy(() => import('./pages/InnovationProject'));
 const Resident = lazy(() => import('./pages/Resident'));
+const InnoxProject = lazy(() => import('./pages/InnoxProject'));
 const AdminApp = lazy(() => import('./admin/AdminApp'));
 
 function AdminFallback() {
@@ -69,6 +70,7 @@ function AppRoutes() {
           <Route path="yonalishlar/tadbirkorlar/rezident/:stir" element={<Resident />} />
           <Route path="malumotlar-banki" element={<Navigate to="/yonalishlar#taqvim" replace />} />
           <Route path="innox" element={<InnoX />} />
+          <Route path="innox/loyiha/:n" element={<InnoxProject />} />
           <Route path="*" element={<NotFound />} />
         </Route>
       </Routes>

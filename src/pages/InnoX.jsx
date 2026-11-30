@@ -8,6 +8,7 @@ import { Icon } from '../lib/icons';
 import Seo from '../components/Seo';
 import { SEO } from '../seo/pages';
 import InnoxForm from '../components/forms/InnoxForm';
+import InnoxSeason from '../components/sections/InnoxSeason';
 import MediaGallery, { Lightbox } from '../components/sections/MediaGallery';
 import { Funnel, WeekStrip } from '../components/sections/directionParts';
 import { sectorOf } from '../components/sections/shared';
@@ -449,6 +450,7 @@ export default function InnoX() {
       <Benefits />
       <Labs />
       <Startups />
+      <InnoxSeason />
 
       <section className="section">
         <div className="container">

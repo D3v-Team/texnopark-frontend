@@ -62,7 +62,7 @@ export function toLatin(input) {
 
 /**
  * O'zbek lotin → kirill (asl matni lotinda bo'lgan ma'lumotlar uchun, masalan loyiha pasportlari).
- * Inglizcha so'zlar (c/w harfli) va qisqartmalar (IT, MVP, B2B) o'zgarishsiz qoladi.
+ * Inglizcha so'zlar (c/w harfli), qisqartmalar (IT, MVP, B2B) va brend nomlari (InnoX, BioDeposit) o'zgarishsiz qoladi.
  */
 const L2C = {
   a: 'а', b: 'б', d: 'д', f: 'ф', g: 'г', h: 'ҳ', i: 'и', j: 'ж', k: 'к', l: 'л', m: 'м', n: 'н', o: 'о',
@@ -71,7 +71,7 @@ const L2C = {
 const cacheC = new Map();
 
 function wordToCyr(w) {
-  if (/[wW0-9]|[cC](?![hH])/.test(w) || /^[A-Z]{2,4}$/.test(w)) return w;
+  if (/[wW0-9]|[cC](?![hH])/.test(w) || /^[A-Z]{2,4}$/.test(w) || /[a-z][A-Z]/.test(w)) return w;
   const caps = w.length > 1 && w === w.toUpperCase();
   const lw = w.toLowerCase();
   let out = '';
@@ -126,7 +126,7 @@ export function toCyrillic(input) {
   const hit = cacheC.get(input);
   if (hit !== undefined) return hit;
   const s = input.replace(/[ʻ‘’ʼ`]/g, "'");
-  const out = s.replace(/[A-Za-z']+/g, (w) => wordToCyr(w));
+  const out = s.replace(/[A-Za-z0-9']+/g, (w) => wordToCyr(w));
   cacheC.set(input, out);
   return out;
 }

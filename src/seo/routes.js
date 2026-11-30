@@ -9,7 +9,8 @@ import { BUSINESS_FAQ, BUSINESS_FLOW, SOLUTIONS } from '../data/business';
 import { CHALLENGES } from '../data/challenges';
 import { ROOMS } from '../data/rooms';
 import { INNOX_FAQ, INNOX_STAGES } from '../data/innox';
-import { SEO, directionSeo, innovationProjectSeo, residentSeo, startupProjectSeo } from './pages';
+import { INNOX_SEASON, SEASON_PROJECTS, seasonCatOf } from '../data/innoxSeason1';
+import { SEO, directionSeo, innovationProjectSeo, innoxProjectSeo, residentSeo, startupProjectSeo } from './pages';
 
 /**
  * Saytning barcha indekslanadigan sahifalari ro'yxati — FAQAT build skripti (scripts/prerender.mjs) uchun.
@@ -115,6 +116,7 @@ function staticPages() {
         lead: SEO.innox.description,
         blocks: [
           { h2: L('Дастур босқичлари', 'Этапы программы'), list: INNOX_STAGES.map((s) => item(L(`${s.title.uz} — ${s.when.uz}`, `${s.title.ru} — ${s.when.ru}`), null, s.text)) },
+          { h2: INNOX_SEASON.title, list: SEASON_PROJECTS.map((p) => item(p.title, `/innox/loyiha/${p.n}`, p.author ? { lat: p.author } : p.org)) },
           faqBlock(FAQ_H2, INNOX_FAQ),
         ],
       },
@@ -201,7 +203,33 @@ function residentPages() {
   });
 }
 
-export const ROUTES = [...staticPages(), ...directionPages(), ...startupPages(), ...innovationPages(), ...residentPages()];
+function innoxSeasonPages() {
+  return SEASON_PROJECTS.map((p) => {
+    const cat = seasonCatOf(p.cat);
+    const facts = [
+      p.team?.length > 1
+        ? item({ lat: `Jamoa: ${p.team.join(', ')}`, ru: `Команда: ${p.team.join(', ')}` })
+        : p.author && item({ lat: `Loyiha muallifi: ${p.author}`, ru: `Автор проекта: ${p.author}` }),
+      p.org && item({ lat: `Tashkilot: ${p.org.lat}`, ru: `Организация: ${p.org.lat}` }),
+      cat && item(L(`Йўналиш: ${cat.label.uz}`, `Направление: ${cat.label.ru}`)),
+      p.funding && item(L(`Сўралган маблағ: ${p.funding} ${MLN.uz}`, `Запрашиваемая сумма: ${p.funding} ${MLN.ru}`)),
+      ...(p.facts || []).map((f) => item(f.k, null, f.v)),
+    ].filter(Boolean);
+    return {
+      seo: innoxProjectSeo(p),
+      priority: 0.6,
+      body: {
+        lead: p.goal,
+        blocks: [
+          { h2: L('Лойиҳа ҳақида', 'О проекте'), list: facts },
+          { h2: L('Кутилаётган натижалар', 'Ожидаемые результаты'), list: p.results.map((r) => item(r)) },
+        ],
+      },
+    };
+  });
+}
+
+export const ROUTES = [...staticPages(), ...directionPages(), ...startupPages(), ...innovationPages(), ...residentPages(), ...innoxSeasonPages()];
 
 /** Statik sahifa tepasidagi va pastidagi havolalar */
 export const SHELL = {

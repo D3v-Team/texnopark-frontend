@@ -166,6 +166,24 @@ export const innovationProjectSeo = (p) => {
   };
 };
 
+/** /innox/loyiha/:n — 2026 yil InnoX 1-mavsum loyihasi */
+export const innoxProjectSeo = (p) => {
+  const path = `/innox/loyiha/${p.n}`;
+  const who = p.author ? `${p.author}. ` : '';
+  return {
+    path,
+    title: {
+      lat: `${p.title.lat} — InnoX 1-mavsum | Guliston texnoparki`,
+      cyr: p.title.cyr && `${p.title.cyr} — InnoX 1-мавсум | Гулистон технопарки`,
+      ru: `${p.title.ru} — InnoX, 1-й сезон | Технопарк Гулистан`,
+    },
+    description: { lat: `InnoX 2026, 1-mavsum loyihasi. ${who}${p.goal.lat}`, ru: `Проект 1-го сезона InnoX 2026. ${who}${p.goal.lat}` },
+    h1: p.title,
+    type: 'article',
+    crumbs: [{ name: 'InnoX', path: '/innox' }, { name: p.title, path }],
+  };
+};
+
 /** /yonalishlar/tadbirkorlar/rezident/:stir — rezident korxona */
 export const residentSeo = (r, { title, sector, region }) => {
   const path = `/yonalishlar/tadbirkorlar/rezident/${r.stir}`;

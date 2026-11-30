@@ -72,9 +72,9 @@ export function translate(value, lang) {
   if (value == null) return '';
   if (typeof value === 'string' || typeof value === 'number') return value;
   if (Array.isArray(value)) return value.map((v) => translate(v, lang));
-  // Asl matni lotinda bo'lgan qiymatlar: { lat, ru? }
+  // Asl matni lotinda bo'lgan qiymatlar: { lat, ru?, cyr? } — cyr bo'lmasa lotindan avtomatik
   if (typeof value === 'object' && 'lat' in value) {
-    if (lang === 'cyr') return toCyrillic(value.lat);
+    if (lang === 'cyr') return value.cyr ?? toCyrillic(value.lat);
     if (lang === 'ru') return value.ru ?? value.lat;
     return value.lat;
   }
