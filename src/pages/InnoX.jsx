@@ -455,11 +455,12 @@ export default function InnoX() {
       <StartupProjects
         items={SEASON1_PARTICIPANTS}
         id="mavsum"
+        tableOnly
         eyebrow={L('InnoX · 2026 · 1-мавсум', 'InnoX · 2026 · 1-й сезон')}
         title={INNOX_SEASON.title}
         text={L(
-          `InnoX 1-мавсумида шакллантирилиб, «Bo‘lajak olim» танловига топширилган ${SEASON1_PARTICIPANTS.length} та лойиҳа: мақсад, кутилаётган натижалар, смета ва паспорт. Карточкани босинг — лойиҳа паспорти очилади.`,
-          `${SEASON1_PARTICIPANTS.length} проектов, сформированных в 1-м сезоне InnoX и поданных на конкурс «Bo‘lajak olim»: цель, ожидаемые результаты, смета и паспорт. Нажмите на карточку — откроется паспорт проекта.`
+          `InnoX 1-мавсумида шакллантирилиб, «Bo‘lajak olim» танловига топширилган ${SEASON1_PARTICIPANTS.length} та лойиҳа. Қаторни босинг — лойиҳа паспорти очилади.`,
+          `${SEASON1_PARTICIPANTS.length} проектов, сформированных в 1-м сезоне InnoX и поданных на конкурс «Bo‘lajak olim». Нажмите на строку — откроется паспорт проекта.`
         )}
       />
 

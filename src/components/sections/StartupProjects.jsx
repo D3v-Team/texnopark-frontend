@@ -105,7 +105,8 @@ function SubmissionTable({ items }) {
   const navigate = useNavigate();
   const { t, lang } = useLang();
   const rows = items;
-  const contestName = (p) => (p.contest ? `«${p.contest.name}»` : p.source === 'innox' ? '«InnoX»' : '—');
+  // Barcha qatorlarda tanlov — «Bo‘lajak olim»; sana va raqam faqat ariza ma'lumoti bor loyihalarda
+  const contestName = (p) => `«${p.contest?.name || CONTEST_INFO.name}»`;
   return (
     <div className="overflow-hidden rounded-3xl border border-white/[0.08]">
       <div className="no-scrollbar overflow-x-auto" data-lenis-prevent>
@@ -145,8 +146,9 @@ function SubmissionTable({ items }) {
  * 2026 yil startap loyihalari ro'yxati (kartochkalar + topshirilganlar jadvali).
  *   02 (Tanlovlar) — barcha 46 ta loyiha;  03 (InnoX) — «Bo‘lajak olim»ga topshirilgan 19 ta (InnoX 1-mavsum).
  * `items` — ko'rsatiladigan loyihalar; `id`, `eyebrow`, `title`, `text` — bo'lim sarlavhasi.
+ * `tableOnly` — faqat sarlavha va ro'yxat jadvali (03-sahifa uchun: kartochkalar, filtr va statistikasiz).
  */
-export default function StartupProjects({ items = ALL_STARTUPS, id = 'loyihalar', eyebrow, title, text }) {
+export default function StartupProjects({ items = ALL_STARTUPS, id = 'loyihalar', eyebrow, title, text, tableOnly = false }) {
   const { t, lang } = useLang();
   const [params] = useSearchParams();
   const [source, setSource] = useState('all');
@@ -170,6 +172,21 @@ export default function StartupProjects({ items = ALL_STARTUPS, id = 'loyihalar'
   };
 
   if (legacy) return <Navigate to={projectHref(legacy)} replace />;
+
+  if (tableOnly) {
+    return (
+      <section id={id} className="section scroll-mt-24">
+        <div className="container">
+          <SectionHead eyebrow={eyebrow} title={title} text={text} />
+          <Reveal delay={0.1}>
+            <div className="mt-10">
+              <SubmissionTable items={items} />
+            </div>
+          </Reveal>
+        </div>
+      </section>
+    );
+  }
 
   return (
     <section id={id} className="section scroll-mt-24">
@@ -262,8 +279,8 @@ export default function StartupProjects({ items = ALL_STARTUPS, id = 'loyihalar'
             text={
               items.some((p) => p.source === 'innox')
                 ? L(
-                    `Рўйхатда ${items.length} та лойиҳа: ${items.filter((p) => p.contest).length} таси «Bo‘lajak olim» танловига топширилган, ${items.filter((p) => p.source === 'innox').length} таси — InnoX 1-мавсум лойиҳалари. Қаторни босинг — лойиҳа паспорти очилади.`,
-                    `В списке ${items.length} проектов: ${items.filter((p) => p.contest).length} поданы на конкурс «Bo‘lajak olim», ${items.filter((p) => p.source === 'innox').length} — проекты 1-го сезона InnoX. Нажмите на строку — откроется паспорт проекта.`
+                    `«Bo‘lajak olim» танлови: рўйхатда ${items.length} та лойиҳа. Қаторни босинг — лойиҳа паспорти очилади.`,
+                    `Конкурс «Bo‘lajak olim»: в списке ${items.length} проектов. Нажмите на строку — откроется паспорт проекта.`
                   )
                 : L(
                     `«Bo‘lajak olim» танловига ${items.filter((p) => p.contest).length} та лойиҳа топширилди. Қаторни босинг — лойиҳа паспорти очилади.`,
