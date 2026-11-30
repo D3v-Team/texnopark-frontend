@@ -21,11 +21,6 @@ export function Logo({ compact = false }) {
           <span className="block whitespace-nowrap font-display text-[12px] font-semibold uppercase tracking-wide text-white">{t(SITE.shortName)}</span>
           <span className="block whitespace-nowrap text-[11px] text-slate-400">{t(SITE.region)}</span>
           <span className="block whitespace-nowrap text-[11px] text-slate-400">{t(SITE.slogan)}</span>
-          {/* this is spab tag */}
-          <span>
-            TAG:{t(SITE.tag)}
-          </span>
-
         </span>
       )}
     </Link>

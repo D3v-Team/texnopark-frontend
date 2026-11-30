@@ -5,6 +5,7 @@ import { L, useLang } from '../i18n/LangContext';
 import { Badge, Button, Reveal, SectionHead, cx } from '../components/ui';
 import { Icon } from '../lib/icons';
 import Seo from '../components/Seo';
+import { innovationProjectSeo } from '../seo/pages';
 import { InnoCard, MLN, MoneyTile, districtOfInno, innoHref, nf, sectorOfInno } from '../components/sections/innoParts';
 import { INNO_PROJECTS, INNO_SOURCE, INNO_STATUS, INNO_TOTALS, INNO_TYPES } from '../data/innovationProjects';
 
@@ -31,7 +32,7 @@ export default function InnovationProject() {
 
   return (
     <>
-      <Seo title={{ uz: `${p.title.uz} — Гулистон ёшлар технопарки`, ru: `${p.title.uz} — Гулистанский молодёжный технопарк` }} description={p.note} />
+      <Seo {...innovationProjectSeo(p)} />
 
       {/* HERO */}
       <section className="relative overflow-hidden pb-12 pt-28 sm:pt-36">

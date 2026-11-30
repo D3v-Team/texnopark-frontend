@@ -5,6 +5,7 @@ import { L, useLang } from '../i18n/LangContext';
 import { Badge, Button, Reveal, SectionHead, TiltCard, PageHero, cx } from '../components/ui';
 import { Icon, TelegramIcon } from '../lib/icons';
 import Seo from '../components/Seo';
+import { SEO } from '../seo/pages';
 import BusinessForm from '../components/forms/BusinessForm';
 import { CtaBand, FaqSection, districtOf, sectorOf } from '../components/sections/shared';
 import { BUSINESS_BENEFITS, BUSINESS_FAQ, BUSINESS_FLOW, CASES, SECTORS, SOLUTIONS } from '../data/business';
@@ -224,13 +225,7 @@ export default function Business() {
   const { t } = useLang();
   return (
     <>
-      <Seo
-        title={L('Бизнес учун — муаммоингизга инновацион ечим · Ёшлар технопарки', 'Для бизнеса — инновационное решение вашей задачи · Молодёжный технопарк')}
-        description={L(
-          'Корхона муаммосини юборинг: 3 иш кунида эксперт боғланади, 2–3 ҳафтада инновацион ечим таклифи. Бепул диагностика, махфийлик кафолати.',
-          'Отправьте задачу предприятия: эксперт свяжется за 3 рабочих дня, предложение — через 2–3 недели. Бесплатная диагностика и конфиденциальность.'
-        )}
-      />
+      <Seo {...SEO.biznes} faq={BUSINESS_FAQ} />
       <PageHero
         eyebrow={L('Тадбиркорлар ва корхоналар учун', 'Для предпринимателей и предприятий')}
         title={

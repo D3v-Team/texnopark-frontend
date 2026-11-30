@@ -7,6 +7,7 @@ import { Badge, Button, PageHero, Reveal, cx, useDate } from '../components/ui';
 import Modal from '../components/ui/Modal';
 import { Icon } from '../lib/icons';
 import Seo from '../components/Seo';
+import { SEO } from '../seo/pages';
 import { SolutionForm } from '../components/forms/SimpleForms';
 import { ChallengeCard, CtaBand, budgetOf, districtOf, sectorOf } from '../components/sections/shared';
 import { CHALLENGES, CHALLENGE_STATUS } from '../data/challenges';
@@ -140,10 +141,7 @@ export default function Challenges() {
 
   return (
     <>
-      <Seo
-        title={L('Муаммолар банки — корхоналар ечим кутмоқда · Гулистон ёшлар технопарки', 'Банк задач — предприятия ждут решений · Гулистанский молодёжный технопарк')}
-        description={L('Сирдарё вилояти корхоналарининг реал муаммолари. Стартаплар, олимлар ва муҳандислар учун ечим таклиф қилиш имконияти.', 'Реальные задачи предприятий Сырдарьинской области. Стартапы, учёные и инженеры могут предложить решение.')}
-      />
+      <Seo {...SEO.muammolar} />
       <PageHero
         eyebrow={L('Очиқ инновациялар', 'Открытые инновации')}
         title={

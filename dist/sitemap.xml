@@ -1,77 +1,2061 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://startap-texnopark.netlify.app/</loc><priority>1.0</priority></url>
-  <url><loc>https://startap-texnopark.netlify.app/biznes</loc><priority>0.9</priority></url>
-  <url><loc>https://startap-texnopark.netlify.app/muammolar</loc><priority>0.8</priority></url>
-  <url><loc>https://startap-texnopark.netlify.app/startaplar</loc><priority>0.8</priority></url>
-  <url><loc>https://startap-texnopark.netlify.app/infratuzilma</loc><priority>0.7</priority></url>
-  <url><loc>https://startap-texnopark.netlify.app/investorlar</loc><priority>0.7</priority></url>
-  <url><loc>https://startap-texnopark.netlify.app/haqida</loc><priority>0.6</priority></url>
-  <url><loc>https://startap-texnopark.netlify.app/yonalishlar</loc><priority>0.9</priority></url>
-  <url><loc>https://startap-texnopark.netlify.app/innox</loc><priority>0.9</priority></url>
-  <url><loc>https://startap-texnopark.netlify.app/yonalishlar/yoshlar-kuni</loc><priority>0.7</priority></url>
-  <url><loc>https://startap-texnopark.netlify.app/yonalishlar/tanlovlar</loc><priority>0.7</priority></url>
-  <url><loc>https://startap-texnopark.netlify.app/yonalishlar/innoweek</loc><priority>0.7</priority></url>
-  <url><loc>https://startap-texnopark.netlify.app/yonalishlar/ilm-fan</loc><priority>0.7</priority></url>
-  <url><loc>https://startap-texnopark.netlify.app/yonalishlar/tadbirkorlar</loc><priority>0.7</priority></url>
-  <url><loc>https://startap-texnopark.netlify.app/yonalishlar/tanlovlar/loyiha/1</loc><priority>0.6</priority></url>
-  <url><loc>https://startap-texnopark.netlify.app/yonalishlar/tanlovlar/loyiha/2</loc><priority>0.6</priority></url>
-  <url><loc>https://startap-texnopark.netlify.app/yonalishlar/tanlovlar/loyiha/3</loc><priority>0.6</priority></url>
-  <url><loc>https://startap-texnopark.netlify.app/yonalishlar/tanlovlar/loyiha/4</loc><priority>0.6</priority></url>
-  <url><loc>https://startap-texnopark.netlify.app/yonalishlar/tanlovlar/loyiha/5</loc><priority>0.6</priority></url>
-  <url><loc>https://startap-texnopark.netlify.app/yonalishlar/tanlovlar/loyiha/6</loc><priority>0.6</priority></url>
-  <url><loc>https://startap-texnopark.netlify.app/yonalishlar/tanlovlar/loyiha/7</loc><priority>0.6</priority></url>
-  <url><loc>https://startap-texnopark.netlify.app/yonalishlar/tanlovlar/loyiha/8</loc><priority>0.6</priority></url>
-  <url><loc>https://startap-texnopark.netlify.app/yonalishlar/tanlovlar/loyiha/9</loc><priority>0.6</priority></url>
-  <url><loc>https://startap-texnopark.netlify.app/yonalishlar/tanlovlar/loyiha/10</loc><priority>0.6</priority></url>
-  <url><loc>https://startap-texnopark.netlify.app/yonalishlar/tanlovlar/loyiha/11</loc><priority>0.6</priority></url>
-  <url><loc>https://startap-texnopark.netlify.app/yonalishlar/tanlovlar/loyiha/12</loc><priority>0.6</priority></url>
-  <url><loc>https://startap-texnopark.netlify.app/yonalishlar/tanlovlar/loyiha/13</loc><priority>0.6</priority></url>
-  <url><loc>https://startap-texnopark.netlify.app/yonalishlar/tanlovlar/loyiha/14</loc><priority>0.6</priority></url>
-  <url><loc>https://startap-texnopark.netlify.app/yonalishlar/tanlovlar/loyiha/15</loc><priority>0.6</priority></url>
-  <url><loc>https://startap-texnopark.netlify.app/yonalishlar/tanlovlar/loyiha/16</loc><priority>0.6</priority></url>
-  <url><loc>https://startap-texnopark.netlify.app/yonalishlar/tanlovlar/loyiha/17</loc><priority>0.6</priority></url>
-  <url><loc>https://startap-texnopark.netlify.app/yonalishlar/tanlovlar/loyiha/18</loc><priority>0.6</priority></url>
-  <url><loc>https://startap-texnopark.netlify.app/yonalishlar/tanlovlar/loyiha/19</loc><priority>0.6</priority></url>
-  <url><loc>https://startap-texnopark.netlify.app/yonalishlar/tanlovlar/loyiha/20</loc><priority>0.6</priority></url>
-  <url><loc>https://startap-texnopark.netlify.app/yonalishlar/ilm-fan/loyiha/1</loc><priority>0.6</priority></url>
-  <url><loc>https://startap-texnopark.netlify.app/yonalishlar/ilm-fan/loyiha/2</loc><priority>0.6</priority></url>
-  <url><loc>https://startap-texnopark.netlify.app/yonalishlar/ilm-fan/loyiha/3</loc><priority>0.6</priority></url>
-  <url><loc>https://startap-texnopark.netlify.app/yonalishlar/ilm-fan/loyiha/4</loc><priority>0.6</priority></url>
-  <url><loc>https://startap-texnopark.netlify.app/yonalishlar/ilm-fan/loyiha/5</loc><priority>0.6</priority></url>
-  <url><loc>https://startap-texnopark.netlify.app/yonalishlar/ilm-fan/loyiha/6</loc><priority>0.6</priority></url>
-  <url><loc>https://startap-texnopark.netlify.app/yonalishlar/ilm-fan/loyiha/7</loc><priority>0.6</priority></url>
-  <url><loc>https://startap-texnopark.netlify.app/yonalishlar/ilm-fan/loyiha/8</loc><priority>0.6</priority></url>
-  <url><loc>https://startap-texnopark.netlify.app/yonalishlar/ilm-fan/loyiha/9</loc><priority>0.6</priority></url>
-  <url><loc>https://startap-texnopark.netlify.app/yonalishlar/ilm-fan/loyiha/10</loc><priority>0.6</priority></url>
-  <url><loc>https://startap-texnopark.netlify.app/yonalishlar/ilm-fan/loyiha/11</loc><priority>0.6</priority></url>
-  <url><loc>https://startap-texnopark.netlify.app/yonalishlar/ilm-fan/loyiha/12</loc><priority>0.6</priority></url>
-  <url><loc>https://startap-texnopark.netlify.app/yonalishlar/ilm-fan/loyiha/13</loc><priority>0.6</priority></url>
-  <url><loc>https://startap-texnopark.netlify.app/yonalishlar/ilm-fan/loyiha/14</loc><priority>0.6</priority></url>
-  <url><loc>https://startap-texnopark.netlify.app/yonalishlar/ilm-fan/loyiha/15</loc><priority>0.6</priority></url>
-  <url><loc>https://startap-texnopark.netlify.app/yonalishlar/ilm-fan/loyiha/16</loc><priority>0.6</priority></url>
-  <url><loc>https://startap-texnopark.netlify.app/yonalishlar/ilm-fan/loyiha/17</loc><priority>0.6</priority></url>
-  <url><loc>https://startap-texnopark.netlify.app/yonalishlar/ilm-fan/loyiha/18</loc><priority>0.6</priority></url>
-  <url><loc>https://startap-texnopark.netlify.app/yonalishlar/ilm-fan/loyiha/19</loc><priority>0.6</priority></url>
-  <url><loc>https://startap-texnopark.netlify.app/yonalishlar/ilm-fan/loyiha/20</loc><priority>0.6</priority></url>
-  <url><loc>https://startap-texnopark.netlify.app/yonalishlar/ilm-fan/loyiha/21</loc><priority>0.6</priority></url>
-  <url><loc>https://startap-texnopark.netlify.app/yonalishlar/ilm-fan/loyiha/22</loc><priority>0.6</priority></url>
-  <url><loc>https://startap-texnopark.netlify.app/yonalishlar/ilm-fan/loyiha/23</loc><priority>0.6</priority></url>
-  <url><loc>https://startap-texnopark.netlify.app/yonalishlar/ilm-fan/loyiha/24</loc><priority>0.6</priority></url>
-  <url><loc>https://startap-texnopark.netlify.app/yonalishlar/ilm-fan/loyiha/25</loc><priority>0.6</priority></url>
-  <url><loc>https://startap-texnopark.netlify.app/yonalishlar/ilm-fan/loyiha/26</loc><priority>0.6</priority></url>
-  <url><loc>https://startap-texnopark.netlify.app/yonalishlar/ilm-fan/loyiha/27</loc><priority>0.6</priority></url>
-  <url><loc>https://startap-texnopark.netlify.app/yonalishlar/ilm-fan/loyiha/28</loc><priority>0.6</priority></url>
-  <url><loc>https://startap-texnopark.netlify.app/yonalishlar/ilm-fan/loyiha/29</loc><priority>0.6</priority></url>
-  <url><loc>https://startap-texnopark.netlify.app/yonalishlar/tadbirkorlar/rezident/307210951</loc><priority>0.5</priority></url>
-  <url><loc>https://startap-texnopark.netlify.app/yonalishlar/tadbirkorlar/rezident/306667462</loc><priority>0.5</priority></url>
-  <url><loc>https://startap-texnopark.netlify.app/yonalishlar/tadbirkorlar/rezident/204581014</loc><priority>0.5</priority></url>
-  <url><loc>https://startap-texnopark.netlify.app/yonalishlar/tadbirkorlar/rezident/306491501</loc><priority>0.5</priority></url>
-  <url><loc>https://startap-texnopark.netlify.app/yonalishlar/tadbirkorlar/rezident/308792426</loc><priority>0.5</priority></url>
-  <url><loc>https://startap-texnopark.netlify.app/yonalishlar/tadbirkorlar/rezident/310606118</loc><priority>0.5</priority></url>
-  <url><loc>https://startap-texnopark.netlify.app/yonalishlar/tadbirkorlar/rezident/311291456</loc><priority>0.5</priority></url>
-  <url><loc>https://startap-texnopark.netlify.app/yonalishlar/tadbirkorlar/rezident/308989020</loc><priority>0.5</priority></url>
-  <url><loc>https://startap-texnopark.netlify.app/yonalishlar/tadbirkorlar/rezident/309311057</loc><priority>0.5</priority></url>
-  <url><loc>https://startap-texnopark.netlify.app/yonalishlar/tadbirkorlar/rezident/204732465</loc><priority>0.5</priority></url>
-  <url><loc>https://startap-texnopark.netlify.app/yonalishlar/tadbirkorlar/rezident/301298103</loc><priority>0.5</priority></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://gulistontechnopark.uz/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="uz-Latn" href="https://gulistontechnopark.uz/"/>
+    <xhtml:link rel="alternate" hreflang="uz-Cyrl" href="https://gulistontechnopark.uz/cyr"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gulistontechnopark.uz/ru"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gulistontechnopark.uz/"/>
+  </url>
+  <url>
+    <loc>https://gulistontechnopark.uz/cyr</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="uz-Latn" href="https://gulistontechnopark.uz/"/>
+    <xhtml:link rel="alternate" hreflang="uz-Cyrl" href="https://gulistontechnopark.uz/cyr"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gulistontechnopark.uz/ru"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gulistontechnopark.uz/"/>
+  </url>
+  <url>
+    <loc>https://gulistontechnopark.uz/ru</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="uz-Latn" href="https://gulistontechnopark.uz/"/>
+    <xhtml:link rel="alternate" hreflang="uz-Cyrl" href="https://gulistontechnopark.uz/cyr"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gulistontechnopark.uz/ru"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gulistontechnopark.uz/"/>
+  </url>
+  <url>
+    <loc>https://gulistontechnopark.uz/biznes</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="uz-Latn" href="https://gulistontechnopark.uz/biznes"/>
+    <xhtml:link rel="alternate" hreflang="uz-Cyrl" href="https://gulistontechnopark.uz/cyr/biznes"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gulistontechnopark.uz/ru/biznes"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gulistontechnopark.uz/biznes"/>
+  </url>
+  <url>
+    <loc>https://gulistontechnopark.uz/cyr/biznes</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="uz-Latn" href="https://gulistontechnopark.uz/biznes"/>
+    <xhtml:link rel="alternate" hreflang="uz-Cyrl" href="https://gulistontechnopark.uz/cyr/biznes"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gulistontechnopark.uz/ru/biznes"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gulistontechnopark.uz/biznes"/>
+  </url>
+  <url>
+    <loc>https://gulistontechnopark.uz/ru/biznes</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="uz-Latn" href="https://gulistontechnopark.uz/biznes"/>
+    <xhtml:link rel="alternate" hreflang="uz-Cyrl" href="https://gulistontechnopark.uz/cyr/biznes"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gulistontechnopark.uz/ru/biznes"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gulistontechnopark.uz/biznes"/>
+  </url>
+  <url>
+    <loc>https://gulistontechnopark.uz/muammolar</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="uz-Latn" href="https://gulistontechnopark.uz/muammolar"/>
+    <xhtml:link rel="alternate" hreflang="uz-Cyrl" href="https://gulistontechnopark.uz/cyr/muammolar"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gulistontechnopark.uz/ru/muammolar"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gulistontechnopark.uz/muammolar"/>
+  </url>
+  <url>
+    <loc>https://gulistontechnopark.uz/cyr/muammolar</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="uz-Latn" href="https://gulistontechnopark.uz/muammolar"/>
+    <xhtml:link rel="alternate" hreflang="uz-Cyrl" href="https://gulistontechnopark.uz/cyr/muammolar"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gulistontechnopark.uz/ru/muammolar"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gulistontechnopark.uz/muammolar"/>
+  </url>
+  <url>
+    <loc>https://gulistontechnopark.uz/ru/muammolar</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="uz-Latn" href="https://gulistontechnopark.uz/muammolar"/>
+    <xhtml:link rel="alternate" hreflang="uz-Cyrl" href="https://gulistontechnopark.uz/cyr/muammolar"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gulistontechnopark.uz/ru/muammolar"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gulistontechnopark.uz/muammolar"/>
+  </url>
+  <url>
+    <loc>https://gulistontechnopark.uz/startaplar</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="uz-Latn" href="https://gulistontechnopark.uz/startaplar"/>
+    <xhtml:link rel="alternate" hreflang="uz-Cyrl" href="https://gulistontechnopark.uz/cyr/startaplar"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gulistontechnopark.uz/ru/startaplar"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gulistontechnopark.uz/startaplar"/>
+  </url>
+  <url>
+    <loc>https://gulistontechnopark.uz/cyr/startaplar</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="uz-Latn" href="https://gulistontechnopark.uz/startaplar"/>
+    <xhtml:link rel="alternate" hreflang="uz-Cyrl" href="https://gulistontechnopark.uz/cyr/startaplar"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gulistontechnopark.uz/ru/startaplar"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gulistontechnopark.uz/startaplar"/>
+  </url>
+  <url>
+    <loc>https://gulistontechnopark.uz/ru/startaplar</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="uz-Latn" href="https://gulistontechnopark.uz/startaplar"/>
+    <xhtml:link rel="alternate" hreflang="uz-Cyrl" href="https://gulistontechnopark.uz/cyr/startaplar"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gulistontechnopark.uz/ru/startaplar"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gulistontechnopark.uz/startaplar"/>
+  </url>
+  <url>
+    <loc>https://gulistontechnopark.uz/infratuzilma</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="uz-Latn" href="https://gulistontechnopark.uz/infratuzilma"/>
+    <xhtml:link rel="alternate" hreflang="uz-Cyrl" href="https://gulistontechnopark.uz/cyr/infratuzilma"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gulistontechnopark.uz/ru/infratuzilma"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gulistontechnopark.uz/infratuzilma"/>
+  </url>
+  <url>
+    <loc>https://gulistontechnopark.uz/cyr/infratuzilma</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="uz-Latn" href="https://gulistontechnopark.uz/infratuzilma"/>
+    <xhtml:link rel="alternate" hreflang="uz-Cyrl" href="https://gulistontechnopark.uz/cyr/infratuzilma"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gulistontechnopark.uz/ru/infratuzilma"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gulistontechnopark.uz/infratuzilma"/>
+  </url>
+  <url>
+    <loc>https://gulistontechnopark.uz/ru/infratuzilma</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="uz-Latn" href="https://gulistontechnopark.uz/infratuzilma"/>
+    <xhtml:link rel="alternate" hreflang="uz-Cyrl" href="https://gulistontechnopark.uz/cyr/infratuzilma"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gulistontechnopark.uz/ru/infratuzilma"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gulistontechnopark.uz/infratuzilma"/>
+  </url>
+  <url>
+    <loc>https://gulistontechnopark.uz/investorlar</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="uz-Latn" href="https://gulistontechnopark.uz/investorlar"/>
+    <xhtml:link rel="alternate" hreflang="uz-Cyrl" href="https://gulistontechnopark.uz/cyr/investorlar"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gulistontechnopark.uz/ru/investorlar"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gulistontechnopark.uz/investorlar"/>
+  </url>
+  <url>
+    <loc>https://gulistontechnopark.uz/cyr/investorlar</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="uz-Latn" href="https://gulistontechnopark.uz/investorlar"/>
+    <xhtml:link rel="alternate" hreflang="uz-Cyrl" href="https://gulistontechnopark.uz/cyr/investorlar"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gulistontechnopark.uz/ru/investorlar"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gulistontechnopark.uz/investorlar"/>
+  </url>
+  <url>
+    <loc>https://gulistontechnopark.uz/ru/investorlar</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="uz-Latn" href="https://gulistontechnopark.uz/investorlar"/>
+    <xhtml:link rel="alternate" hreflang="uz-Cyrl" href="https://gulistontechnopark.uz/cyr/investorlar"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gulistontechnopark.uz/ru/investorlar"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gulistontechnopark.uz/investorlar"/>
+  </url>
+  <url>
+    <loc>https://gulistontechnopark.uz/haqida</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="uz-Latn" href="https://gulistontechnopark.uz/haqida"/>
+    <xhtml:link rel="alternate" hreflang="uz-Cyrl" href="https://gulistontechnopark.uz/cyr/haqida"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gulistontechnopark.uz/ru/haqida"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gulistontechnopark.uz/haqida"/>
+  </url>
+  <url>
+    <loc>https://gulistontechnopark.uz/cyr/haqida</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="uz-Latn" href="https://gulistontechnopark.uz/haqida"/>
+    <xhtml:link rel="alternate" hreflang="uz-Cyrl" href="https://gulistontechnopark.uz/cyr/haqida"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gulistontechnopark.uz/ru/haqida"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gulistontechnopark.uz/haqida"/>
+  </url>
+  <url>
+    <loc>https://gulistontechnopark.uz/ru/haqida</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="uz-Latn" href="https://gulistontechnopark.uz/haqida"/>
+    <xhtml:link rel="alternate" hreflang="uz-Cyrl" href="https://gulistontechnopark.uz/cyr/haqida"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gulistontechnopark.uz/ru/haqida"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gulistontechnopark.uz/haqida"/>
+  </url>
+  <url>
+    <loc>https://gulistontechnopark.uz/yonalishlar</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="uz-Latn" href="https://gulistontechnopark.uz/yonalishlar"/>
+    <xhtml:link rel="alternate" hreflang="uz-Cyrl" href="https://gulistontechnopark.uz/cyr/yonalishlar"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gulistontechnopark.uz/ru/yonalishlar"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gulistontechnopark.uz/yonalishlar"/>
+  </url>
+  <url>
+    <loc>https://gulistontechnopark.uz/cyr/yonalishlar</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="uz-Latn" href="https://gulistontechnopark.uz/yonalishlar"/>
+    <xhtml:link rel="alternate" hreflang="uz-Cyrl" href="https://gulistontechnopark.uz/cyr/yonalishlar"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gulistontechnopark.uz/ru/yonalishlar"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gulistontechnopark.uz/yonalishlar"/>
+  </url>
+  <url>
+    <loc>https://gulistontechnopark.uz/ru/yonalishlar</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="uz-Latn" href="https://gulistontechnopark.uz/yonalishlar"/>
+    <xhtml:link rel="alternate" hreflang="uz-Cyrl" href="https://gulistontechnopark.uz/cyr/yonalishlar"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gulistontechnopark.uz/ru/yonalishlar"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gulistontechnopark.uz/yonalishlar"/>
+  </url>
+  <url>
+    <loc>https://gulistontechnopark.uz/innox</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="uz-Latn" href="https://gulistontechnopark.uz/innox"/>
+    <xhtml:link rel="alternate" hreflang="uz-Cyrl" href="https://gulistontechnopark.uz/cyr/innox"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gulistontechnopark.uz/ru/innox"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gulistontechnopark.uz/innox"/>
+  </url>
+  <url>
+    <loc>https://gulistontechnopark.uz/cyr/innox</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="uz-Latn" href="https://gulistontechnopark.uz/innox"/>
+    <xhtml:link rel="alternate" hreflang="uz-Cyrl" href="https://gulistontechnopark.uz/cyr/innox"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gulistontechnopark.uz/ru/innox"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gulistontechnopark.uz/innox"/>
+  </url>
+  <url>
+    <loc>https://gulistontechnopark.uz/ru/innox</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="uz-Latn" href="https://gulistontechnopark.uz/innox"/>
+    <xhtml:link rel="alternate" hreflang="uz-Cyrl" href="https://gulistontechnopark.uz/cyr/innox"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gulistontechnopark.uz/ru/innox"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gulistontechnopark.uz/innox"/>
+  </url>
+  <url>
+    <loc>https://gulistontechnopark.uz/yonalishlar/yoshlar-kuni</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="uz-Latn" href="https://gulistontechnopark.uz/yonalishlar/yoshlar-kuni"/>
+    <xhtml:link rel="alternate" hreflang="uz-Cyrl" href="https://gulistontechnopark.uz/cyr/yonalishlar/yoshlar-kuni"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gulistontechnopark.uz/ru/yonalishlar/yoshlar-kuni"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gulistontechnopark.uz/yonalishlar/yoshlar-kuni"/>
+  </url>
+  <url>
+    <loc>https://gulistontechnopark.uz/cyr/yonalishlar/yoshlar-kuni</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="uz-Latn" href="https://gulistontechnopark.uz/yonalishlar/yoshlar-kuni"/>
+    <xhtml:link rel="alternate" hreflang="uz-Cyrl" href="https://gulistontechnopark.uz/cyr/yonalishlar/yoshlar-kuni"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gulistontechnopark.uz/ru/yonalishlar/yoshlar-kuni"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gulistontechnopark.uz/yonalishlar/yoshlar-kuni"/>
+  </url>
+  <url>
+    <loc>https://gulistontechnopark.uz/ru/yonalishlar/yoshlar-kuni</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="uz-Latn" href="https://gulistontechnopark.uz/yonalishlar/yoshlar-kuni"/>
+    <xhtml:link rel="alternate" hreflang="uz-Cyrl" href="https://gulistontechnopark.uz/cyr/yonalishlar/yoshlar-kuni"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gulistontechnopark.uz/ru/yonalishlar/yoshlar-kuni"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gulistontechnopark.uz/yonalishlar/yoshlar-kuni"/>
+  </url>
+  <url>
+    <loc>https://gulistontechnopark.uz/yonalishlar/tanlovlar</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="uz-Latn" href="https://gulistontechnopark.uz/yonalishlar/tanlovlar"/>
+    <xhtml:link rel="alternate" hreflang="uz-Cyrl" href="https://gulistontechnopark.uz/cyr/yonalishlar/tanlovlar"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gulistontechnopark.uz/ru/yonalishlar/tanlovlar"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gulistontechnopark.uz/yonalishlar/tanlovlar"/>
+  </url>
+  <url>
+    <loc>https://gulistontechnopark.uz/cyr/yonalishlar/tanlovlar</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="uz-Latn" href="https://gulistontechnopark.uz/yonalishlar/tanlovlar"/>
+    <xhtml:link rel="alternate" hreflang="uz-Cyrl" href="https://gulistontechnopark.uz/cyr/yonalishlar/tanlovlar"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gulistontechnopark.uz/ru/yonalishlar/tanlovlar"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gulistontechnopark.uz/yonalishlar/tanlovlar"/>
+  </url>
+  <url>
+    <loc>https://gulistontechnopark.uz/ru/yonalishlar/tanlovlar</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="uz-Latn" href="https://gulistontechnopark.uz/yonalishlar/tanlovlar"/>
+    <xhtml:link rel="alternate" hreflang="uz-Cyrl" href="https://gulistontechnopark.uz/cyr/yonalishlar/tanlovlar"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gulistontechnopark.uz/ru/yonalishlar/tanlovlar"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gulistontechnopark.uz/yonalishlar/tanlovlar"/>
+  </url>
+  <url>
+    <loc>https://gulistontechnopark.uz/yonalishlar/innoweek</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="uz-Latn" href="https://gulistontechnopark.uz/yonalishlar/innoweek"/>
+    <xhtml:link rel="alternate" hreflang="uz-Cyrl" href="https://gulistontechnopark.uz/cyr/yonalishlar/innoweek"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gulistontechnopark.uz/ru/yonalishlar/innoweek"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gulistontechnopark.uz/yonalishlar/innoweek"/>
+  </url>
+  <url>
+    <loc>https://gulistontechnopark.uz/cyr/yonalishlar/innoweek</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="uz-Latn" href="https://gulistontechnopark.uz/yonalishlar/innoweek"/>
+    <xhtml:link rel="alternate" hreflang="uz-Cyrl" href="https://gulistontechnopark.uz/cyr/yonalishlar/innoweek"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gulistontechnopark.uz/ru/yonalishlar/innoweek"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gulistontechnopark.uz/yonalishlar/innoweek"/>
+  </url>
+  <url>
+    <loc>https://gulistontechnopark.uz/ru/yonalishlar/innoweek</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="uz-Latn" href="https://gulistontechnopark.uz/yonalishlar/innoweek"/>
+    <xhtml:link rel="alternate" hreflang="uz-Cyrl" href="https://gulistontechnopark.uz/cyr/yonalishlar/innoweek"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gulistontechnopark.uz/ru/yonalishlar/innoweek"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gulistontechnopark.uz/yonalishlar/innoweek"/>
+  </url>
+  <url>
+    <loc>https://gulistontechnopark.uz/yonalishlar/ilm-fan</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="uz-Latn" href="https://gulistontechnopark.uz/yonalishlar/ilm-fan"/>
+    <xhtml:link rel="alternate" hreflang="uz-Cyrl" href="https://gulistontechnopark.uz/cyr/yonalishlar/ilm-fan"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gulistontechnopark.uz/ru/yonalishlar/ilm-fan"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gulistontechnopark.uz/yonalishlar/ilm-fan"/>
+  </url>
+  <url>
+    <loc>https://gulistontechnopark.uz/cyr/yonalishlar/ilm-fan</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="uz-Latn" href="https://gulistontechnopark.uz/yonalishlar/ilm-fan"/>
+    <xhtml:link rel="alternate" hreflang="uz-Cyrl" href="https://gulistontechnopark.uz/cyr/yonalishlar/ilm-fan"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gulistontechnopark.uz/ru/yonalishlar/ilm-fan"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gulistontechnopark.uz/yonalishlar/ilm-fan"/>
+  </url>
+  <url>
+    <loc>https://gulistontechnopark.uz/ru/yonalishlar/ilm-fan</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="uz-Latn" href="https://gulistontechnopark.uz/yonalishlar/ilm-fan"/>
+    <xhtml:link rel="alternate" hreflang="uz-Cyrl" href="https://gulistontechnopark.uz/cyr/yonalishlar/ilm-fan"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gulistontechnopark.uz/ru/yonalishlar/ilm-fan"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gulistontechnopark.uz/yonalishlar/ilm-fan"/>
+  </url>
+  <url>
+    <loc>https://gulistontechnopark.uz/yonalishlar/tadbirkorlar</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="uz-Latn" href="https://gulistontechnopark.uz/yonalishlar/tadbirkorlar"/>
+    <xhtml:link rel="alternate" hreflang="uz-Cyrl" href="https://gulistontechnopark.uz/cyr/yonalishlar/tadbirkorlar"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gulistontechnopark.uz/ru/yonalishlar/tadbirkorlar"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gulistontechnopark.uz/yonalishlar/tadbirkorlar"/>
+  </url>
+  <url>
+    <loc>https://gulistontechnopark.uz/cyr/yonalishlar/tadbirkorlar</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="uz-Latn" href="https://gulistontechnopark.uz/yonalishlar/tadbirkorlar"/>
+    <xhtml:link rel="alternate" hreflang="uz-Cyrl" href="https://gulistontechnopark.uz/cyr/yonalishlar/tadbirkorlar"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gulistontechnopark.uz/ru/yonalishlar/tadbirkorlar"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gulistontechnopark.uz/yonalishlar/tadbirkorlar"/>
+  </url>
+  <url>
+    <loc>https://gulistontechnopark.uz/ru/yonalishlar/tadbirkorlar</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="uz-Latn" href="https://gulistontechnopark.uz/yonalishlar/tadbirkorlar"/>
+    <xhtml:link rel="alternate" hreflang="uz-Cyrl" href="https://gulistontechnopark.uz/cyr/yonalishlar/tadbirkorlar"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gulistontechnopark.uz/ru/yonalishlar/tadbirkorlar"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gulistontechnopark.uz/yonalishlar/tadbirkorlar"/>
+  </url>
+  <url>
+    <loc>https://gulistontechnopark.uz/yonalishlar/tanlovlar/loyiha/1</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="uz-Latn" href="https://gulistontechnopark.uz/yonalishlar/tanlovlar/loyiha/1"/>
+    <xhtml:link rel="alternate" hreflang="uz-Cyrl" href="https://gulistontechnopark.uz/cyr/yonalishlar/tanlovlar/loyiha/1"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gulistontechnopark.uz/ru/yonalishlar/tanlovlar/loyiha/1"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gulistontechnopark.uz/yonalishlar/tanlovlar/loyiha/1"/>
+    <image:image><image:loc>https://gulistontechnopark.uz/media/loyihalar/p01.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://gulistontechnopark.uz/cyr/yonalishlar/tanlovlar/loyiha/1</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="uz-Latn" href="https://gulistontechnopark.uz/yonalishlar/tanlovlar/loyiha/1"/>
+    <xhtml:link rel="alternate" hreflang="uz-Cyrl" href="https://gulistontechnopark.uz/cyr/yonalishlar/tanlovlar/loyiha/1"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gulistontechnopark.uz/ru/yonalishlar/tanlovlar/loyiha/1"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gulistontechnopark.uz/yonalishlar/tanlovlar/loyiha/1"/>
+    <image:image><image:loc>https://gulistontechnopark.uz/media/loyihalar/p01.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://gulistontechnopark.uz/ru/yonalishlar/tanlovlar/loyiha/1</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="uz-Latn" href="https://gulistontechnopark.uz/yonalishlar/tanlovlar/loyiha/1"/>
+    <xhtml:link rel="alternate" hreflang="uz-Cyrl" href="https://gulistontechnopark.uz/cyr/yonalishlar/tanlovlar/loyiha/1"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gulistontechnopark.uz/ru/yonalishlar/tanlovlar/loyiha/1"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gulistontechnopark.uz/yonalishlar/tanlovlar/loyiha/1"/>
+    <image:image><image:loc>https://gulistontechnopark.uz/media/loyihalar/p01.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://gulistontechnopark.uz/yonalishlar/tanlovlar/loyiha/2</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="uz-Latn" href="https://gulistontechnopark.uz/yonalishlar/tanlovlar/loyiha/2"/>
+    <xhtml:link rel="alternate" hreflang="uz-Cyrl" href="https://gulistontechnopark.uz/cyr/yonalishlar/tanlovlar/loyiha/2"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gulistontechnopark.uz/ru/yonalishlar/tanlovlar/loyiha/2"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gulistontechnopark.uz/yonalishlar/tanlovlar/loyiha/2"/>
+    <image:image><image:loc>https://gulistontechnopark.uz/media/loyihalar/p02.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://gulistontechnopark.uz/cyr/yonalishlar/tanlovlar/loyiha/2</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="uz-Latn" href="https://gulistontechnopark.uz/yonalishlar/tanlovlar/loyiha/2"/>
+    <xhtml:link rel="alternate" hreflang="uz-Cyrl" href="https://gulistontechnopark.uz/cyr/yonalishlar/tanlovlar/loyiha/2"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gulistontechnopark.uz/ru/yonalishlar/tanlovlar/loyiha/2"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gulistontechnopark.uz/yonalishlar/tanlovlar/loyiha/2"/>
+    <image:image><image:loc>https://gulistontechnopark.uz/media/loyihalar/p02.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://gulistontechnopark.uz/ru/yonalishlar/tanlovlar/loyiha/2</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="uz-Latn" href="https://gulistontechnopark.uz/yonalishlar/tanlovlar/loyiha/2"/>
+    <xhtml:link rel="alternate" hreflang="uz-Cyrl" href="https://gulistontechnopark.uz/cyr/yonalishlar/tanlovlar/loyiha/2"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gulistontechnopark.uz/ru/yonalishlar/tanlovlar/loyiha/2"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gulistontechnopark.uz/yonalishlar/tanlovlar/loyiha/2"/>
+    <image:image><image:loc>https://gulistontechnopark.uz/media/loyihalar/p02.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://gulistontechnopark.uz/yonalishlar/tanlovlar/loyiha/3</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="uz-Latn" href="https://gulistontechnopark.uz/yonalishlar/tanlovlar/loyiha/3"/>
+    <xhtml:link rel="alternate" hreflang="uz-Cyrl" href="https://gulistontechnopark.uz/cyr/yonalishlar/tanlovlar/loyiha/3"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gulistontechnopark.uz/ru/yonalishlar/tanlovlar/loyiha/3"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gulistontechnopark.uz/yonalishlar/tanlovlar/loyiha/3"/>
+    <image:image><image:loc>https://gulistontechnopark.uz/media/loyihalar/p03.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://gulistontechnopark.uz/cyr/yonalishlar/tanlovlar/loyiha/3</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="uz-Latn" href="https://gulistontechnopark.uz/yonalishlar/tanlovlar/loyiha/3"/>
+    <xhtml:link rel="alternate" hreflang="uz-Cyrl" href="https://gulistontechnopark.uz/cyr/yonalishlar/tanlovlar/loyiha/3"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gulistontechnopark.uz/ru/yonalishlar/tanlovlar/loyiha/3"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gulistontechnopark.uz/yonalishlar/tanlovlar/loyiha/3"/>
+    <image:image><image:loc>https://gulistontechnopark.uz/media/loyihalar/p03.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://gulistontechnopark.uz/ru/yonalishlar/tanlovlar/loyiha/3</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="uz-Latn" href="https://gulistontechnopark.uz/yonalishlar/tanlovlar/loyiha/3"/>
+    <xhtml:link rel="alternate" hreflang="uz-Cyrl" href="https://gulistontechnopark.uz/cyr/yonalishlar/tanlovlar/loyiha/3"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gulistontechnopark.uz/ru/yonalishlar/tanlovlar/loyiha/3"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gulistontechnopark.uz/yonalishlar/tanlovlar/loyiha/3"/>
+    <image:image><image:loc>https://gulistontechnopark.uz/media/loyihalar/p03.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://gulistontechnopark.uz/yonalishlar/tanlovlar/loyiha/4</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="uz-Latn" href="https://gulistontechnopark.uz/yonalishlar/tanlovlar/loyiha/4"/>
+    <xhtml:link rel="alternate" hreflang="uz-Cyrl" href="https://gulistontechnopark.uz/cyr/yonalishlar/tanlovlar/loyiha/4"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gulistontechnopark.uz/ru/yonalishlar/tanlovlar/loyiha/4"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gulistontechnopark.uz/yonalishlar/tanlovlar/loyiha/4"/>
+    <image:image><image:loc>https://gulistontechnopark.uz/media/loyihalar/p04.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://gulistontechnopark.uz/cyr/yonalishlar/tanlovlar/loyiha/4</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="uz-Latn" href="https://gulistontechnopark.uz/yonalishlar/tanlovlar/loyiha/4"/>
+    <xhtml:link rel="alternate" hreflang="uz-Cyrl" href="https://gulistontechnopark.uz/cyr/yonalishlar/tanlovlar/loyiha/4"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gulistontechnopark.uz/ru/yonalishlar/tanlovlar/loyiha/4"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gulistontechnopark.uz/yonalishlar/tanlovlar/loyiha/4"/>
+    <image:image><image:loc>https://gulistontechnopark.uz/media/loyihalar/p04.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://gulistontechnopark.uz/ru/yonalishlar/tanlovlar/loyiha/4</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="uz-Latn" href="https://gulistontechnopark.uz/yonalishlar/tanlovlar/loyiha/4"/>
+    <xhtml:link rel="alternate" hreflang="uz-Cyrl" href="https://gulistontechnopark.uz/cyr/yonalishlar/tanlovlar/loyiha/4"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gulistontechnopark.uz/ru/yonalishlar/tanlovlar/loyiha/4"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gulistontechnopark.uz/yonalishlar/tanlovlar/loyiha/4"/>
+    <image:image><image:loc>https://gulistontechnopark.uz/media/loyihalar/p04.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://gulistontechnopark.uz/yonalishlar/tanlovlar/loyiha/5</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="uz-Latn" href="https://gulistontechnopark.uz/yonalishlar/tanlovlar/loyiha/5"/>
+    <xhtml:link rel="alternate" hreflang="uz-Cyrl" href="https://gulistontechnopark.uz/cyr/yonalishlar/tanlovlar/loyiha/5"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gulistontechnopark.uz/ru/yonalishlar/tanlovlar/loyiha/5"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gulistontechnopark.uz/yonalishlar/tanlovlar/loyiha/5"/>
+    <image:image><image:loc>https://gulistontechnopark.uz/media/loyihalar/p05.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://gulistontechnopark.uz/cyr/yonalishlar/tanlovlar/loyiha/5</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="uz-Latn" href="https://gulistontechnopark.uz/yonalishlar/tanlovlar/loyiha/5"/>
+    <xhtml:link rel="alternate" hreflang="uz-Cyrl" href="https://gulistontechnopark.uz/cyr/yonalishlar/tanlovlar/loyiha/5"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gulistontechnopark.uz/ru/yonalishlar/tanlovlar/loyiha/5"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gulistontechnopark.uz/yonalishlar/tanlovlar/loyiha/5"/>
+    <image:image><image:loc>https://gulistontechnopark.uz/media/loyihalar/p05.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://gulistontechnopark.uz/ru/yonalishlar/tanlovlar/loyiha/5</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="uz-Latn" href="https://gulistontechnopark.uz/yonalishlar/tanlovlar/loyiha/5"/>
+    <xhtml:link rel="alternate" hreflang="uz-Cyrl" href="https://gulistontechnopark.uz/cyr/yonalishlar/tanlovlar/loyiha/5"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gulistontechnopark.uz/ru/yonalishlar/tanlovlar/loyiha/5"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gulistontechnopark.uz/yonalishlar/tanlovlar/loyiha/5"/>
+    <image:image><image:loc>https://gulistontechnopark.uz/media/loyihalar/p05.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://gulistontechnopark.uz/yonalishlar/tanlovlar/loyiha/6</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="uz-Latn" href="https://gulistontechnopark.uz/yonalishlar/tanlovlar/loyiha/6"/>
+    <xhtml:link rel="alternate" hreflang="uz-Cyrl" href="https://gulistontechnopark.uz/cyr/yonalishlar/tanlovlar/loyiha/6"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gulistontechnopark.uz/ru/yonalishlar/tanlovlar/loyiha/6"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gulistontechnopark.uz/yonalishlar/tanlovlar/loyiha/6"/>
+    <image:image><image:loc>https://gulistontechnopark.uz/media/loyihalar/p06.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://gulistontechnopark.uz/cyr/yonalishlar/tanlovlar/loyiha/6</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="uz-Latn" href="https://gulistontechnopark.uz/yonalishlar/tanlovlar/loyiha/6"/>
+    <xhtml:link rel="alternate" hreflang="uz-Cyrl" href="https://gulistontechnopark.uz/cyr/yonalishlar/tanlovlar/loyiha/6"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gulistontechnopark.uz/ru/yonalishlar/tanlovlar/loyiha/6"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gulistontechnopark.uz/yonalishlar/tanlovlar/loyiha/6"/>
+    <image:image><image:loc>https://gulistontechnopark.uz/media/loyihalar/p06.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://gulistontechnopark.uz/ru/yonalishlar/tanlovlar/loyiha/6</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="uz-Latn" href="https://gulistontechnopark.uz/yonalishlar/tanlovlar/loyiha/6"/>
+    <xhtml:link rel="alternate" hreflang="uz-Cyrl" href="https://gulistontechnopark.uz/cyr/yonalishlar/tanlovlar/loyiha/6"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gulistontechnopark.uz/ru/yonalishlar/tanlovlar/loyiha/6"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gulistontechnopark.uz/yonalishlar/tanlovlar/loyiha/6"/>
+    <image:image><image:loc>https://gulistontechnopark.uz/media/loyihalar/p06.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://gulistontechnopark.uz/yonalishlar/tanlovlar/loyiha/7</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="uz-Latn" href="https://gulistontechnopark.uz/yonalishlar/tanlovlar/loyiha/7"/>
+    <xhtml:link rel="alternate" hreflang="uz-Cyrl" href="https://gulistontechnopark.uz/cyr/yonalishlar/tanlovlar/loyiha/7"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gulistontechnopark.uz/ru/yonalishlar/tanlovlar/loyiha/7"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gulistontechnopark.uz/yonalishlar/tanlovlar/loyiha/7"/>
+    <image:image><image:loc>https://gulistontechnopark.uz/media/loyihalar/p07.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://gulistontechnopark.uz/cyr/yonalishlar/tanlovlar/loyiha/7</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="uz-Latn" href="https://gulistontechnopark.uz/yonalishlar/tanlovlar/loyiha/7"/>
+    <xhtml:link rel="alternate" hreflang="uz-Cyrl" href="https://gulistontechnopark.uz/cyr/yonalishlar/tanlovlar/loyiha/7"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gulistontechnopark.uz/ru/yonalishlar/tanlovlar/loyiha/7"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gulistontechnopark.uz/yonalishlar/tanlovlar/loyiha/7"/>
+    <image:image><image:loc>https://gulistontechnopark.uz/media/loyihalar/p07.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://gulistontechnopark.uz/ru/yonalishlar/tanlovlar/loyiha/7</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="uz-Latn" href="https://gulistontechnopark.uz/yonalishlar/tanlovlar/loyiha/7"/>
+    <xhtml:link rel="alternate" hreflang="uz-Cyrl" href="https://gulistontechnopark.uz/cyr/yonalishlar/tanlovlar/loyiha/7"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gulistontechnopark.uz/ru/yonalishlar/tanlovlar/loyiha/7"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gulistontechnopark.uz/yonalishlar/tanlovlar/loyiha/7"/>
+    <image:image><image:loc>https://gulistontechnopark.uz/media/loyihalar/p07.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://gulistontechnopark.uz/yonalishlar/tanlovlar/loyiha/8</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="uz-Latn" href="https://gulistontechnopark.uz/yonalishlar/tanlovlar/loyiha/8"/>
+    <xhtml:link rel="alternate" hreflang="uz-Cyrl" href="https://gulistontechnopark.uz/cyr/yonalishlar/tanlovlar/loyiha/8"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gulistontechnopark.uz/ru/yonalishlar/tanlovlar/loyiha/8"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gulistontechnopark.uz/yonalishlar/tanlovlar/loyiha/8"/>
+    <image:image><image:loc>https://gulistontechnopark.uz/media/loyihalar/p08.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://gulistontechnopark.uz/cyr/yonalishlar/tanlovlar/loyiha/8</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="uz-Latn" href="https://gulistontechnopark.uz/yonalishlar/tanlovlar/loyiha/8"/>
+    <xhtml:link rel="alternate" hreflang="uz-Cyrl" href="https://gulistontechnopark.uz/cyr/yonalishlar/tanlovlar/loyiha/8"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gulistontechnopark.uz/ru/yonalishlar/tanlovlar/loyiha/8"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gulistontechnopark.uz/yonalishlar/tanlovlar/loyiha/8"/>
+    <image:image><image:loc>https://gulistontechnopark.uz/media/loyihalar/p08.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://gulistontechnopark.uz/ru/yonalishlar/tanlovlar/loyiha/8</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="uz-Latn" href="https://gulistontechnopark.uz/yonalishlar/tanlovlar/loyiha/8"/>
+    <xhtml:link rel="alternate" hreflang="uz-Cyrl" href="https://gulistontechnopark.uz/cyr/yonalishlar/tanlovlar/loyiha/8"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gulistontechnopark.uz/ru/yonalishlar/tanlovlar/loyiha/8"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gulistontechnopark.uz/yonalishlar/tanlovlar/loyiha/8"/>
+    <image:image><image:loc>https://gulistontechnopark.uz/media/loyihalar/p08.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://gulistontechnopark.uz/yonalishlar/tanlovlar/loyiha/9</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="uz-Latn" href="https://gulistontechnopark.uz/yonalishlar/tanlovlar/loyiha/9"/>
+    <xhtml:link rel="alternate" hreflang="uz-Cyrl" href="https://gulistontechnopark.uz/cyr/yonalishlar/tanlovlar/loyiha/9"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gulistontechnopark.uz/ru/yonalishlar/tanlovlar/loyiha/9"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gulistontechnopark.uz/yonalishlar/tanlovlar/loyiha/9"/>
+    <image:image><image:loc>https://gulistontechnopark.uz/media/loyihalar/p09.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://gulistontechnopark.uz/cyr/yonalishlar/tanlovlar/loyiha/9</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="uz-Latn" href="https://gulistontechnopark.uz/yonalishlar/tanlovlar/loyiha/9"/>
+    <xhtml:link rel="alternate" hreflang="uz-Cyrl" href="https://gulistontechnopark.uz/cyr/yonalishlar/tanlovlar/loyiha/9"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gulistontechnopark.uz/ru/yonalishlar/tanlovlar/loyiha/9"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gulistontechnopark.uz/yonalishlar/tanlovlar/loyiha/9"/>
+    <image:image><image:loc>https://gulistontechnopark.uz/media/loyihalar/p09.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://gulistontechnopark.uz/ru/yonalishlar/tanlovlar/loyiha/9</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="uz-Latn" href="https://gulistontechnopark.uz/yonalishlar/tanlovlar/loyiha/9"/>
+    <xhtml:link rel="alternate" hreflang="uz-Cyrl" href="https://gulistontechnopark.uz/cyr/yonalishlar/tanlovlar/loyiha/9"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gulistontechnopark.uz/ru/yonalishlar/tanlovlar/loyiha/9"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gulistontechnopark.uz/yonalishlar/tanlovlar/loyiha/9"/>
+    <image:image><image:loc>https://gulistontechnopark.uz/media/loyihalar/p09.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://gulistontechnopark.uz/yonalishlar/tanlovlar/loyiha/10</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="uz-Latn" href="https://gulistontechnopark.uz/yonalishlar/tanlovlar/loyiha/10"/>
+    <xhtml:link rel="alternate" hreflang="uz-Cyrl" href="https://gulistontechnopark.uz/cyr/yonalishlar/tanlovlar/loyiha/10"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gulistontechnopark.uz/ru/yonalishlar/tanlovlar/loyiha/10"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gulistontechnopark.uz/yonalishlar/tanlovlar/loyiha/10"/>
+    <image:image><image:loc>https://gulistontechnopark.uz/media/loyihalar/p10.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://gulistontechnopark.uz/cyr/yonalishlar/tanlovlar/loyiha/10</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="uz-Latn" href="https://gulistontechnopark.uz/yonalishlar/tanlovlar/loyiha/10"/>
+    <xhtml:link rel="alternate" hreflang="uz-Cyrl" href="https://gulistontechnopark.uz/cyr/yonalishlar/tanlovlar/loyiha/10"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gulistontechnopark.uz/ru/yonalishlar/tanlovlar/loyiha/10"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gulistontechnopark.uz/yonalishlar/tanlovlar/loyiha/10"/>
+    <image:image><image:loc>https://gulistontechnopark.uz/media/loyihalar/p10.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://gulistontechnopark.uz/ru/yonalishlar/tanlovlar/loyiha/10</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="uz-Latn" href="https://gulistontechnopark.uz/yonalishlar/tanlovlar/loyiha/10"/>
+    <xhtml:link rel="alternate" hreflang="uz-Cyrl" href="https://gulistontechnopark.uz/cyr/yonalishlar/tanlovlar/loyiha/10"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gulistontechnopark.uz/ru/yonalishlar/tanlovlar/loyiha/10"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gulistontechnopark.uz/yonalishlar/tanlovlar/loyiha/10"/>
+    <image:image><image:loc>https://gulistontechnopark.uz/media/loyihalar/p10.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://gulistontechnopark.uz/yonalishlar/tanlovlar/loyiha/11</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="uz-Latn" href="https://gulistontechnopark.uz/yonalishlar/tanlovlar/loyiha/11"/>
+    <xhtml:link rel="alternate" hreflang="uz-Cyrl" href="https://gulistontechnopark.uz/cyr/yonalishlar/tanlovlar/loyiha/11"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gulistontechnopark.uz/ru/yonalishlar/tanlovlar/loyiha/11"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gulistontechnopark.uz/yonalishlar/tanlovlar/loyiha/11"/>
+    <image:image><image:loc>https://gulistontechnopark.uz/media/loyihalar/p11.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://gulistontechnopark.uz/cyr/yonalishlar/tanlovlar/loyiha/11</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="uz-Latn" href="https://gulistontechnopark.uz/yonalishlar/tanlovlar/loyiha/11"/>
+    <xhtml:link rel="alternate" hreflang="uz-Cyrl" href="https://gulistontechnopark.uz/cyr/yonalishlar/tanlovlar/loyiha/11"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gulistontechnopark.uz/ru/yonalishlar/tanlovlar/loyiha/11"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gulistontechnopark.uz/yonalishlar/tanlovlar/loyiha/11"/>
+    <image:image><image:loc>https://gulistontechnopark.uz/media/loyihalar/p11.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://gulistontechnopark.uz/ru/yonalishlar/tanlovlar/loyiha/11</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="uz-Latn" href="https://gulistontechnopark.uz/yonalishlar/tanlovlar/loyiha/11"/>
+    <xhtml:link rel="alternate" hreflang="uz-Cyrl" href="https://gulistontechnopark.uz/cyr/yonalishlar/tanlovlar/loyiha/11"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gulistontechnopark.uz/ru/yonalishlar/tanlovlar/loyiha/11"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gulistontechnopark.uz/yonalishlar/tanlovlar/loyiha/11"/>
+    <image:image><image:loc>https://gulistontechnopark.uz/media/loyihalar/p11.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://gulistontechnopark.uz/yonalishlar/tanlovlar/loyiha/12</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="uz-Latn" href="https://gulistontechnopark.uz/yonalishlar/tanlovlar/loyiha/12"/>
+    <xhtml:link rel="alternate" hreflang="uz-Cyrl" href="https://gulistontechnopark.uz/cyr/yonalishlar/tanlovlar/loyiha/12"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gulistontechnopark.uz/ru/yonalishlar/tanlovlar/loyiha/12"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gulistontechnopark.uz/yonalishlar/tanlovlar/loyiha/12"/>
+    <image:image><image:loc>https://gulistontechnopark.uz/media/loyihalar/p12.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://gulistontechnopark.uz/cyr/yonalishlar/tanlovlar/loyiha/12</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="uz-Latn" href="https://gulistontechnopark.uz/yonalishlar/tanlovlar/loyiha/12"/>
+    <xhtml:link rel="alternate" hreflang="uz-Cyrl" href="https://gulistontechnopark.uz/cyr/yonalishlar/tanlovlar/loyiha/12"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gulistontechnopark.uz/ru/yonalishlar/tanlovlar/loyiha/12"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gulistontechnopark.uz/yonalishlar/tanlovlar/loyiha/12"/>
+    <image:image><image:loc>https://gulistontechnopark.uz/media/loyihalar/p12.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://gulistontechnopark.uz/ru/yonalishlar/tanlovlar/loyiha/12</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="uz-Latn" href="https://gulistontechnopark.uz/yonalishlar/tanlovlar/loyiha/12"/>
+    <xhtml:link rel="alternate" hreflang="uz-Cyrl" href="https://gulistontechnopark.uz/cyr/yonalishlar/tanlovlar/loyiha/12"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gulistontechnopark.uz/ru/yonalishlar/tanlovlar/loyiha/12"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gulistontechnopark.uz/yonalishlar/tanlovlar/loyiha/12"/>
+    <image:image><image:loc>https://gulistontechnopark.uz/media/loyihalar/p12.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://gulistontechnopark.uz/yonalishlar/tanlovlar/loyiha/13</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="uz-Latn" href="https://gulistontechnopark.uz/yonalishlar/tanlovlar/loyiha/13"/>
+    <xhtml:link rel="alternate" hreflang="uz-Cyrl" href="https://gulistontechnopark.uz/cyr/yonalishlar/tanlovlar/loyiha/13"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gulistontechnopark.uz/ru/yonalishlar/tanlovlar/loyiha/13"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gulistontechnopark.uz/yonalishlar/tanlovlar/loyiha/13"/>
+    <image:image><image:loc>https://gulistontechnopark.uz/media/loyihalar/p13.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://gulistontechnopark.uz/cyr/yonalishlar/tanlovlar/loyiha/13</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="uz-Latn" href="https://gulistontechnopark.uz/yonalishlar/tanlovlar/loyiha/13"/>
+    <xhtml:link rel="alternate" hreflang="uz-Cyrl" href="https://gulistontechnopark.uz/cyr/yonalishlar/tanlovlar/loyiha/13"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gulistontechnopark.uz/ru/yonalishlar/tanlovlar/loyiha/13"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gulistontechnopark.uz/yonalishlar/tanlovlar/loyiha/13"/>
+    <image:image><image:loc>https://gulistontechnopark.uz/media/loyihalar/p13.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://gulistontechnopark.uz/ru/yonalishlar/tanlovlar/loyiha/13</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="uz-Latn" href="https://gulistontechnopark.uz/yonalishlar/tanlovlar/loyiha/13"/>
+    <xhtml:link rel="alternate" hreflang="uz-Cyrl" href="https://gulistontechnopark.uz/cyr/yonalishlar/tanlovlar/loyiha/13"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gulistontechnopark.uz/ru/yonalishlar/tanlovlar/loyiha/13"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gulistontechnopark.uz/yonalishlar/tanlovlar/loyiha/13"/>
+    <image:image><image:loc>https://gulistontechnopark.uz/media/loyihalar/p13.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://gulistontechnopark.uz/yonalishlar/tanlovlar/loyiha/14</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="uz-Latn" href="https://gulistontechnopark.uz/yonalishlar/tanlovlar/loyiha/14"/>
+    <xhtml:link rel="alternate" hreflang="uz-Cyrl" href="https://gulistontechnopark.uz/cyr/yonalishlar/tanlovlar/loyiha/14"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gulistontechnopark.uz/ru/yonalishlar/tanlovlar/loyiha/14"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gulistontechnopark.uz/yonalishlar/tanlovlar/loyiha/14"/>
+    <image:image><image:loc>https://gulistontechnopark.uz/media/loyihalar/p14.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://gulistontechnopark.uz/cyr/yonalishlar/tanlovlar/loyiha/14</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="uz-Latn" href="https://gulistontechnopark.uz/yonalishlar/tanlovlar/loyiha/14"/>
+    <xhtml:link rel="alternate" hreflang="uz-Cyrl" href="https://gulistontechnopark.uz/cyr/yonalishlar/tanlovlar/loyiha/14"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gulistontechnopark.uz/ru/yonalishlar/tanlovlar/loyiha/14"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gulistontechnopark.uz/yonalishlar/tanlovlar/loyiha/14"/>
+    <image:image><image:loc>https://gulistontechnopark.uz/media/loyihalar/p14.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://gulistontechnopark.uz/ru/yonalishlar/tanlovlar/loyiha/14</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="uz-Latn" href="https://gulistontechnopark.uz/yonalishlar/tanlovlar/loyiha/14"/>
+    <xhtml:link rel="alternate" hreflang="uz-Cyrl" href="https://gulistontechnopark.uz/cyr/yonalishlar/tanlovlar/loyiha/14"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gulistontechnopark.uz/ru/yonalishlar/tanlovlar/loyiha/14"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gulistontechnopark.uz/yonalishlar/tanlovlar/loyiha/14"/>
+    <image:image><image:loc>https://gulistontechnopark.uz/media/loyihalar/p14.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://gulistontechnopark.uz/yonalishlar/tanlovlar/loyiha/15</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="uz-Latn" href="https://gulistontechnopark.uz/yonalishlar/tanlovlar/loyiha/15"/>
+    <xhtml:link rel="alternate" hreflang="uz-Cyrl" href="https://gulistontechnopark.uz/cyr/yonalishlar/tanlovlar/loyiha/15"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gulistontechnopark.uz/ru/yonalishlar/tanlovlar/loyiha/15"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gulistontechnopark.uz/yonalishlar/tanlovlar/loyiha/15"/>
+    <image:image><image:loc>https://gulistontechnopark.uz/media/loyihalar/p15.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://gulistontechnopark.uz/cyr/yonalishlar/tanlovlar/loyiha/15</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="uz-Latn" href="https://gulistontechnopark.uz/yonalishlar/tanlovlar/loyiha/15"/>
+    <xhtml:link rel="alternate" hreflang="uz-Cyrl" href="https://gulistontechnopark.uz/cyr/yonalishlar/tanlovlar/loyiha/15"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gulistontechnopark.uz/ru/yonalishlar/tanlovlar/loyiha/15"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gulistontechnopark.uz/yonalishlar/tanlovlar/loyiha/15"/>
+    <image:image><image:loc>https://gulistontechnopark.uz/media/loyihalar/p15.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://gulistontechnopark.uz/ru/yonalishlar/tanlovlar/loyiha/15</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="uz-Latn" href="https://gulistontechnopark.uz/yonalishlar/tanlovlar/loyiha/15"/>
+    <xhtml:link rel="alternate" hreflang="uz-Cyrl" href="https://gulistontechnopark.uz/cyr/yonalishlar/tanlovlar/loyiha/15"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gulistontechnopark.uz/ru/yonalishlar/tanlovlar/loyiha/15"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gulistontechnopark.uz/yonalishlar/tanlovlar/loyiha/15"/>
+    <image:image><image:loc>https://gulistontechnopark.uz/media/loyihalar/p15.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://gulistontechnopark.uz/yonalishlar/tanlovlar/loyiha/16</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="uz-Latn" href="https://gulistontechnopark.uz/yonalishlar/tanlovlar/loyiha/16"/>
+    <xhtml:link rel="alternate" hreflang="uz-Cyrl" href="https://gulistontechnopark.uz/cyr/yonalishlar/tanlovlar/loyiha/16"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gulistontechnopark.uz/ru/yonalishlar/tanlovlar/loyiha/16"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gulistontechnopark.uz/yonalishlar/tanlovlar/loyiha/16"/>
+    <image:image><image:loc>https://gulistontechnopark.uz/media/loyihalar/p16.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://gulistontechnopark.uz/cyr/yonalishlar/tanlovlar/loyiha/16</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="uz-Latn" href="https://gulistontechnopark.uz/yonalishlar/tanlovlar/loyiha/16"/>
+    <xhtml:link rel="alternate" hreflang="uz-Cyrl" href="https://gulistontechnopark.uz/cyr/yonalishlar/tanlovlar/loyiha/16"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gulistontechnopark.uz/ru/yonalishlar/tanlovlar/loyiha/16"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gulistontechnopark.uz/yonalishlar/tanlovlar/loyiha/16"/>
+    <image:image><image:loc>https://gulistontechnopark.uz/media/loyihalar/p16.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://gulistontechnopark.uz/ru/yonalishlar/tanlovlar/loyiha/16</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="uz-Latn" href="https://gulistontechnopark.uz/yonalishlar/tanlovlar/loyiha/16"/>
+    <xhtml:link rel="alternate" hreflang="uz-Cyrl" href="https://gulistontechnopark.uz/cyr/yonalishlar/tanlovlar/loyiha/16"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gulistontechnopark.uz/ru/yonalishlar/tanlovlar/loyiha/16"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gulistontechnopark.uz/yonalishlar/tanlovlar/loyiha/16"/>
+    <image:image><image:loc>https://gulistontechnopark.uz/media/loyihalar/p16.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://gulistontechnopark.uz/yonalishlar/tanlovlar/loyiha/17</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="uz-Latn" href="https://gulistontechnopark.uz/yonalishlar/tanlovlar/loyiha/17"/>
+    <xhtml:link rel="alternate" hreflang="uz-Cyrl" href="https://gulistontechnopark.uz/cyr/yonalishlar/tanlovlar/loyiha/17"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gulistontechnopark.uz/ru/yonalishlar/tanlovlar/loyiha/17"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gulistontechnopark.uz/yonalishlar/tanlovlar/loyiha/17"/>
+    <image:image><image:loc>https://gulistontechnopark.uz/media/loyihalar/p17.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://gulistontechnopark.uz/cyr/yonalishlar/tanlovlar/loyiha/17</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="uz-Latn" href="https://gulistontechnopark.uz/yonalishlar/tanlovlar/loyiha/17"/>
+    <xhtml:link rel="alternate" hreflang="uz-Cyrl" href="https://gulistontechnopark.uz/cyr/yonalishlar/tanlovlar/loyiha/17"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gulistontechnopark.uz/ru/yonalishlar/tanlovlar/loyiha/17"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gulistontechnopark.uz/yonalishlar/tanlovlar/loyiha/17"/>
+    <image:image><image:loc>https://gulistontechnopark.uz/media/loyihalar/p17.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://gulistontechnopark.uz/ru/yonalishlar/tanlovlar/loyiha/17</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="uz-Latn" href="https://gulistontechnopark.uz/yonalishlar/tanlovlar/loyiha/17"/>
+    <xhtml:link rel="alternate" hreflang="uz-Cyrl" href="https://gulistontechnopark.uz/cyr/yonalishlar/tanlovlar/loyiha/17"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gulistontechnopark.uz/ru/yonalishlar/tanlovlar/loyiha/17"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gulistontechnopark.uz/yonalishlar/tanlovlar/loyiha/17"/>
+    <image:image><image:loc>https://gulistontechnopark.uz/media/loyihalar/p17.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://gulistontechnopark.uz/yonalishlar/tanlovlar/loyiha/18</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="uz-Latn" href="https://gulistontechnopark.uz/yonalishlar/tanlovlar/loyiha/18"/>
+    <xhtml:link rel="alternate" hreflang="uz-Cyrl" href="https://gulistontechnopark.uz/cyr/yonalishlar/tanlovlar/loyiha/18"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gulistontechnopark.uz/ru/yonalishlar/tanlovlar/loyiha/18"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gulistontechnopark.uz/yonalishlar/tanlovlar/loyiha/18"/>
+    <image:image><image:loc>https://gulistontechnopark.uz/media/loyihalar/p18.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://gulistontechnopark.uz/cyr/yonalishlar/tanlovlar/loyiha/18</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="uz-Latn" href="https://gulistontechnopark.uz/yonalishlar/tanlovlar/loyiha/18"/>
+    <xhtml:link rel="alternate" hreflang="uz-Cyrl" href="https://gulistontechnopark.uz/cyr/yonalishlar/tanlovlar/loyiha/18"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gulistontechnopark.uz/ru/yonalishlar/tanlovlar/loyiha/18"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gulistontechnopark.uz/yonalishlar/tanlovlar/loyiha/18"/>
+    <image:image><image:loc>https://gulistontechnopark.uz/media/loyihalar/p18.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://gulistontechnopark.uz/ru/yonalishlar/tanlovlar/loyiha/18</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="uz-Latn" href="https://gulistontechnopark.uz/yonalishlar/tanlovlar/loyiha/18"/>
+    <xhtml:link rel="alternate" hreflang="uz-Cyrl" href="https://gulistontechnopark.uz/cyr/yonalishlar/tanlovlar/loyiha/18"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gulistontechnopark.uz/ru/yonalishlar/tanlovlar/loyiha/18"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gulistontechnopark.uz/yonalishlar/tanlovlar/loyiha/18"/>
+    <image:image><image:loc>https://gulistontechnopark.uz/media/loyihalar/p18.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://gulistontechnopark.uz/yonalishlar/tanlovlar/loyiha/19</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="uz-Latn" href="https://gulistontechnopark.uz/yonalishlar/tanlovlar/loyiha/19"/>
+    <xhtml:link rel="alternate" hreflang="uz-Cyrl" href="https://gulistontechnopark.uz/cyr/yonalishlar/tanlovlar/loyiha/19"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gulistontechnopark.uz/ru/yonalishlar/tanlovlar/loyiha/19"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gulistontechnopark.uz/yonalishlar/tanlovlar/loyiha/19"/>
+    <image:image><image:loc>https://gulistontechnopark.uz/media/loyihalar/p19.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://gulistontechnopark.uz/cyr/yonalishlar/tanlovlar/loyiha/19</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="uz-Latn" href="https://gulistontechnopark.uz/yonalishlar/tanlovlar/loyiha/19"/>
+    <xhtml:link rel="alternate" hreflang="uz-Cyrl" href="https://gulistontechnopark.uz/cyr/yonalishlar/tanlovlar/loyiha/19"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gulistontechnopark.uz/ru/yonalishlar/tanlovlar/loyiha/19"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gulistontechnopark.uz/yonalishlar/tanlovlar/loyiha/19"/>
+    <image:image><image:loc>https://gulistontechnopark.uz/media/loyihalar/p19.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://gulistontechnopark.uz/ru/yonalishlar/tanlovlar/loyiha/19</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="uz-Latn" href="https://gulistontechnopark.uz/yonalishlar/tanlovlar/loyiha/19"/>
+    <xhtml:link rel="alternate" hreflang="uz-Cyrl" href="https://gulistontechnopark.uz/cyr/yonalishlar/tanlovlar/loyiha/19"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gulistontechnopark.uz/ru/yonalishlar/tanlovlar/loyiha/19"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gulistontechnopark.uz/yonalishlar/tanlovlar/loyiha/19"/>
+    <image:image><image:loc>https://gulistontechnopark.uz/media/loyihalar/p19.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://gulistontechnopark.uz/yonalishlar/tanlovlar/loyiha/20</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="uz-Latn" href="https://gulistontechnopark.uz/yonalishlar/tanlovlar/loyiha/20"/>
+    <xhtml:link rel="alternate" hreflang="uz-Cyrl" href="https://gulistontechnopark.uz/cyr/yonalishlar/tanlovlar/loyiha/20"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gulistontechnopark.uz/ru/yonalishlar/tanlovlar/loyiha/20"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gulistontechnopark.uz/yonalishlar/tanlovlar/loyiha/20"/>
+    <image:image><image:loc>https://gulistontechnopark.uz/media/loyihalar/p20.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://gulistontechnopark.uz/cyr/yonalishlar/tanlovlar/loyiha/20</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="uz-Latn" href="https://gulistontechnopark.uz/yonalishlar/tanlovlar/loyiha/20"/>
+    <xhtml:link rel="alternate" hreflang="uz-Cyrl" href="https://gulistontechnopark.uz/cyr/yonalishlar/tanlovlar/loyiha/20"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gulistontechnopark.uz/ru/yonalishlar/tanlovlar/loyiha/20"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gulistontechnopark.uz/yonalishlar/tanlovlar/loyiha/20"/>
+    <image:image><image:loc>https://gulistontechnopark.uz/media/loyihalar/p20.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://gulistontechnopark.uz/ru/yonalishlar/tanlovlar/loyiha/20</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="uz-Latn" href="https://gulistontechnopark.uz/yonalishlar/tanlovlar/loyiha/20"/>
+    <xhtml:link rel="alternate" hreflang="uz-Cyrl" href="https://gulistontechnopark.uz/cyr/yonalishlar/tanlovlar/loyiha/20"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gulistontechnopark.uz/ru/yonalishlar/tanlovlar/loyiha/20"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gulistontechnopark.uz/yonalishlar/tanlovlar/loyiha/20"/>
+    <image:image><image:loc>https://gulistontechnopark.uz/media/loyihalar/p20.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://gulistontechnopark.uz/yonalishlar/ilm-fan/loyiha/1</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="uz-Latn" href="https://gulistontechnopark.uz/yonalishlar/ilm-fan/loyiha/1"/>
+    <xhtml:link rel="alternate" hreflang="uz-Cyrl" href="https://gulistontechnopark.uz/cyr/yonalishlar/ilm-fan/loyiha/1"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gulistontechnopark.uz/ru/yonalishlar/ilm-fan/loyiha/1"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gulistontechnopark.uz/yonalishlar/ilm-fan/loyiha/1"/>
+  </url>
+  <url>
+    <loc>https://gulistontechnopark.uz/cyr/yonalishlar/ilm-fan/loyiha/1</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="uz-Latn" href="https://gulistontechnopark.uz/yonalishlar/ilm-fan/loyiha/1"/>
+    <xhtml:link rel="alternate" hreflang="uz-Cyrl" href="https://gulistontechnopark.uz/cyr/yonalishlar/ilm-fan/loyiha/1"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gulistontechnopark.uz/ru/yonalishlar/ilm-fan/loyiha/1"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gulistontechnopark.uz/yonalishlar/ilm-fan/loyiha/1"/>
+  </url>
+  <url>
+    <loc>https://gulistontechnopark.uz/ru/yonalishlar/ilm-fan/loyiha/1</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="uz-Latn" href="https://gulistontechnopark.uz/yonalishlar/ilm-fan/loyiha/1"/>
+    <xhtml:link rel="alternate" hreflang="uz-Cyrl" href="https://gulistontechnopark.uz/cyr/yonalishlar/ilm-fan/loyiha/1"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gulistontechnopark.uz/ru/yonalishlar/ilm-fan/loyiha/1"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gulistontechnopark.uz/yonalishlar/ilm-fan/loyiha/1"/>
+  </url>
+  <url>
+    <loc>https://gulistontechnopark.uz/yonalishlar/ilm-fan/loyiha/2</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="uz-Latn" href="https://gulistontechnopark.uz/yonalishlar/ilm-fan/loyiha/2"/>
+    <xhtml:link rel="alternate" hreflang="uz-Cyrl" href="https://gulistontechnopark.uz/cyr/yonalishlar/ilm-fan/loyiha/2"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gulistontechnopark.uz/ru/yonalishlar/ilm-fan/loyiha/2"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gulistontechnopark.uz/yonalishlar/ilm-fan/loyiha/2"/>
+  </url>
+  <url>
+    <loc>https://gulistontechnopark.uz/cyr/yonalishlar/ilm-fan/loyiha/2</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="uz-Latn" href="https://gulistontechnopark.uz/yonalishlar/ilm-fan/loyiha/2"/>
+    <xhtml:link rel="alternate" hreflang="uz-Cyrl" href="https://gulistontechnopark.uz/cyr/yonalishlar/ilm-fan/loyiha/2"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gulistontechnopark.uz/ru/yonalishlar/ilm-fan/loyiha/2"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gulistontechnopark.uz/yonalishlar/ilm-fan/loyiha/2"/>
+  </url>
+  <url>
+    <loc>https://gulistontechnopark.uz/ru/yonalishlar/ilm-fan/loyiha/2</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="uz-Latn" href="https://gulistontechnopark.uz/yonalishlar/ilm-fan/loyiha/2"/>
+    <xhtml:link rel="alternate" hreflang="uz-Cyrl" href="https://gulistontechnopark.uz/cyr/yonalishlar/ilm-fan/loyiha/2"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gulistontechnopark.uz/ru/yonalishlar/ilm-fan/loyiha/2"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gulistontechnopark.uz/yonalishlar/ilm-fan/loyiha/2"/>
+  </url>
+  <url>
+    <loc>https://gulistontechnopark.uz/yonalishlar/ilm-fan/loyiha/3</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="uz-Latn" href="https://gulistontechnopark.uz/yonalishlar/ilm-fan/loyiha/3"/>
+    <xhtml:link rel="alternate" hreflang="uz-Cyrl" href="https://gulistontechnopark.uz/cyr/yonalishlar/ilm-fan/loyiha/3"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gulistontechnopark.uz/ru/yonalishlar/ilm-fan/loyiha/3"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gulistontechnopark.uz/yonalishlar/ilm-fan/loyiha/3"/>
+  </url>
+  <url>
+    <loc>https://gulistontechnopark.uz/cyr/yonalishlar/ilm-fan/loyiha/3</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="uz-Latn" href="https://gulistontechnopark.uz/yonalishlar/ilm-fan/loyiha/3"/>
+    <xhtml:link rel="alternate" hreflang="uz-Cyrl" href="https://gulistontechnopark.uz/cyr/yonalishlar/ilm-fan/loyiha/3"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gulistontechnopark.uz/ru/yonalishlar/ilm-fan/loyiha/3"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gulistontechnopark.uz/yonalishlar/ilm-fan/loyiha/3"/>
+  </url>
+  <url>
+    <loc>https://gulistontechnopark.uz/ru/yonalishlar/ilm-fan/loyiha/3</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="uz-Latn" href="https://gulistontechnopark.uz/yonalishlar/ilm-fan/loyiha/3"/>
+    <xhtml:link rel="alternate" hreflang="uz-Cyrl" href="https://gulistontechnopark.uz/cyr/yonalishlar/ilm-fan/loyiha/3"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gulistontechnopark.uz/ru/yonalishlar/ilm-fan/loyiha/3"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gulistontechnopark.uz/yonalishlar/ilm-fan/loyiha/3"/>
+  </url>
+  <url>
+    <loc>https://gulistontechnopark.uz/yonalishlar/ilm-fan/loyiha/4</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="uz-Latn" href="https://gulistontechnopark.uz/yonalishlar/ilm-fan/loyiha/4"/>
+    <xhtml:link rel="alternate" hreflang="uz-Cyrl" href="https://gulistontechnopark.uz/cyr/yonalishlar/ilm-fan/loyiha/4"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gulistontechnopark.uz/ru/yonalishlar/ilm-fan/loyiha/4"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gulistontechnopark.uz/yonalishlar/ilm-fan/loyiha/4"/>
+  </url>
+  <url>
+    <loc>https://gulistontechnopark.uz/cyr/yonalishlar/ilm-fan/loyiha/4</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="uz-Latn" href="https://gulistontechnopark.uz/yonalishlar/ilm-fan/loyiha/4"/>
+    <xhtml:link rel="alternate" hreflang="uz-Cyrl" href="https://gulistontechnopark.uz/cyr/yonalishlar/ilm-fan/loyiha/4"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gulistontechnopark.uz/ru/yonalishlar/ilm-fan/loyiha/4"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gulistontechnopark.uz/yonalishlar/ilm-fan/loyiha/4"/>
+  </url>
+  <url>
+    <loc>https://gulistontechnopark.uz/ru/yonalishlar/ilm-fan/loyiha/4</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="uz-Latn" href="https://gulistontechnopark.uz/yonalishlar/ilm-fan/loyiha/4"/>
+    <xhtml:link rel="alternate" hreflang="uz-Cyrl" href="https://gulistontechnopark.uz/cyr/yonalishlar/ilm-fan/loyiha/4"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gulistontechnopark.uz/ru/yonalishlar/ilm-fan/loyiha/4"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gulistontechnopark.uz/yonalishlar/ilm-fan/loyiha/4"/>
+  </url>
+  <url>
+    <loc>https://gulistontechnopark.uz/yonalishlar/ilm-fan/loyiha/5</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="uz-Latn" href="https://gulistontechnopark.uz/yonalishlar/ilm-fan/loyiha/5"/>
+    <xhtml:link rel="alternate" hreflang="uz-Cyrl" href="https://gulistontechnopark.uz/cyr/yonalishlar/ilm-fan/loyiha/5"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gulistontechnopark.uz/ru/yonalishlar/ilm-fan/loyiha/5"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gulistontechnopark.uz/yonalishlar/ilm-fan/loyiha/5"/>
+  </url>
+  <url>
+    <loc>https://gulistontechnopark.uz/cyr/yonalishlar/ilm-fan/loyiha/5</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="uz-Latn" href="https://gulistontechnopark.uz/yonalishlar/ilm-fan/loyiha/5"/>
+    <xhtml:link rel="alternate" hreflang="uz-Cyrl" href="https://gulistontechnopark.uz/cyr/yonalishlar/ilm-fan/loyiha/5"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gulistontechnopark.uz/ru/yonalishlar/ilm-fan/loyiha/5"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gulistontechnopark.uz/yonalishlar/ilm-fan/loyiha/5"/>
+  </url>
+  <url>
+    <loc>https://gulistontechnopark.uz/ru/yonalishlar/ilm-fan/loyiha/5</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="uz-Latn" href="https://gulistontechnopark.uz/yonalishlar/ilm-fan/loyiha/5"/>
+    <xhtml:link rel="alternate" hreflang="uz-Cyrl" href="https://gulistontechnopark.uz/cyr/yonalishlar/ilm-fan/loyiha/5"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gulistontechnopark.uz/ru/yonalishlar/ilm-fan/loyiha/5"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gulistontechnopark.uz/yonalishlar/ilm-fan/loyiha/5"/>
+  </url>
+  <url>
+    <loc>https://gulistontechnopark.uz/yonalishlar/ilm-fan/loyiha/6</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="uz-Latn" href="https://gulistontechnopark.uz/yonalishlar/ilm-fan/loyiha/6"/>
+    <xhtml:link rel="alternate" hreflang="uz-Cyrl" href="https://gulistontechnopark.uz/cyr/yonalishlar/ilm-fan/loyiha/6"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gulistontechnopark.uz/ru/yonalishlar/ilm-fan/loyiha/6"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gulistontechnopark.uz/yonalishlar/ilm-fan/loyiha/6"/>
+  </url>
+  <url>
+    <loc>https://gulistontechnopark.uz/cyr/yonalishlar/ilm-fan/loyiha/6</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="uz-Latn" href="https://gulistontechnopark.uz/yonalishlar/ilm-fan/loyiha/6"/>
+    <xhtml:link rel="alternate" hreflang="uz-Cyrl" href="https://gulistontechnopark.uz/cyr/yonalishlar/ilm-fan/loyiha/6"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gulistontechnopark.uz/ru/yonalishlar/ilm-fan/loyiha/6"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gulistontechnopark.uz/yonalishlar/ilm-fan/loyiha/6"/>
+  </url>
+  <url>
+    <loc>https://gulistontechnopark.uz/ru/yonalishlar/ilm-fan/loyiha/6</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="uz-Latn" href="https://gulistontechnopark.uz/yonalishlar/ilm-fan/loyiha/6"/>
+    <xhtml:link rel="alternate" hreflang="uz-Cyrl" href="https://gulistontechnopark.uz/cyr/yonalishlar/ilm-fan/loyiha/6"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gulistontechnopark.uz/ru/yonalishlar/ilm-fan/loyiha/6"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gulistontechnopark.uz/yonalishlar/ilm-fan/loyiha/6"/>
+  </url>
+  <url>
+    <loc>https://gulistontechnopark.uz/yonalishlar/ilm-fan/loyiha/7</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="uz-Latn" href="https://gulistontechnopark.uz/yonalishlar/ilm-fan/loyiha/7"/>
+    <xhtml:link rel="alternate" hreflang="uz-Cyrl" href="https://gulistontechnopark.uz/cyr/yonalishlar/ilm-fan/loyiha/7"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gulistontechnopark.uz/ru/yonalishlar/ilm-fan/loyiha/7"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gulistontechnopark.uz/yonalishlar/ilm-fan/loyiha/7"/>
+  </url>
+  <url>
+    <loc>https://gulistontechnopark.uz/cyr/yonalishlar/ilm-fan/loyiha/7</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="uz-Latn" href="https://gulistontechnopark.uz/yonalishlar/ilm-fan/loyiha/7"/>
+    <xhtml:link rel="alternate" hreflang="uz-Cyrl" href="https://gulistontechnopark.uz/cyr/yonalishlar/ilm-fan/loyiha/7"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gulistontechnopark.uz/ru/yonalishlar/ilm-fan/loyiha/7"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gulistontechnopark.uz/yonalishlar/ilm-fan/loyiha/7"/>
+  </url>
+  <url>
+    <loc>https://gulistontechnopark.uz/ru/yonalishlar/ilm-fan/loyiha/7</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="uz-Latn" href="https://gulistontechnopark.uz/yonalishlar/ilm-fan/loyiha/7"/>
+    <xhtml:link rel="alternate" hreflang="uz-Cyrl" href="https://gulistontechnopark.uz/cyr/yonalishlar/ilm-fan/loyiha/7"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gulistontechnopark.uz/ru/yonalishlar/ilm-fan/loyiha/7"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gulistontechnopark.uz/yonalishlar/ilm-fan/loyiha/7"/>
+  </url>
+  <url>
+    <loc>https://gulistontechnopark.uz/yonalishlar/ilm-fan/loyiha/8</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="uz-Latn" href="https://gulistontechnopark.uz/yonalishlar/ilm-fan/loyiha/8"/>
+    <xhtml:link rel="alternate" hreflang="uz-Cyrl" href="https://gulistontechnopark.uz/cyr/yonalishlar/ilm-fan/loyiha/8"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gulistontechnopark.uz/ru/yonalishlar/ilm-fan/loyiha/8"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gulistontechnopark.uz/yonalishlar/ilm-fan/loyiha/8"/>
+  </url>
+  <url>
+    <loc>https://gulistontechnopark.uz/cyr/yonalishlar/ilm-fan/loyiha/8</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="uz-Latn" href="https://gulistontechnopark.uz/yonalishlar/ilm-fan/loyiha/8"/>
+    <xhtml:link rel="alternate" hreflang="uz-Cyrl" href="https://gulistontechnopark.uz/cyr/yonalishlar/ilm-fan/loyiha/8"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gulistontechnopark.uz/ru/yonalishlar/ilm-fan/loyiha/8"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gulistontechnopark.uz/yonalishlar/ilm-fan/loyiha/8"/>
+  </url>
+  <url>
+    <loc>https://gulistontechnopark.uz/ru/yonalishlar/ilm-fan/loyiha/8</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="uz-Latn" href="https://gulistontechnopark.uz/yonalishlar/ilm-fan/loyiha/8"/>
+    <xhtml:link rel="alternate" hreflang="uz-Cyrl" href="https://gulistontechnopark.uz/cyr/yonalishlar/ilm-fan/loyiha/8"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gulistontechnopark.uz/ru/yonalishlar/ilm-fan/loyiha/8"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gulistontechnopark.uz/yonalishlar/ilm-fan/loyiha/8"/>
+  </url>
+  <url>
+    <loc>https://gulistontechnopark.uz/yonalishlar/ilm-fan/loyiha/9</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="uz-Latn" href="https://gulistontechnopark.uz/yonalishlar/ilm-fan/loyiha/9"/>
+    <xhtml:link rel="alternate" hreflang="uz-Cyrl" href="https://gulistontechnopark.uz/cyr/yonalishlar/ilm-fan/loyiha/9"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gulistontechnopark.uz/ru/yonalishlar/ilm-fan/loyiha/9"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gulistontechnopark.uz/yonalishlar/ilm-fan/loyiha/9"/>
+  </url>
+  <url>
+    <loc>https://gulistontechnopark.uz/cyr/yonalishlar/ilm-fan/loyiha/9</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="uz-Latn" href="https://gulistontechnopark.uz/yonalishlar/ilm-fan/loyiha/9"/>
+    <xhtml:link rel="alternate" hreflang="uz-Cyrl" href="https://gulistontechnopark.uz/cyr/yonalishlar/ilm-fan/loyiha/9"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gulistontechnopark.uz/ru/yonalishlar/ilm-fan/loyiha/9"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gulistontechnopark.uz/yonalishlar/ilm-fan/loyiha/9"/>
+  </url>
+  <url>
+    <loc>https://gulistontechnopark.uz/ru/yonalishlar/ilm-fan/loyiha/9</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="uz-Latn" href="https://gulistontechnopark.uz/yonalishlar/ilm-fan/loyiha/9"/>
+    <xhtml:link rel="alternate" hreflang="uz-Cyrl" href="https://gulistontechnopark.uz/cyr/yonalishlar/ilm-fan/loyiha/9"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gulistontechnopark.uz/ru/yonalishlar/ilm-fan/loyiha/9"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gulistontechnopark.uz/yonalishlar/ilm-fan/loyiha/9"/>
+  </url>
+  <url>
+    <loc>https://gulistontechnopark.uz/yonalishlar/ilm-fan/loyiha/10</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="uz-Latn" href="https://gulistontechnopark.uz/yonalishlar/ilm-fan/loyiha/10"/>
+    <xhtml:link rel="alternate" hreflang="uz-Cyrl" href="https://gulistontechnopark.uz/cyr/yonalishlar/ilm-fan/loyiha/10"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gulistontechnopark.uz/ru/yonalishlar/ilm-fan/loyiha/10"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gulistontechnopark.uz/yonalishlar/ilm-fan/loyiha/10"/>
+  </url>
+  <url>
+    <loc>https://gulistontechnopark.uz/cyr/yonalishlar/ilm-fan/loyiha/10</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="uz-Latn" href="https://gulistontechnopark.uz/yonalishlar/ilm-fan/loyiha/10"/>
+    <xhtml:link rel="alternate" hreflang="uz-Cyrl" href="https://gulistontechnopark.uz/cyr/yonalishlar/ilm-fan/loyiha/10"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gulistontechnopark.uz/ru/yonalishlar/ilm-fan/loyiha/10"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gulistontechnopark.uz/yonalishlar/ilm-fan/loyiha/10"/>
+  </url>
+  <url>
+    <loc>https://gulistontechnopark.uz/ru/yonalishlar/ilm-fan/loyiha/10</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="uz-Latn" href="https://gulistontechnopark.uz/yonalishlar/ilm-fan/loyiha/10"/>
+    <xhtml:link rel="alternate" hreflang="uz-Cyrl" href="https://gulistontechnopark.uz/cyr/yonalishlar/ilm-fan/loyiha/10"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gulistontechnopark.uz/ru/yonalishlar/ilm-fan/loyiha/10"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gulistontechnopark.uz/yonalishlar/ilm-fan/loyiha/10"/>
+  </url>
+  <url>
+    <loc>https://gulistontechnopark.uz/yonalishlar/ilm-fan/loyiha/11</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="uz-Latn" href="https://gulistontechnopark.uz/yonalishlar/ilm-fan/loyiha/11"/>
+    <xhtml:link rel="alternate" hreflang="uz-Cyrl" href="https://gulistontechnopark.uz/cyr/yonalishlar/ilm-fan/loyiha/11"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gulistontechnopark.uz/ru/yonalishlar/ilm-fan/loyiha/11"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gulistontechnopark.uz/yonalishlar/ilm-fan/loyiha/11"/>
+  </url>
+  <url>
+    <loc>https://gulistontechnopark.uz/cyr/yonalishlar/ilm-fan/loyiha/11</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="uz-Latn" href="https://gulistontechnopark.uz/yonalishlar/ilm-fan/loyiha/11"/>
+    <xhtml:link rel="alternate" hreflang="uz-Cyrl" href="https://gulistontechnopark.uz/cyr/yonalishlar/ilm-fan/loyiha/11"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gulistontechnopark.uz/ru/yonalishlar/ilm-fan/loyiha/11"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gulistontechnopark.uz/yonalishlar/ilm-fan/loyiha/11"/>
+  </url>
+  <url>
+    <loc>https://gulistontechnopark.uz/ru/yonalishlar/ilm-fan/loyiha/11</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="uz-Latn" href="https://gulistontechnopark.uz/yonalishlar/ilm-fan/loyiha/11"/>
+    <xhtml:link rel="alternate" hreflang="uz-Cyrl" href="https://gulistontechnopark.uz/cyr/yonalishlar/ilm-fan/loyiha/11"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gulistontechnopark.uz/ru/yonalishlar/ilm-fan/loyiha/11"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gulistontechnopark.uz/yonalishlar/ilm-fan/loyiha/11"/>
+  </url>
+  <url>
+    <loc>https://gulistontechnopark.uz/yonalishlar/ilm-fan/loyiha/12</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="uz-Latn" href="https://gulistontechnopark.uz/yonalishlar/ilm-fan/loyiha/12"/>
+    <xhtml:link rel="alternate" hreflang="uz-Cyrl" href="https://gulistontechnopark.uz/cyr/yonalishlar/ilm-fan/loyiha/12"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gulistontechnopark.uz/ru/yonalishlar/ilm-fan/loyiha/12"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gulistontechnopark.uz/yonalishlar/ilm-fan/loyiha/12"/>
+  </url>
+  <url>
+    <loc>https://gulistontechnopark.uz/cyr/yonalishlar/ilm-fan/loyiha/12</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="uz-Latn" href="https://gulistontechnopark.uz/yonalishlar/ilm-fan/loyiha/12"/>
+    <xhtml:link rel="alternate" hreflang="uz-Cyrl" href="https://gulistontechnopark.uz/cyr/yonalishlar/ilm-fan/loyiha/12"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gulistontechnopark.uz/ru/yonalishlar/ilm-fan/loyiha/12"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gulistontechnopark.uz/yonalishlar/ilm-fan/loyiha/12"/>
+  </url>
+  <url>
+    <loc>https://gulistontechnopark.uz/ru/yonalishlar/ilm-fan/loyiha/12</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="uz-Latn" href="https://gulistontechnopark.uz/yonalishlar/ilm-fan/loyiha/12"/>
+    <xhtml:link rel="alternate" hreflang="uz-Cyrl" href="https://gulistontechnopark.uz/cyr/yonalishlar/ilm-fan/loyiha/12"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gulistontechnopark.uz/ru/yonalishlar/ilm-fan/loyiha/12"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gulistontechnopark.uz/yonalishlar/ilm-fan/loyiha/12"/>
+  </url>
+  <url>
+    <loc>https://gulistontechnopark.uz/yonalishlar/ilm-fan/loyiha/13</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="uz-Latn" href="https://gulistontechnopark.uz/yonalishlar/ilm-fan/loyiha/13"/>
+    <xhtml:link rel="alternate" hreflang="uz-Cyrl" href="https://gulistontechnopark.uz/cyr/yonalishlar/ilm-fan/loyiha/13"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gulistontechnopark.uz/ru/yonalishlar/ilm-fan/loyiha/13"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gulistontechnopark.uz/yonalishlar/ilm-fan/loyiha/13"/>
+  </url>
+  <url>
+    <loc>https://gulistontechnopark.uz/cyr/yonalishlar/ilm-fan/loyiha/13</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="uz-Latn" href="https://gulistontechnopark.uz/yonalishlar/ilm-fan/loyiha/13"/>
+    <xhtml:link rel="alternate" hreflang="uz-Cyrl" href="https://gulistontechnopark.uz/cyr/yonalishlar/ilm-fan/loyiha/13"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gulistontechnopark.uz/ru/yonalishlar/ilm-fan/loyiha/13"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gulistontechnopark.uz/yonalishlar/ilm-fan/loyiha/13"/>
+  </url>
+  <url>
+    <loc>https://gulistontechnopark.uz/ru/yonalishlar/ilm-fan/loyiha/13</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="uz-Latn" href="https://gulistontechnopark.uz/yonalishlar/ilm-fan/loyiha/13"/>
+    <xhtml:link rel="alternate" hreflang="uz-Cyrl" href="https://gulistontechnopark.uz/cyr/yonalishlar/ilm-fan/loyiha/13"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gulistontechnopark.uz/ru/yonalishlar/ilm-fan/loyiha/13"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gulistontechnopark.uz/yonalishlar/ilm-fan/loyiha/13"/>
+  </url>
+  <url>
+    <loc>https://gulistontechnopark.uz/yonalishlar/ilm-fan/loyiha/14</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="uz-Latn" href="https://gulistontechnopark.uz/yonalishlar/ilm-fan/loyiha/14"/>
+    <xhtml:link rel="alternate" hreflang="uz-Cyrl" href="https://gulistontechnopark.uz/cyr/yonalishlar/ilm-fan/loyiha/14"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gulistontechnopark.uz/ru/yonalishlar/ilm-fan/loyiha/14"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gulistontechnopark.uz/yonalishlar/ilm-fan/loyiha/14"/>
+  </url>
+  <url>
+    <loc>https://gulistontechnopark.uz/cyr/yonalishlar/ilm-fan/loyiha/14</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="uz-Latn" href="https://gulistontechnopark.uz/yonalishlar/ilm-fan/loyiha/14"/>
+    <xhtml:link rel="alternate" hreflang="uz-Cyrl" href="https://gulistontechnopark.uz/cyr/yonalishlar/ilm-fan/loyiha/14"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gulistontechnopark.uz/ru/yonalishlar/ilm-fan/loyiha/14"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gulistontechnopark.uz/yonalishlar/ilm-fan/loyiha/14"/>
+  </url>
+  <url>
+    <loc>https://gulistontechnopark.uz/ru/yonalishlar/ilm-fan/loyiha/14</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="uz-Latn" href="https://gulistontechnopark.uz/yonalishlar/ilm-fan/loyiha/14"/>
+    <xhtml:link rel="alternate" hreflang="uz-Cyrl" href="https://gulistontechnopark.uz/cyr/yonalishlar/ilm-fan/loyiha/14"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gulistontechnopark.uz/ru/yonalishlar/ilm-fan/loyiha/14"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gulistontechnopark.uz/yonalishlar/ilm-fan/loyiha/14"/>
+  </url>
+  <url>
+    <loc>https://gulistontechnopark.uz/yonalishlar/ilm-fan/loyiha/15</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="uz-Latn" href="https://gulistontechnopark.uz/yonalishlar/ilm-fan/loyiha/15"/>
+    <xhtml:link rel="alternate" hreflang="uz-Cyrl" href="https://gulistontechnopark.uz/cyr/yonalishlar/ilm-fan/loyiha/15"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gulistontechnopark.uz/ru/yonalishlar/ilm-fan/loyiha/15"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gulistontechnopark.uz/yonalishlar/ilm-fan/loyiha/15"/>
+  </url>
+  <url>
+    <loc>https://gulistontechnopark.uz/cyr/yonalishlar/ilm-fan/loyiha/15</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="uz-Latn" href="https://gulistontechnopark.uz/yonalishlar/ilm-fan/loyiha/15"/>
+    <xhtml:link rel="alternate" hreflang="uz-Cyrl" href="https://gulistontechnopark.uz/cyr/yonalishlar/ilm-fan/loyiha/15"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gulistontechnopark.uz/ru/yonalishlar/ilm-fan/loyiha/15"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gulistontechnopark.uz/yonalishlar/ilm-fan/loyiha/15"/>
+  </url>
+  <url>
+    <loc>https://gulistontechnopark.uz/ru/yonalishlar/ilm-fan/loyiha/15</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="uz-Latn" href="https://gulistontechnopark.uz/yonalishlar/ilm-fan/loyiha/15"/>
+    <xhtml:link rel="alternate" hreflang="uz-Cyrl" href="https://gulistontechnopark.uz/cyr/yonalishlar/ilm-fan/loyiha/15"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gulistontechnopark.uz/ru/yonalishlar/ilm-fan/loyiha/15"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gulistontechnopark.uz/yonalishlar/ilm-fan/loyiha/15"/>
+  </url>
+  <url>
+    <loc>https://gulistontechnopark.uz/yonalishlar/ilm-fan/loyiha/16</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="uz-Latn" href="https://gulistontechnopark.uz/yonalishlar/ilm-fan/loyiha/16"/>
+    <xhtml:link rel="alternate" hreflang="uz-Cyrl" href="https://gulistontechnopark.uz/cyr/yonalishlar/ilm-fan/loyiha/16"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gulistontechnopark.uz/ru/yonalishlar/ilm-fan/loyiha/16"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gulistontechnopark.uz/yonalishlar/ilm-fan/loyiha/16"/>
+  </url>
+  <url>
+    <loc>https://gulistontechnopark.uz/cyr/yonalishlar/ilm-fan/loyiha/16</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="uz-Latn" href="https://gulistontechnopark.uz/yonalishlar/ilm-fan/loyiha/16"/>
+    <xhtml:link rel="alternate" hreflang="uz-Cyrl" href="https://gulistontechnopark.uz/cyr/yonalishlar/ilm-fan/loyiha/16"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gulistontechnopark.uz/ru/yonalishlar/ilm-fan/loyiha/16"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gulistontechnopark.uz/yonalishlar/ilm-fan/loyiha/16"/>
+  </url>
+  <url>
+    <loc>https://gulistontechnopark.uz/ru/yonalishlar/ilm-fan/loyiha/16</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="uz-Latn" href="https://gulistontechnopark.uz/yonalishlar/ilm-fan/loyiha/16"/>
+    <xhtml:link rel="alternate" hreflang="uz-Cyrl" href="https://gulistontechnopark.uz/cyr/yonalishlar/ilm-fan/loyiha/16"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gulistontechnopark.uz/ru/yonalishlar/ilm-fan/loyiha/16"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gulistontechnopark.uz/yonalishlar/ilm-fan/loyiha/16"/>
+  </url>
+  <url>
+    <loc>https://gulistontechnopark.uz/yonalishlar/ilm-fan/loyiha/17</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="uz-Latn" href="https://gulistontechnopark.uz/yonalishlar/ilm-fan/loyiha/17"/>
+    <xhtml:link rel="alternate" hreflang="uz-Cyrl" href="https://gulistontechnopark.uz/cyr/yonalishlar/ilm-fan/loyiha/17"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gulistontechnopark.uz/ru/yonalishlar/ilm-fan/loyiha/17"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gulistontechnopark.uz/yonalishlar/ilm-fan/loyiha/17"/>
+  </url>
+  <url>
+    <loc>https://gulistontechnopark.uz/cyr/yonalishlar/ilm-fan/loyiha/17</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="uz-Latn" href="https://gulistontechnopark.uz/yonalishlar/ilm-fan/loyiha/17"/>
+    <xhtml:link rel="alternate" hreflang="uz-Cyrl" href="https://gulistontechnopark.uz/cyr/yonalishlar/ilm-fan/loyiha/17"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gulistontechnopark.uz/ru/yonalishlar/ilm-fan/loyiha/17"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gulistontechnopark.uz/yonalishlar/ilm-fan/loyiha/17"/>
+  </url>
+  <url>
+    <loc>https://gulistontechnopark.uz/ru/yonalishlar/ilm-fan/loyiha/17</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="uz-Latn" href="https://gulistontechnopark.uz/yonalishlar/ilm-fan/loyiha/17"/>
+    <xhtml:link rel="alternate" hreflang="uz-Cyrl" href="https://gulistontechnopark.uz/cyr/yonalishlar/ilm-fan/loyiha/17"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gulistontechnopark.uz/ru/yonalishlar/ilm-fan/loyiha/17"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gulistontechnopark.uz/yonalishlar/ilm-fan/loyiha/17"/>
+  </url>
+  <url>
+    <loc>https://gulistontechnopark.uz/yonalishlar/ilm-fan/loyiha/18</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="uz-Latn" href="https://gulistontechnopark.uz/yonalishlar/ilm-fan/loyiha/18"/>
+    <xhtml:link rel="alternate" hreflang="uz-Cyrl" href="https://gulistontechnopark.uz/cyr/yonalishlar/ilm-fan/loyiha/18"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gulistontechnopark.uz/ru/yonalishlar/ilm-fan/loyiha/18"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gulistontechnopark.uz/yonalishlar/ilm-fan/loyiha/18"/>
+  </url>
+  <url>
+    <loc>https://gulistontechnopark.uz/cyr/yonalishlar/ilm-fan/loyiha/18</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="uz-Latn" href="https://gulistontechnopark.uz/yonalishlar/ilm-fan/loyiha/18"/>
+    <xhtml:link rel="alternate" hreflang="uz-Cyrl" href="https://gulistontechnopark.uz/cyr/yonalishlar/ilm-fan/loyiha/18"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gulistontechnopark.uz/ru/yonalishlar/ilm-fan/loyiha/18"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gulistontechnopark.uz/yonalishlar/ilm-fan/loyiha/18"/>
+  </url>
+  <url>
+    <loc>https://gulistontechnopark.uz/ru/yonalishlar/ilm-fan/loyiha/18</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="uz-Latn" href="https://gulistontechnopark.uz/yonalishlar/ilm-fan/loyiha/18"/>
+    <xhtml:link rel="alternate" hreflang="uz-Cyrl" href="https://gulistontechnopark.uz/cyr/yonalishlar/ilm-fan/loyiha/18"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gulistontechnopark.uz/ru/yonalishlar/ilm-fan/loyiha/18"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gulistontechnopark.uz/yonalishlar/ilm-fan/loyiha/18"/>
+  </url>
+  <url>
+    <loc>https://gulistontechnopark.uz/yonalishlar/ilm-fan/loyiha/19</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="uz-Latn" href="https://gulistontechnopark.uz/yonalishlar/ilm-fan/loyiha/19"/>
+    <xhtml:link rel="alternate" hreflang="uz-Cyrl" href="https://gulistontechnopark.uz/cyr/yonalishlar/ilm-fan/loyiha/19"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gulistontechnopark.uz/ru/yonalishlar/ilm-fan/loyiha/19"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gulistontechnopark.uz/yonalishlar/ilm-fan/loyiha/19"/>
+  </url>
+  <url>
+    <loc>https://gulistontechnopark.uz/cyr/yonalishlar/ilm-fan/loyiha/19</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="uz-Latn" href="https://gulistontechnopark.uz/yonalishlar/ilm-fan/loyiha/19"/>
+    <xhtml:link rel="alternate" hreflang="uz-Cyrl" href="https://gulistontechnopark.uz/cyr/yonalishlar/ilm-fan/loyiha/19"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gulistontechnopark.uz/ru/yonalishlar/ilm-fan/loyiha/19"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gulistontechnopark.uz/yonalishlar/ilm-fan/loyiha/19"/>
+  </url>
+  <url>
+    <loc>https://gulistontechnopark.uz/ru/yonalishlar/ilm-fan/loyiha/19</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="uz-Latn" href="https://gulistontechnopark.uz/yonalishlar/ilm-fan/loyiha/19"/>
+    <xhtml:link rel="alternate" hreflang="uz-Cyrl" href="https://gulistontechnopark.uz/cyr/yonalishlar/ilm-fan/loyiha/19"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gulistontechnopark.uz/ru/yonalishlar/ilm-fan/loyiha/19"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gulistontechnopark.uz/yonalishlar/ilm-fan/loyiha/19"/>
+  </url>
+  <url>
+    <loc>https://gulistontechnopark.uz/yonalishlar/ilm-fan/loyiha/20</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="uz-Latn" href="https://gulistontechnopark.uz/yonalishlar/ilm-fan/loyiha/20"/>
+    <xhtml:link rel="alternate" hreflang="uz-Cyrl" href="https://gulistontechnopark.uz/cyr/yonalishlar/ilm-fan/loyiha/20"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gulistontechnopark.uz/ru/yonalishlar/ilm-fan/loyiha/20"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gulistontechnopark.uz/yonalishlar/ilm-fan/loyiha/20"/>
+  </url>
+  <url>
+    <loc>https://gulistontechnopark.uz/cyr/yonalishlar/ilm-fan/loyiha/20</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="uz-Latn" href="https://gulistontechnopark.uz/yonalishlar/ilm-fan/loyiha/20"/>
+    <xhtml:link rel="alternate" hreflang="uz-Cyrl" href="https://gulistontechnopark.uz/cyr/yonalishlar/ilm-fan/loyiha/20"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gulistontechnopark.uz/ru/yonalishlar/ilm-fan/loyiha/20"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gulistontechnopark.uz/yonalishlar/ilm-fan/loyiha/20"/>
+  </url>
+  <url>
+    <loc>https://gulistontechnopark.uz/ru/yonalishlar/ilm-fan/loyiha/20</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="uz-Latn" href="https://gulistontechnopark.uz/yonalishlar/ilm-fan/loyiha/20"/>
+    <xhtml:link rel="alternate" hreflang="uz-Cyrl" href="https://gulistontechnopark.uz/cyr/yonalishlar/ilm-fan/loyiha/20"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gulistontechnopark.uz/ru/yonalishlar/ilm-fan/loyiha/20"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gulistontechnopark.uz/yonalishlar/ilm-fan/loyiha/20"/>
+  </url>
+  <url>
+    <loc>https://gulistontechnopark.uz/yonalishlar/ilm-fan/loyiha/21</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="uz-Latn" href="https://gulistontechnopark.uz/yonalishlar/ilm-fan/loyiha/21"/>
+    <xhtml:link rel="alternate" hreflang="uz-Cyrl" href="https://gulistontechnopark.uz/cyr/yonalishlar/ilm-fan/loyiha/21"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gulistontechnopark.uz/ru/yonalishlar/ilm-fan/loyiha/21"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gulistontechnopark.uz/yonalishlar/ilm-fan/loyiha/21"/>
+  </url>
+  <url>
+    <loc>https://gulistontechnopark.uz/cyr/yonalishlar/ilm-fan/loyiha/21</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="uz-Latn" href="https://gulistontechnopark.uz/yonalishlar/ilm-fan/loyiha/21"/>
+    <xhtml:link rel="alternate" hreflang="uz-Cyrl" href="https://gulistontechnopark.uz/cyr/yonalishlar/ilm-fan/loyiha/21"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gulistontechnopark.uz/ru/yonalishlar/ilm-fan/loyiha/21"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gulistontechnopark.uz/yonalishlar/ilm-fan/loyiha/21"/>
+  </url>
+  <url>
+    <loc>https://gulistontechnopark.uz/ru/yonalishlar/ilm-fan/loyiha/21</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="uz-Latn" href="https://gulistontechnopark.uz/yonalishlar/ilm-fan/loyiha/21"/>
+    <xhtml:link rel="alternate" hreflang="uz-Cyrl" href="https://gulistontechnopark.uz/cyr/yonalishlar/ilm-fan/loyiha/21"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gulistontechnopark.uz/ru/yonalishlar/ilm-fan/loyiha/21"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gulistontechnopark.uz/yonalishlar/ilm-fan/loyiha/21"/>
+  </url>
+  <url>
+    <loc>https://gulistontechnopark.uz/yonalishlar/ilm-fan/loyiha/22</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="uz-Latn" href="https://gulistontechnopark.uz/yonalishlar/ilm-fan/loyiha/22"/>
+    <xhtml:link rel="alternate" hreflang="uz-Cyrl" href="https://gulistontechnopark.uz/cyr/yonalishlar/ilm-fan/loyiha/22"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gulistontechnopark.uz/ru/yonalishlar/ilm-fan/loyiha/22"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gulistontechnopark.uz/yonalishlar/ilm-fan/loyiha/22"/>
+  </url>
+  <url>
+    <loc>https://gulistontechnopark.uz/cyr/yonalishlar/ilm-fan/loyiha/22</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="uz-Latn" href="https://gulistontechnopark.uz/yonalishlar/ilm-fan/loyiha/22"/>
+    <xhtml:link rel="alternate" hreflang="uz-Cyrl" href="https://gulistontechnopark.uz/cyr/yonalishlar/ilm-fan/loyiha/22"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gulistontechnopark.uz/ru/yonalishlar/ilm-fan/loyiha/22"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gulistontechnopark.uz/yonalishlar/ilm-fan/loyiha/22"/>
+  </url>
+  <url>
+    <loc>https://gulistontechnopark.uz/ru/yonalishlar/ilm-fan/loyiha/22</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="uz-Latn" href="https://gulistontechnopark.uz/yonalishlar/ilm-fan/loyiha/22"/>
+    <xhtml:link rel="alternate" hreflang="uz-Cyrl" href="https://gulistontechnopark.uz/cyr/yonalishlar/ilm-fan/loyiha/22"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gulistontechnopark.uz/ru/yonalishlar/ilm-fan/loyiha/22"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gulistontechnopark.uz/yonalishlar/ilm-fan/loyiha/22"/>
+  </url>
+  <url>
+    <loc>https://gulistontechnopark.uz/yonalishlar/ilm-fan/loyiha/23</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="uz-Latn" href="https://gulistontechnopark.uz/yonalishlar/ilm-fan/loyiha/23"/>
+    <xhtml:link rel="alternate" hreflang="uz-Cyrl" href="https://gulistontechnopark.uz/cyr/yonalishlar/ilm-fan/loyiha/23"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gulistontechnopark.uz/ru/yonalishlar/ilm-fan/loyiha/23"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gulistontechnopark.uz/yonalishlar/ilm-fan/loyiha/23"/>
+  </url>
+  <url>
+    <loc>https://gulistontechnopark.uz/cyr/yonalishlar/ilm-fan/loyiha/23</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="uz-Latn" href="https://gulistontechnopark.uz/yonalishlar/ilm-fan/loyiha/23"/>
+    <xhtml:link rel="alternate" hreflang="uz-Cyrl" href="https://gulistontechnopark.uz/cyr/yonalishlar/ilm-fan/loyiha/23"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gulistontechnopark.uz/ru/yonalishlar/ilm-fan/loyiha/23"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gulistontechnopark.uz/yonalishlar/ilm-fan/loyiha/23"/>
+  </url>
+  <url>
+    <loc>https://gulistontechnopark.uz/ru/yonalishlar/ilm-fan/loyiha/23</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="uz-Latn" href="https://gulistontechnopark.uz/yonalishlar/ilm-fan/loyiha/23"/>
+    <xhtml:link rel="alternate" hreflang="uz-Cyrl" href="https://gulistontechnopark.uz/cyr/yonalishlar/ilm-fan/loyiha/23"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gulistontechnopark.uz/ru/yonalishlar/ilm-fan/loyiha/23"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gulistontechnopark.uz/yonalishlar/ilm-fan/loyiha/23"/>
+  </url>
+  <url>
+    <loc>https://gulistontechnopark.uz/yonalishlar/ilm-fan/loyiha/24</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="uz-Latn" href="https://gulistontechnopark.uz/yonalishlar/ilm-fan/loyiha/24"/>
+    <xhtml:link rel="alternate" hreflang="uz-Cyrl" href="https://gulistontechnopark.uz/cyr/yonalishlar/ilm-fan/loyiha/24"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gulistontechnopark.uz/ru/yonalishlar/ilm-fan/loyiha/24"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gulistontechnopark.uz/yonalishlar/ilm-fan/loyiha/24"/>
+  </url>
+  <url>
+    <loc>https://gulistontechnopark.uz/cyr/yonalishlar/ilm-fan/loyiha/24</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="uz-Latn" href="https://gulistontechnopark.uz/yonalishlar/ilm-fan/loyiha/24"/>
+    <xhtml:link rel="alternate" hreflang="uz-Cyrl" href="https://gulistontechnopark.uz/cyr/yonalishlar/ilm-fan/loyiha/24"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gulistontechnopark.uz/ru/yonalishlar/ilm-fan/loyiha/24"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gulistontechnopark.uz/yonalishlar/ilm-fan/loyiha/24"/>
+  </url>
+  <url>
+    <loc>https://gulistontechnopark.uz/ru/yonalishlar/ilm-fan/loyiha/24</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="uz-Latn" href="https://gulistontechnopark.uz/yonalishlar/ilm-fan/loyiha/24"/>
+    <xhtml:link rel="alternate" hreflang="uz-Cyrl" href="https://gulistontechnopark.uz/cyr/yonalishlar/ilm-fan/loyiha/24"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gulistontechnopark.uz/ru/yonalishlar/ilm-fan/loyiha/24"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gulistontechnopark.uz/yonalishlar/ilm-fan/loyiha/24"/>
+  </url>
+  <url>
+    <loc>https://gulistontechnopark.uz/yonalishlar/ilm-fan/loyiha/25</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="uz-Latn" href="https://gulistontechnopark.uz/yonalishlar/ilm-fan/loyiha/25"/>
+    <xhtml:link rel="alternate" hreflang="uz-Cyrl" href="https://gulistontechnopark.uz/cyr/yonalishlar/ilm-fan/loyiha/25"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gulistontechnopark.uz/ru/yonalishlar/ilm-fan/loyiha/25"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gulistontechnopark.uz/yonalishlar/ilm-fan/loyiha/25"/>
+  </url>
+  <url>
+    <loc>https://gulistontechnopark.uz/cyr/yonalishlar/ilm-fan/loyiha/25</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="uz-Latn" href="https://gulistontechnopark.uz/yonalishlar/ilm-fan/loyiha/25"/>
+    <xhtml:link rel="alternate" hreflang="uz-Cyrl" href="https://gulistontechnopark.uz/cyr/yonalishlar/ilm-fan/loyiha/25"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gulistontechnopark.uz/ru/yonalishlar/ilm-fan/loyiha/25"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gulistontechnopark.uz/yonalishlar/ilm-fan/loyiha/25"/>
+  </url>
+  <url>
+    <loc>https://gulistontechnopark.uz/ru/yonalishlar/ilm-fan/loyiha/25</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="uz-Latn" href="https://gulistontechnopark.uz/yonalishlar/ilm-fan/loyiha/25"/>
+    <xhtml:link rel="alternate" hreflang="uz-Cyrl" href="https://gulistontechnopark.uz/cyr/yonalishlar/ilm-fan/loyiha/25"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gulistontechnopark.uz/ru/yonalishlar/ilm-fan/loyiha/25"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gulistontechnopark.uz/yonalishlar/ilm-fan/loyiha/25"/>
+  </url>
+  <url>
+    <loc>https://gulistontechnopark.uz/yonalishlar/ilm-fan/loyiha/26</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="uz-Latn" href="https://gulistontechnopark.uz/yonalishlar/ilm-fan/loyiha/26"/>
+    <xhtml:link rel="alternate" hreflang="uz-Cyrl" href="https://gulistontechnopark.uz/cyr/yonalishlar/ilm-fan/loyiha/26"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gulistontechnopark.uz/ru/yonalishlar/ilm-fan/loyiha/26"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gulistontechnopark.uz/yonalishlar/ilm-fan/loyiha/26"/>
+  </url>
+  <url>
+    <loc>https://gulistontechnopark.uz/cyr/yonalishlar/ilm-fan/loyiha/26</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="uz-Latn" href="https://gulistontechnopark.uz/yonalishlar/ilm-fan/loyiha/26"/>
+    <xhtml:link rel="alternate" hreflang="uz-Cyrl" href="https://gulistontechnopark.uz/cyr/yonalishlar/ilm-fan/loyiha/26"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gulistontechnopark.uz/ru/yonalishlar/ilm-fan/loyiha/26"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gulistontechnopark.uz/yonalishlar/ilm-fan/loyiha/26"/>
+  </url>
+  <url>
+    <loc>https://gulistontechnopark.uz/ru/yonalishlar/ilm-fan/loyiha/26</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="uz-Latn" href="https://gulistontechnopark.uz/yonalishlar/ilm-fan/loyiha/26"/>
+    <xhtml:link rel="alternate" hreflang="uz-Cyrl" href="https://gulistontechnopark.uz/cyr/yonalishlar/ilm-fan/loyiha/26"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gulistontechnopark.uz/ru/yonalishlar/ilm-fan/loyiha/26"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gulistontechnopark.uz/yonalishlar/ilm-fan/loyiha/26"/>
+  </url>
+  <url>
+    <loc>https://gulistontechnopark.uz/yonalishlar/ilm-fan/loyiha/27</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="uz-Latn" href="https://gulistontechnopark.uz/yonalishlar/ilm-fan/loyiha/27"/>
+    <xhtml:link rel="alternate" hreflang="uz-Cyrl" href="https://gulistontechnopark.uz/cyr/yonalishlar/ilm-fan/loyiha/27"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gulistontechnopark.uz/ru/yonalishlar/ilm-fan/loyiha/27"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gulistontechnopark.uz/yonalishlar/ilm-fan/loyiha/27"/>
+  </url>
+  <url>
+    <loc>https://gulistontechnopark.uz/cyr/yonalishlar/ilm-fan/loyiha/27</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="uz-Latn" href="https://gulistontechnopark.uz/yonalishlar/ilm-fan/loyiha/27"/>
+    <xhtml:link rel="alternate" hreflang="uz-Cyrl" href="https://gulistontechnopark.uz/cyr/yonalishlar/ilm-fan/loyiha/27"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gulistontechnopark.uz/ru/yonalishlar/ilm-fan/loyiha/27"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gulistontechnopark.uz/yonalishlar/ilm-fan/loyiha/27"/>
+  </url>
+  <url>
+    <loc>https://gulistontechnopark.uz/ru/yonalishlar/ilm-fan/loyiha/27</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="uz-Latn" href="https://gulistontechnopark.uz/yonalishlar/ilm-fan/loyiha/27"/>
+    <xhtml:link rel="alternate" hreflang="uz-Cyrl" href="https://gulistontechnopark.uz/cyr/yonalishlar/ilm-fan/loyiha/27"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gulistontechnopark.uz/ru/yonalishlar/ilm-fan/loyiha/27"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gulistontechnopark.uz/yonalishlar/ilm-fan/loyiha/27"/>
+  </url>
+  <url>
+    <loc>https://gulistontechnopark.uz/yonalishlar/ilm-fan/loyiha/28</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="uz-Latn" href="https://gulistontechnopark.uz/yonalishlar/ilm-fan/loyiha/28"/>
+    <xhtml:link rel="alternate" hreflang="uz-Cyrl" href="https://gulistontechnopark.uz/cyr/yonalishlar/ilm-fan/loyiha/28"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gulistontechnopark.uz/ru/yonalishlar/ilm-fan/loyiha/28"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gulistontechnopark.uz/yonalishlar/ilm-fan/loyiha/28"/>
+  </url>
+  <url>
+    <loc>https://gulistontechnopark.uz/cyr/yonalishlar/ilm-fan/loyiha/28</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="uz-Latn" href="https://gulistontechnopark.uz/yonalishlar/ilm-fan/loyiha/28"/>
+    <xhtml:link rel="alternate" hreflang="uz-Cyrl" href="https://gulistontechnopark.uz/cyr/yonalishlar/ilm-fan/loyiha/28"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gulistontechnopark.uz/ru/yonalishlar/ilm-fan/loyiha/28"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gulistontechnopark.uz/yonalishlar/ilm-fan/loyiha/28"/>
+  </url>
+  <url>
+    <loc>https://gulistontechnopark.uz/ru/yonalishlar/ilm-fan/loyiha/28</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="uz-Latn" href="https://gulistontechnopark.uz/yonalishlar/ilm-fan/loyiha/28"/>
+    <xhtml:link rel="alternate" hreflang="uz-Cyrl" href="https://gulistontechnopark.uz/cyr/yonalishlar/ilm-fan/loyiha/28"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gulistontechnopark.uz/ru/yonalishlar/ilm-fan/loyiha/28"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gulistontechnopark.uz/yonalishlar/ilm-fan/loyiha/28"/>
+  </url>
+  <url>
+    <loc>https://gulistontechnopark.uz/yonalishlar/ilm-fan/loyiha/29</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="uz-Latn" href="https://gulistontechnopark.uz/yonalishlar/ilm-fan/loyiha/29"/>
+    <xhtml:link rel="alternate" hreflang="uz-Cyrl" href="https://gulistontechnopark.uz/cyr/yonalishlar/ilm-fan/loyiha/29"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gulistontechnopark.uz/ru/yonalishlar/ilm-fan/loyiha/29"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gulistontechnopark.uz/yonalishlar/ilm-fan/loyiha/29"/>
+  </url>
+  <url>
+    <loc>https://gulistontechnopark.uz/cyr/yonalishlar/ilm-fan/loyiha/29</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="uz-Latn" href="https://gulistontechnopark.uz/yonalishlar/ilm-fan/loyiha/29"/>
+    <xhtml:link rel="alternate" hreflang="uz-Cyrl" href="https://gulistontechnopark.uz/cyr/yonalishlar/ilm-fan/loyiha/29"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gulistontechnopark.uz/ru/yonalishlar/ilm-fan/loyiha/29"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gulistontechnopark.uz/yonalishlar/ilm-fan/loyiha/29"/>
+  </url>
+  <url>
+    <loc>https://gulistontechnopark.uz/ru/yonalishlar/ilm-fan/loyiha/29</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="uz-Latn" href="https://gulistontechnopark.uz/yonalishlar/ilm-fan/loyiha/29"/>
+    <xhtml:link rel="alternate" hreflang="uz-Cyrl" href="https://gulistontechnopark.uz/cyr/yonalishlar/ilm-fan/loyiha/29"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gulistontechnopark.uz/ru/yonalishlar/ilm-fan/loyiha/29"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gulistontechnopark.uz/yonalishlar/ilm-fan/loyiha/29"/>
+  </url>
+  <url>
+    <loc>https://gulistontechnopark.uz/yonalishlar/tadbirkorlar/rezident/307210951</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="uz-Latn" href="https://gulistontechnopark.uz/yonalishlar/tadbirkorlar/rezident/307210951"/>
+    <xhtml:link rel="alternate" hreflang="uz-Cyrl" href="https://gulistontechnopark.uz/cyr/yonalishlar/tadbirkorlar/rezident/307210951"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gulistontechnopark.uz/ru/yonalishlar/tadbirkorlar/rezident/307210951"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gulistontechnopark.uz/yonalishlar/tadbirkorlar/rezident/307210951"/>
+  </url>
+  <url>
+    <loc>https://gulistontechnopark.uz/cyr/yonalishlar/tadbirkorlar/rezident/307210951</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="uz-Latn" href="https://gulistontechnopark.uz/yonalishlar/tadbirkorlar/rezident/307210951"/>
+    <xhtml:link rel="alternate" hreflang="uz-Cyrl" href="https://gulistontechnopark.uz/cyr/yonalishlar/tadbirkorlar/rezident/307210951"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gulistontechnopark.uz/ru/yonalishlar/tadbirkorlar/rezident/307210951"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gulistontechnopark.uz/yonalishlar/tadbirkorlar/rezident/307210951"/>
+  </url>
+  <url>
+    <loc>https://gulistontechnopark.uz/ru/yonalishlar/tadbirkorlar/rezident/307210951</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="uz-Latn" href="https://gulistontechnopark.uz/yonalishlar/tadbirkorlar/rezident/307210951"/>
+    <xhtml:link rel="alternate" hreflang="uz-Cyrl" href="https://gulistontechnopark.uz/cyr/yonalishlar/tadbirkorlar/rezident/307210951"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gulistontechnopark.uz/ru/yonalishlar/tadbirkorlar/rezident/307210951"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gulistontechnopark.uz/yonalishlar/tadbirkorlar/rezident/307210951"/>
+  </url>
+  <url>
+    <loc>https://gulistontechnopark.uz/yonalishlar/tadbirkorlar/rezident/306667462</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="uz-Latn" href="https://gulistontechnopark.uz/yonalishlar/tadbirkorlar/rezident/306667462"/>
+    <xhtml:link rel="alternate" hreflang="uz-Cyrl" href="https://gulistontechnopark.uz/cyr/yonalishlar/tadbirkorlar/rezident/306667462"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gulistontechnopark.uz/ru/yonalishlar/tadbirkorlar/rezident/306667462"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gulistontechnopark.uz/yonalishlar/tadbirkorlar/rezident/306667462"/>
+  </url>
+  <url>
+    <loc>https://gulistontechnopark.uz/cyr/yonalishlar/tadbirkorlar/rezident/306667462</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="uz-Latn" href="https://gulistontechnopark.uz/yonalishlar/tadbirkorlar/rezident/306667462"/>
+    <xhtml:link rel="alternate" hreflang="uz-Cyrl" href="https://gulistontechnopark.uz/cyr/yonalishlar/tadbirkorlar/rezident/306667462"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gulistontechnopark.uz/ru/yonalishlar/tadbirkorlar/rezident/306667462"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gulistontechnopark.uz/yonalishlar/tadbirkorlar/rezident/306667462"/>
+  </url>
+  <url>
+    <loc>https://gulistontechnopark.uz/ru/yonalishlar/tadbirkorlar/rezident/306667462</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="uz-Latn" href="https://gulistontechnopark.uz/yonalishlar/tadbirkorlar/rezident/306667462"/>
+    <xhtml:link rel="alternate" hreflang="uz-Cyrl" href="https://gulistontechnopark.uz/cyr/yonalishlar/tadbirkorlar/rezident/306667462"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gulistontechnopark.uz/ru/yonalishlar/tadbirkorlar/rezident/306667462"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gulistontechnopark.uz/yonalishlar/tadbirkorlar/rezident/306667462"/>
+  </url>
+  <url>
+    <loc>https://gulistontechnopark.uz/yonalishlar/tadbirkorlar/rezident/204581014</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="uz-Latn" href="https://gulistontechnopark.uz/yonalishlar/tadbirkorlar/rezident/204581014"/>
+    <xhtml:link rel="alternate" hreflang="uz-Cyrl" href="https://gulistontechnopark.uz/cyr/yonalishlar/tadbirkorlar/rezident/204581014"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gulistontechnopark.uz/ru/yonalishlar/tadbirkorlar/rezident/204581014"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gulistontechnopark.uz/yonalishlar/tadbirkorlar/rezident/204581014"/>
+  </url>
+  <url>
+    <loc>https://gulistontechnopark.uz/cyr/yonalishlar/tadbirkorlar/rezident/204581014</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="uz-Latn" href="https://gulistontechnopark.uz/yonalishlar/tadbirkorlar/rezident/204581014"/>
+    <xhtml:link rel="alternate" hreflang="uz-Cyrl" href="https://gulistontechnopark.uz/cyr/yonalishlar/tadbirkorlar/rezident/204581014"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gulistontechnopark.uz/ru/yonalishlar/tadbirkorlar/rezident/204581014"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gulistontechnopark.uz/yonalishlar/tadbirkorlar/rezident/204581014"/>
+  </url>
+  <url>
+    <loc>https://gulistontechnopark.uz/ru/yonalishlar/tadbirkorlar/rezident/204581014</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="uz-Latn" href="https://gulistontechnopark.uz/yonalishlar/tadbirkorlar/rezident/204581014"/>
+    <xhtml:link rel="alternate" hreflang="uz-Cyrl" href="https://gulistontechnopark.uz/cyr/yonalishlar/tadbirkorlar/rezident/204581014"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gulistontechnopark.uz/ru/yonalishlar/tadbirkorlar/rezident/204581014"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gulistontechnopark.uz/yonalishlar/tadbirkorlar/rezident/204581014"/>
+  </url>
+  <url>
+    <loc>https://gulistontechnopark.uz/yonalishlar/tadbirkorlar/rezident/306491501</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="uz-Latn" href="https://gulistontechnopark.uz/yonalishlar/tadbirkorlar/rezident/306491501"/>
+    <xhtml:link rel="alternate" hreflang="uz-Cyrl" href="https://gulistontechnopark.uz/cyr/yonalishlar/tadbirkorlar/rezident/306491501"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gulistontechnopark.uz/ru/yonalishlar/tadbirkorlar/rezident/306491501"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gulistontechnopark.uz/yonalishlar/tadbirkorlar/rezident/306491501"/>
+  </url>
+  <url>
+    <loc>https://gulistontechnopark.uz/cyr/yonalishlar/tadbirkorlar/rezident/306491501</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="uz-Latn" href="https://gulistontechnopark.uz/yonalishlar/tadbirkorlar/rezident/306491501"/>
+    <xhtml:link rel="alternate" hreflang="uz-Cyrl" href="https://gulistontechnopark.uz/cyr/yonalishlar/tadbirkorlar/rezident/306491501"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gulistontechnopark.uz/ru/yonalishlar/tadbirkorlar/rezident/306491501"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gulistontechnopark.uz/yonalishlar/tadbirkorlar/rezident/306491501"/>
+  </url>
+  <url>
+    <loc>https://gulistontechnopark.uz/ru/yonalishlar/tadbirkorlar/rezident/306491501</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="uz-Latn" href="https://gulistontechnopark.uz/yonalishlar/tadbirkorlar/rezident/306491501"/>
+    <xhtml:link rel="alternate" hreflang="uz-Cyrl" href="https://gulistontechnopark.uz/cyr/yonalishlar/tadbirkorlar/rezident/306491501"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gulistontechnopark.uz/ru/yonalishlar/tadbirkorlar/rezident/306491501"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gulistontechnopark.uz/yonalishlar/tadbirkorlar/rezident/306491501"/>
+  </url>
+  <url>
+    <loc>https://gulistontechnopark.uz/yonalishlar/tadbirkorlar/rezident/308792426</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="uz-Latn" href="https://gulistontechnopark.uz/yonalishlar/tadbirkorlar/rezident/308792426"/>
+    <xhtml:link rel="alternate" hreflang="uz-Cyrl" href="https://gulistontechnopark.uz/cyr/yonalishlar/tadbirkorlar/rezident/308792426"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gulistontechnopark.uz/ru/yonalishlar/tadbirkorlar/rezident/308792426"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gulistontechnopark.uz/yonalishlar/tadbirkorlar/rezident/308792426"/>
+  </url>
+  <url>
+    <loc>https://gulistontechnopark.uz/cyr/yonalishlar/tadbirkorlar/rezident/308792426</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="uz-Latn" href="https://gulistontechnopark.uz/yonalishlar/tadbirkorlar/rezident/308792426"/>
+    <xhtml:link rel="alternate" hreflang="uz-Cyrl" href="https://gulistontechnopark.uz/cyr/yonalishlar/tadbirkorlar/rezident/308792426"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gulistontechnopark.uz/ru/yonalishlar/tadbirkorlar/rezident/308792426"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gulistontechnopark.uz/yonalishlar/tadbirkorlar/rezident/308792426"/>
+  </url>
+  <url>
+    <loc>https://gulistontechnopark.uz/ru/yonalishlar/tadbirkorlar/rezident/308792426</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="uz-Latn" href="https://gulistontechnopark.uz/yonalishlar/tadbirkorlar/rezident/308792426"/>
+    <xhtml:link rel="alternate" hreflang="uz-Cyrl" href="https://gulistontechnopark.uz/cyr/yonalishlar/tadbirkorlar/rezident/308792426"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gulistontechnopark.uz/ru/yonalishlar/tadbirkorlar/rezident/308792426"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gulistontechnopark.uz/yonalishlar/tadbirkorlar/rezident/308792426"/>
+  </url>
+  <url>
+    <loc>https://gulistontechnopark.uz/yonalishlar/tadbirkorlar/rezident/310606118</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="uz-Latn" href="https://gulistontechnopark.uz/yonalishlar/tadbirkorlar/rezident/310606118"/>
+    <xhtml:link rel="alternate" hreflang="uz-Cyrl" href="https://gulistontechnopark.uz/cyr/yonalishlar/tadbirkorlar/rezident/310606118"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gulistontechnopark.uz/ru/yonalishlar/tadbirkorlar/rezident/310606118"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gulistontechnopark.uz/yonalishlar/tadbirkorlar/rezident/310606118"/>
+  </url>
+  <url>
+    <loc>https://gulistontechnopark.uz/cyr/yonalishlar/tadbirkorlar/rezident/310606118</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="uz-Latn" href="https://gulistontechnopark.uz/yonalishlar/tadbirkorlar/rezident/310606118"/>
+    <xhtml:link rel="alternate" hreflang="uz-Cyrl" href="https://gulistontechnopark.uz/cyr/yonalishlar/tadbirkorlar/rezident/310606118"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gulistontechnopark.uz/ru/yonalishlar/tadbirkorlar/rezident/310606118"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gulistontechnopark.uz/yonalishlar/tadbirkorlar/rezident/310606118"/>
+  </url>
+  <url>
+    <loc>https://gulistontechnopark.uz/ru/yonalishlar/tadbirkorlar/rezident/310606118</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="uz-Latn" href="https://gulistontechnopark.uz/yonalishlar/tadbirkorlar/rezident/310606118"/>
+    <xhtml:link rel="alternate" hreflang="uz-Cyrl" href="https://gulistontechnopark.uz/cyr/yonalishlar/tadbirkorlar/rezident/310606118"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gulistontechnopark.uz/ru/yonalishlar/tadbirkorlar/rezident/310606118"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gulistontechnopark.uz/yonalishlar/tadbirkorlar/rezident/310606118"/>
+  </url>
+  <url>
+    <loc>https://gulistontechnopark.uz/yonalishlar/tadbirkorlar/rezident/311291456</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="uz-Latn" href="https://gulistontechnopark.uz/yonalishlar/tadbirkorlar/rezident/311291456"/>
+    <xhtml:link rel="alternate" hreflang="uz-Cyrl" href="https://gulistontechnopark.uz/cyr/yonalishlar/tadbirkorlar/rezident/311291456"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gulistontechnopark.uz/ru/yonalishlar/tadbirkorlar/rezident/311291456"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gulistontechnopark.uz/yonalishlar/tadbirkorlar/rezident/311291456"/>
+  </url>
+  <url>
+    <loc>https://gulistontechnopark.uz/cyr/yonalishlar/tadbirkorlar/rezident/311291456</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="uz-Latn" href="https://gulistontechnopark.uz/yonalishlar/tadbirkorlar/rezident/311291456"/>
+    <xhtml:link rel="alternate" hreflang="uz-Cyrl" href="https://gulistontechnopark.uz/cyr/yonalishlar/tadbirkorlar/rezident/311291456"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gulistontechnopark.uz/ru/yonalishlar/tadbirkorlar/rezident/311291456"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gulistontechnopark.uz/yonalishlar/tadbirkorlar/rezident/311291456"/>
+  </url>
+  <url>
+    <loc>https://gulistontechnopark.uz/ru/yonalishlar/tadbirkorlar/rezident/311291456</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="uz-Latn" href="https://gulistontechnopark.uz/yonalishlar/tadbirkorlar/rezident/311291456"/>
+    <xhtml:link rel="alternate" hreflang="uz-Cyrl" href="https://gulistontechnopark.uz/cyr/yonalishlar/tadbirkorlar/rezident/311291456"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gulistontechnopark.uz/ru/yonalishlar/tadbirkorlar/rezident/311291456"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gulistontechnopark.uz/yonalishlar/tadbirkorlar/rezident/311291456"/>
+  </url>
+  <url>
+    <loc>https://gulistontechnopark.uz/yonalishlar/tadbirkorlar/rezident/308989020</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="uz-Latn" href="https://gulistontechnopark.uz/yonalishlar/tadbirkorlar/rezident/308989020"/>
+    <xhtml:link rel="alternate" hreflang="uz-Cyrl" href="https://gulistontechnopark.uz/cyr/yonalishlar/tadbirkorlar/rezident/308989020"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gulistontechnopark.uz/ru/yonalishlar/tadbirkorlar/rezident/308989020"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gulistontechnopark.uz/yonalishlar/tadbirkorlar/rezident/308989020"/>
+  </url>
+  <url>
+    <loc>https://gulistontechnopark.uz/cyr/yonalishlar/tadbirkorlar/rezident/308989020</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="uz-Latn" href="https://gulistontechnopark.uz/yonalishlar/tadbirkorlar/rezident/308989020"/>
+    <xhtml:link rel="alternate" hreflang="uz-Cyrl" href="https://gulistontechnopark.uz/cyr/yonalishlar/tadbirkorlar/rezident/308989020"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gulistontechnopark.uz/ru/yonalishlar/tadbirkorlar/rezident/308989020"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gulistontechnopark.uz/yonalishlar/tadbirkorlar/rezident/308989020"/>
+  </url>
+  <url>
+    <loc>https://gulistontechnopark.uz/ru/yonalishlar/tadbirkorlar/rezident/308989020</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="uz-Latn" href="https://gulistontechnopark.uz/yonalishlar/tadbirkorlar/rezident/308989020"/>
+    <xhtml:link rel="alternate" hreflang="uz-Cyrl" href="https://gulistontechnopark.uz/cyr/yonalishlar/tadbirkorlar/rezident/308989020"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gulistontechnopark.uz/ru/yonalishlar/tadbirkorlar/rezident/308989020"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gulistontechnopark.uz/yonalishlar/tadbirkorlar/rezident/308989020"/>
+  </url>
+  <url>
+    <loc>https://gulistontechnopark.uz/yonalishlar/tadbirkorlar/rezident/309311057</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="uz-Latn" href="https://gulistontechnopark.uz/yonalishlar/tadbirkorlar/rezident/309311057"/>
+    <xhtml:link rel="alternate" hreflang="uz-Cyrl" href="https://gulistontechnopark.uz/cyr/yonalishlar/tadbirkorlar/rezident/309311057"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gulistontechnopark.uz/ru/yonalishlar/tadbirkorlar/rezident/309311057"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gulistontechnopark.uz/yonalishlar/tadbirkorlar/rezident/309311057"/>
+  </url>
+  <url>
+    <loc>https://gulistontechnopark.uz/cyr/yonalishlar/tadbirkorlar/rezident/309311057</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="uz-Latn" href="https://gulistontechnopark.uz/yonalishlar/tadbirkorlar/rezident/309311057"/>
+    <xhtml:link rel="alternate" hreflang="uz-Cyrl" href="https://gulistontechnopark.uz/cyr/yonalishlar/tadbirkorlar/rezident/309311057"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gulistontechnopark.uz/ru/yonalishlar/tadbirkorlar/rezident/309311057"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gulistontechnopark.uz/yonalishlar/tadbirkorlar/rezident/309311057"/>
+  </url>
+  <url>
+    <loc>https://gulistontechnopark.uz/ru/yonalishlar/tadbirkorlar/rezident/309311057</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="uz-Latn" href="https://gulistontechnopark.uz/yonalishlar/tadbirkorlar/rezident/309311057"/>
+    <xhtml:link rel="alternate" hreflang="uz-Cyrl" href="https://gulistontechnopark.uz/cyr/yonalishlar/tadbirkorlar/rezident/309311057"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gulistontechnopark.uz/ru/yonalishlar/tadbirkorlar/rezident/309311057"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gulistontechnopark.uz/yonalishlar/tadbirkorlar/rezident/309311057"/>
+  </url>
+  <url>
+    <loc>https://gulistontechnopark.uz/yonalishlar/tadbirkorlar/rezident/204732465</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="uz-Latn" href="https://gulistontechnopark.uz/yonalishlar/tadbirkorlar/rezident/204732465"/>
+    <xhtml:link rel="alternate" hreflang="uz-Cyrl" href="https://gulistontechnopark.uz/cyr/yonalishlar/tadbirkorlar/rezident/204732465"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gulistontechnopark.uz/ru/yonalishlar/tadbirkorlar/rezident/204732465"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gulistontechnopark.uz/yonalishlar/tadbirkorlar/rezident/204732465"/>
+  </url>
+  <url>
+    <loc>https://gulistontechnopark.uz/cyr/yonalishlar/tadbirkorlar/rezident/204732465</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="uz-Latn" href="https://gulistontechnopark.uz/yonalishlar/tadbirkorlar/rezident/204732465"/>
+    <xhtml:link rel="alternate" hreflang="uz-Cyrl" href="https://gulistontechnopark.uz/cyr/yonalishlar/tadbirkorlar/rezident/204732465"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gulistontechnopark.uz/ru/yonalishlar/tadbirkorlar/rezident/204732465"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gulistontechnopark.uz/yonalishlar/tadbirkorlar/rezident/204732465"/>
+  </url>
+  <url>
+    <loc>https://gulistontechnopark.uz/ru/yonalishlar/tadbirkorlar/rezident/204732465</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="uz-Latn" href="https://gulistontechnopark.uz/yonalishlar/tadbirkorlar/rezident/204732465"/>
+    <xhtml:link rel="alternate" hreflang="uz-Cyrl" href="https://gulistontechnopark.uz/cyr/yonalishlar/tadbirkorlar/rezident/204732465"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gulistontechnopark.uz/ru/yonalishlar/tadbirkorlar/rezident/204732465"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gulistontechnopark.uz/yonalishlar/tadbirkorlar/rezident/204732465"/>
+  </url>
+  <url>
+    <loc>https://gulistontechnopark.uz/yonalishlar/tadbirkorlar/rezident/301298103</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="uz-Latn" href="https://gulistontechnopark.uz/yonalishlar/tadbirkorlar/rezident/301298103"/>
+    <xhtml:link rel="alternate" hreflang="uz-Cyrl" href="https://gulistontechnopark.uz/cyr/yonalishlar/tadbirkorlar/rezident/301298103"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gulistontechnopark.uz/ru/yonalishlar/tadbirkorlar/rezident/301298103"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gulistontechnopark.uz/yonalishlar/tadbirkorlar/rezident/301298103"/>
+  </url>
+  <url>
+    <loc>https://gulistontechnopark.uz/cyr/yonalishlar/tadbirkorlar/rezident/301298103</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="uz-Latn" href="https://gulistontechnopark.uz/yonalishlar/tadbirkorlar/rezident/301298103"/>
+    <xhtml:link rel="alternate" hreflang="uz-Cyrl" href="https://gulistontechnopark.uz/cyr/yonalishlar/tadbirkorlar/rezident/301298103"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gulistontechnopark.uz/ru/yonalishlar/tadbirkorlar/rezident/301298103"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gulistontechnopark.uz/yonalishlar/tadbirkorlar/rezident/301298103"/>
+  </url>
+  <url>
+    <loc>https://gulistontechnopark.uz/ru/yonalishlar/tadbirkorlar/rezident/301298103</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="uz-Latn" href="https://gulistontechnopark.uz/yonalishlar/tadbirkorlar/rezident/301298103"/>
+    <xhtml:link rel="alternate" hreflang="uz-Cyrl" href="https://gulistontechnopark.uz/cyr/yonalishlar/tadbirkorlar/rezident/301298103"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gulistontechnopark.uz/ru/yonalishlar/tadbirkorlar/rezident/301298103"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gulistontechnopark.uz/yonalishlar/tadbirkorlar/rezident/301298103"/>
+  </url>
 </urlset>

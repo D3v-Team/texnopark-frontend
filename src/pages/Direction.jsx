@@ -4,6 +4,7 @@ import { L, useLang } from '../i18n/LangContext';
 import { Button, Reveal, SectionHead, cx, useDate } from '../components/ui';
 import { Icon } from '../lib/icons';
 import Seo from '../components/Seo';
+import { directionSeo } from '../seo/pages';
 import MediaGallery from '../components/sections/MediaGallery';
 import StartupProjects from '../components/sections/StartupProjects';
 import InnovationProjects from '../components/sections/InnovationProjects';
@@ -51,7 +52,7 @@ export default function Direction() {
 
   return (
     <>
-      <Seo title={L(`${d.title.uz} — Гулистон ёшлар технопарки`, `${d.title.ru} — Гулистанский молодёжный технопарк`)} description={d.lead} />
+      <Seo {...directionSeo(d)} />
 
       {/* HERO */}
       <section className="relative overflow-hidden pb-14 pt-32 sm:pt-40">

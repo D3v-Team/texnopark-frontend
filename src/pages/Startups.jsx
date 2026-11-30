@@ -5,6 +5,7 @@ import { L, useLang } from '../i18n/LangContext';
 import { Badge, Button, PageHero, Reveal, SectionHead, TiltCard, cx } from '../components/ui';
 import { Icon, InstagramIcon, TelegramIcon, YoutubeIcon, FacebookIcon } from '../lib/icons';
 import Seo from '../components/Seo';
+import { SEO } from '../seo/pages';
 import { StartupForm } from '../components/forms/SimpleForms';
 import { CtaBand, Roadmap } from '../components/sections/shared';
 import { BUSINESS_PLAN, CRITERIA, IDEA_QUESTIONS, IP_TYPES, PITCH_DECK, PROGRAMS, SMM_SERVICES, TECHS } from '../data/content';
@@ -387,10 +388,7 @@ export default function Startups() {
 
   return (
     <>
-      <Seo
-        title={L('Стартаплар учун — инкубация ва акселерация · Ёшлар технопарки', 'Стартапам — инкубация и акселерация · Молодёжный технопарк')}
-        description={L('Пре-инкубация, инкубация ва акселерация дастурлари. Лабораториялар, менторлар, SMM жамоаси ва инвесторлар билан учрашувлар.', 'Программы преинкубации, инкубации и акселерации. Лаборатории, менторы, SMM-команда и встречи с инвесторами.')}
-      />
+      <Seo {...SEO.startaplar} />
       <PageHero
         eyebrow={L('Ғоя муаллифлари ва стартаплар учун', 'Для авторов идей и стартапов')}
         title={

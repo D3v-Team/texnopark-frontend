@@ -1,0 +1,15 @@
+{
+  "name": "Guliston yoshlar texnoparki",
+  "short_name": "Texnopark",
+  "description": "Guliston yoshlar texnoparki — startaplar, laboratoriyalar va tadbirkorlar uchun innovatsion yechimlar. Sirdaryo viloyati.",
+  "lang": "uz-Latn",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#040815",
+  "theme_color": "#040815",
+  "icons": [
+    { "src": "/favicon.svg", "type": "image/svg+xml", "sizes": "any", "purpose": "any" },
+    { "src": "/favicon.ico", "type": "image/png", "sizes": "74x74" }
+  ]
+}

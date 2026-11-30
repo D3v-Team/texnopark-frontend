@@ -3,6 +3,7 @@ import { L, useLang } from '../i18n/LangContext';
 import { PageHero, Reveal, SectionHead, TiltCard, cx } from '../components/ui';
 import { Icon, SOCIAL_ICONS } from '../lib/icons';
 import Seo from '../components/Seo';
+import { SEO } from '../seo/pages';
 import { ContactForm } from '../components/forms/SimpleForms';
 import { StatsStrip } from '../components/sections/shared';
 import { ANSWERS, ECOSYSTEM, KPIS, OBSTACLES } from '../data/content';
@@ -71,10 +72,7 @@ export default function About() {
   const { t } = useLang();
   return (
     <>
-      <Seo
-        title={L('Биз ҳақимизда ва алоқа · Гулистон ёшлар технопарки', 'О нас и контакты · Гулистанский молодёжный технопарк')}
-        description={L('Ёшлар технопарки миссияси, ҳудудий стартап экотизими, натижадорлик кўрсаткичлари ва алоқа маълумотлари.', 'Миссия молодёжного технопарка, региональная стартап-экосистема, показатели эффективности и контакты.')}
-      />
+      <Seo {...SEO.haqida} />
       <PageHero
         eyebrow={L('Биз ҳақимизда', 'О нас')}
         title={

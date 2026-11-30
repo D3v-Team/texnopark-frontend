@@ -3,7 +3,7 @@ import { ArrowUpRight, Hash, Rocket, User } from 'lucide-react';
 import { L, useLang } from '../../i18n/LangContext';
 import { Badge, TiltCard } from '../ui';
 import { Icon } from '../../lib/icons';
-import { RES_SECTORS, RES_STATUS } from '../../data/residents';
+import { RES_SECTORS, RES_STATUS, companyTitle } from '../../data/residents';
 import { INNO_PROJECTS } from '../../data/innovationProjects';
 
 export const resHref = (r) => `/yonalishlar/tadbirkorlar/rezident/${r.stir}`;
@@ -19,7 +19,7 @@ export function usePerson() {
   };
 }
 
-export const companyTitle = (r) => `«${r.name}» ${r.form}`;
+export { companyTitle };
 export const initials = (name) =>
   name
     .replace(/[^A-Za-zА-Яа-я0-9 ]/g, ' ')

@@ -29,6 +29,9 @@ export const RES_SOURCE = {
   profile: L('ihamkor.uz платформаси маълумотномаси, 06.11.2026', 'Справка платформы ihamkor.uz, 06.11.2026'),
 };
 
+/** «NOMI» MChJ */
+export const companyTitle = (r) => `«${r.name}» ${r.form}`;
+
 export const RESIDENTS = [
   { n: 1, stir: '307210951', name: 'METALL CENTER AZIZBEK', form: 'MChJ', director: 'QODIRQULOV FARRUX EGAMBERDI O‘G‘LI', region: 'sirdaryo', sector: 'industry', status: 'resident', projects: [] },
   { n: 2, stir: '306667462', name: 'BIG BRIDGE', form: 'MChJ', director: 'XIAO KEXIN', region: 'sirdaryo', sector: 'other', status: 'resident', projects: [] },

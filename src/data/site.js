@@ -8,7 +8,30 @@ export const SITE = {
   name: L('Гулистон ёшлар технопарки', 'Гулистанский молодёжный технопарк'),
   shortName: L('Гулистон ёшлар технопарки', 'Молодёжный технопарк Гулистан'),
   region: L('Сирдарё вилояти', 'Сырдарьинская область'),
-  url: 'https://startap-texnopark.netlify.app',
+  /** Rasmiy domen — canonical, sitemap, Open Graph va JSON-LD shu manzildan quriladi */
+  url: 'https://gulistontechnopark.uz',
+  /** Qidiruvda uchraydigan barcha nom variantlari (JSON-LD alternateName) */
+  altNames: [
+    'Guliston texnoparki',
+    'Guliston texnopark',
+    'Guliston yoshlar texnoparki',
+    'Sirdaryo yoshlar texnoparki',
+    'Гулистон ёшлар технопарки',
+    'Гулистон технопарки',
+    'Гулистанский молодёжный технопарк',
+    'Технопарк Гулистан',
+    'Guliston Youth Technopark',
+  ],
+  description: L(
+    'Гулистон ёшлар технопарки — Сирдарё вилоятидаги стартаплар, инновацион лойиҳалар ва тадбиркорлар учун инкубация, лаборатория ва инвестиция маркази.',
+    'Гулистанский молодёжный технопарк — центр инкубации, лабораторий и инвестиций для стартапов, инновационных проектов и предпринимателей Сырдарьинской области.'
+  ),
+  /**
+   * ⚠️ Pastdagi telefon / e-mail / ijtimoiy tarmoqlar hozircha NAMUNA.
+   * Haqiqiy ma'lumotlarni kiritgach `true` qiling — shunda ular qidiruv tizimlari uchun
+   * JSON-LD (Organization) ga ham qo'shiladi.
+   */
+  contactsVerified: false,
 
   // TODO: haqiqiy kontaktlarni kiriting
   phone: '+998 67 000 00 00',

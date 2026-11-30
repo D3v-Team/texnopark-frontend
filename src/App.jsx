@@ -1,7 +1,8 @@
-import { Suspense, lazy } from 'react';
-import { BrowserRouter, Navigate, Route, Routes } from 'react-router-dom';
+import { Suspense, lazy, useEffect } from 'react';
+import { BrowserRouter, Navigate, Route, Routes, useLocation } from 'react-router-dom';
 import { HelmetProvider } from 'react-helmet-async';
-import { LangProvider } from './i18n/LangContext';
+import { LangProvider, useLang } from './i18n/LangContext';
+import { LANG_PREFIX, isAdminPath } from './i18n/langUrl';
 import Layout from './components/layout/Layout';
 import Home from './pages/Home';
 
@@ -28,41 +29,58 @@ function AdminFallback() {
   );
 }
 
+/** Admin'dan saytga o'tilganda URL'ga til prefiksini qaytaradi (/ru, /cyr) */
+function LangUrlSync() {
+  const { pathname } = useLocation();
+  const { lang, base, resync } = useLang();
+  useEffect(() => {
+    if (!isAdminPath(pathname) && base !== LANG_PREFIX[lang]) resync();
+  }, [pathname, lang, base, resync]);
+  return null;
+}
+
+function AppRoutes() {
+  // Til URL prefiksida turadi: basename o'zgarsa router yangi manzil bilan qayta o'rnatiladi
+  const { base } = useLang();
+  return (
+    <BrowserRouter key={base} basename={base || undefined}>
+      <LangUrlSync />
+      <Routes>
+        <Route
+          path="admin/*"
+          element={
+            <Suspense fallback={<AdminFallback />}>
+              <AdminApp />
+            </Suspense>
+          }
+        />
+        <Route element={<Layout />}>
+          <Route index element={<Home />} />
+          <Route path="biznes" element={<Business />} />
+          <Route path="muammolar" element={<Challenges />} />
+          <Route path="startaplar" element={<Startups />} />
+          <Route path="infratuzilma" element={<Infrastructure />} />
+          <Route path="investorlar" element={<Investors />} />
+          <Route path="haqida" element={<About />} />
+          <Route path="yonalishlar" element={<Directions />} />
+          <Route path="yonalishlar/:slug" element={<Direction />} />
+          <Route path="yonalishlar/tanlovlar/loyiha/:n" element={<StartupProject />} />
+          <Route path="yonalishlar/ilm-fan/loyiha/:n" element={<InnovationProject />} />
+          <Route path="yonalishlar/tadbirkorlar/rezident/:stir" element={<Resident />} />
+          <Route path="malumotlar-banki" element={<Navigate to="/yonalishlar#taqvim" replace />} />
+          <Route path="innox" element={<InnoX />} />
+          <Route path="*" element={<NotFound />} />
+        </Route>
+      </Routes>
+    </BrowserRouter>
+  );
+}
+
 export default function App() {
-  // gh
   return (
     <HelmetProvider>
-      {/* Helkll= */}
       <LangProvider>
-        <BrowserRouter>
-          <Routes>
-              <Route
-                path="admin/*"
-                element={
-                  <Suspense fallback={<AdminFallback />}>
-                    <AdminApp />
-                  </Suspense>
-                }
-              />
-              <Route element={<Layout />}>
-                <Route index element={<Home />} />
-                <Route path="biznes" element={<Business />} />
-                <Route path="muammolar" element={<Challenges />} />
-                <Route path="startaplar" element={<Startups />} />
-                <Route path="infratuzilma" element={<Infrastructure />} />
-                <Route path="investorlar" element={<Investors />} />
-                <Route path="haqida" element={<About />} />
-                <Route path="yonalishlar" element={<Directions />} />
-                <Route path="yonalishlar/:slug" element={<Direction />} />
-                <Route path="yonalishlar/tanlovlar/loyiha/:n" element={<StartupProject />} />
-                <Route path="yonalishlar/ilm-fan/loyiha/:n" element={<InnovationProject />} />
-                <Route path="yonalishlar/tadbirkorlar/rezident/:stir" element={<Resident />} />
-                <Route path="malumotlar-banki" element={<Navigate to="/yonalishlar#taqvim" replace />} />
-                <Route path="innox" element={<InnoX />} />
-                <Route path="*" element={<NotFound />} />
-              </Route>
-          </Routes>
-        </BrowserRouter>
+        <AppRoutes />
       </LangProvider>
     </HelmetProvider>
   );

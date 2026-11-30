@@ -6,6 +6,7 @@ import { L, useLang } from '../i18n/LangContext';
 import { Accordion, Badge, Button, Reveal, SectionHead, TiltCard, cx, useDate } from '../components/ui';
 import { Icon } from '../lib/icons';
 import Seo from '../components/Seo';
+import { SEO } from '../seo/pages';
 import InnoxForm from '../components/forms/InnoxForm';
 import MediaGallery, { Lightbox } from '../components/sections/MediaGallery';
 import { Funnel, WeekStrip } from '../components/sections/directionParts';
@@ -442,10 +443,7 @@ export default function InnoX() {
   const { t } = useLang();
   return (
     <>
-      <Seo
-        title={L('InnoX — бизнес-инкубатор ва акселератор · Гулистон ёшлар технопарки', 'InnoX — бизнес-инкубатор и акселератор · Гулистанский молодёжный технопарк')}
-        description={L('InnoX: саралаш ҳар душанба, машғулотлар Ду · Чо · Жу. Ментор ва трекерлар, FabLab, лабораториялар, Demo Day ва грантга тайёргарлик. Рўйхатдан ўтинг.', 'InnoX: отбор каждый понедельник, занятия Пн · Ср · Пт. Менторы и трекеры, FabLab, лаборатории, Demo Day и подготовка к грантам.')}
-      />
+      <Seo {...SEO.innox} faq={INNOX_FAQ} />
       <Hero />
       <Program />
       <Benefits />

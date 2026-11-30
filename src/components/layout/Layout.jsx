@@ -6,6 +6,7 @@ import Footer from './Footer';
 import FloatingCta from './FloatingCta';
 import { useLang } from '../../i18n/LangContext';
 import { trackVisit } from '../../lib/visits';
+import { consumeKeepScroll, justSwitchedLang } from '../../i18n/langUrl';
 
 function useSmoothScroll() {
   useEffect(() => {
@@ -46,7 +47,11 @@ function useScrollManager() {
       };
       setTimeout(tryScroll, 60);
     } else if (prevPath.current !== pathname) {
-      if (lenis) lenis.scrollTo(0, { immediate: true });
+      // Til almashganda (router qayta o'rnatiladi) foydalanuvchi turgan joyida qoladi
+      const langSwitch = prevPath.current === null && consumeKeepScroll();
+      if (langSwitch) {
+        /* skroll o'zgarmaydi */
+      } else if (lenis) lenis.scrollTo(0, { immediate: true });
       else window.scrollTo(0, 0);
     }
     prevPath.current = pathname;
@@ -60,6 +65,7 @@ function useVisitTracking() {
   const langRef = useRef(lang);
   langRef.current = lang;
   useEffect(() => {
+    if (justSwitchedLang()) return; // til almashishi yangi tashrif emas
     trackVisit(pathname, langRef.current);
   }, [pathname]);
 }

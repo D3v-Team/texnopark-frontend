@@ -6,6 +6,8 @@ import { L, useLang } from '../i18n/LangContext';
 import { Badge, Button, Reveal, SectionHead, TiltCard, cx, useDate } from '../components/ui';
 import { Icon } from '../lib/icons';
 import Seo from '../components/Seo';
+import SceneBoundary from '../components/three/SceneBoundary';
+import { BRAND, SEO } from '../seo/pages';
 import {
   CanvasFallback, ChallengeCard, CtaBand, EventsList, FaqSection, FundingGrid, Roadmap, StatsStrip, sectorOf, districtOf,
 } from '../components/sections/shared';
@@ -52,6 +54,7 @@ function Hero() {
             transition={{ duration: 0.8, delay: 0.08, ease: [0.22, 1, 0.36, 1] }}
             className="mt-6 font-display text-[clamp(22px,6.6vw,34px)] font-semibold leading-[1.08] text-balance sm:text-5xl lg:text-[54px] xl:text-[64px]"
           >
+            <span className="sr-only">{t(BRAND)} — </span>
             {t(L('Ғоядан — бозоргача.', 'От идеи — до рынка.'))}
             <br />
             <span className="text-grad animate-shimmer">{t(L('Муаммодан — инновациягача.', 'От проблемы — к инновации.'))}</span>
@@ -101,9 +104,11 @@ function Hero() {
 
         <div className="relative h-[380px] sm:h-[480px] lg:h-[640px]">
           <div className="pointer-events-none absolute inset-[15%] rounded-full bg-cyanx-400/10 blur-[80px]" />
-          <Suspense fallback={<CanvasFallback />}>
-            <HeroScene />
-          </Suspense>
+          <SceneBoundary fallback={<CanvasFallback />}>
+            <Suspense fallback={<CanvasFallback />}>
+              <HeroScene />
+            </Suspense>
+          </SceneBoundary>
           {/* suzib yuruvchi kartochkalar */}
           <motion.div
             initial={{ opacity: 0, x: 20 }}
@@ -344,9 +349,11 @@ function BuildingTeaser() {
         <Reveal y={40}>
           <div className="relative h-[420px] overflow-hidden rounded-[2rem] border border-white/[0.07] bg-gradient-to-b from-ink-850 to-ink-950 sm:h-[540px]">
             <div className="pointer-events-none absolute inset-x-10 top-10 h-40 rounded-full bg-azure-500/20 blur-[80px]" />
-            <Suspense fallback={<CanvasFallback />}>
-              <Building3D interactive={false} />
-            </Suspense>
+            <SceneBoundary fallback={<CanvasFallback />}>
+              <Suspense fallback={<CanvasFallback />}>
+                <Building3D interactive={false} />
+              </Suspense>
+            </SceneBoundary>
             <div className="pointer-events-none absolute bottom-4 left-4 flex items-center gap-2 rounded-full border border-white/10 bg-ink-950/70 px-3 py-1.5 text-xs text-slate-300 backdrop-blur [@media(pointer:coarse)]:hidden">
               <MousePointerClick className="h-3.5 w-3.5 text-cyanx-400" />
               {t(L('Айлантириш учун сичқонча билан суринг', 'Потяните мышью, чтобы повернуть'))}
@@ -559,13 +566,7 @@ export default function Home() {
   const { t } = useLang();
   return (
     <>
-      <Seo
-        title={L('Гулистон ёшлар технопарки — ғоядан бозоргача', 'Гулистанский молодёжный технопарк — от идеи до рынка')}
-        description={L(
-          'Стартаплар учун лаборатория, менторлик ва инвестиция. Тадбиркорлар учун — корхона муаммоларига инновацион ечим. Гулистон, Сирдарё вилояти.',
-          'Лаборатории, менторство и инвестиции для стартапов. Инновационные решения задач предприятий для бизнеса. Гулистан, Сырдарьинская область.'
-        )}
-      />
+      <Seo {...SEO.home} faq={FAQ} />
       <Hero />
       <DirectionsSection />
       <InnoxBand />

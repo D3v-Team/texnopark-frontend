@@ -1,12 +1,13 @@
 import { L, useLang } from '../i18n/LangContext';
 import { Button } from '../components/ui';
 import Seo from '../components/Seo';
+import { SEO } from '../seo/pages';
 
 export default function NotFound() {
   const { t } = useLang();
   return (
     <section className="relative grid min-h-[80vh] place-items-center overflow-hidden pt-24">
-      <Seo title={L('Саҳифа топилмади · Ёшлар технопарки', 'Страница не найдена · Молодёжный технопарк')} />
+      <Seo {...SEO.notFound} />
       <div className="pointer-events-none absolute inset-0 grid-bg" />
       <div className="pointer-events-none absolute left-1/2 top-1/2 h-96 w-96 -translate-x-1/2 -translate-y-1/2 rounded-full bg-azure-600/25 blur-[120px]" />
       <div className="container relative text-center">

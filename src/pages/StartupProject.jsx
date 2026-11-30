@@ -4,6 +4,7 @@ import { L, useLang } from '../i18n/LangContext';
 import { Badge, Button, Reveal, SectionHead, cx } from '../components/ui';
 import { Icon } from '../lib/icons';
 import Seo from '../components/Seo';
+import { startupProjectSeo } from '../seo/pages';
 import { MLN, PassportBody, ProjectCard, catOf, fmt, projectHref } from '../components/sections/projectParts';
 import { CONTEST_INFO, PROJECTS_2026 } from '../data/projects2026';
 
@@ -32,10 +33,7 @@ export default function StartupProject() {
 
   return (
     <>
-      <Seo
-        title={{ lat: `${p.title.lat} — Guliston yoshlar texnoparki`, ru: `${p.title.ru} — Гулистанский молодёжный технопарк` }}
-        description={p.goal}
-      />
+      <Seo {...startupProjectSeo(p)} />
 
       {/* HERO */}
       <section className="relative overflow-hidden pb-12 pt-28 sm:pt-36">

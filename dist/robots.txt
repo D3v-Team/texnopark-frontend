@@ -1,3 +1,11 @@
+# https://gulistontechnopark.uz
 User-agent: *
 Allow: /
-Sitemap: https://startap-texnopark.netlify.app/sitemap.xml
+Disallow: /admin
+Disallow: /ru/admin
+Disallow: /cyr/admin
+
+# Yandex: reklama / kuzatuv parametrlari bir xil sahifa hisoblanadi
+Clean-param: utm_source&utm_medium&utm_campaign&utm_content&utm_term&fbclid&gclid&yclid
+
+Sitemap: https://gulistontechnopark.uz/sitemap.xml

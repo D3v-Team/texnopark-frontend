@@ -6,6 +6,8 @@ import { L, useLang } from '../i18n/LangContext';
 import { Button, PageHero, Reveal, SectionHead, TiltCard, cx } from '../components/ui';
 import { Icon } from '../lib/icons';
 import Seo from '../components/Seo';
+import SceneBoundary from '../components/three/SceneBoundary';
+import { SEO } from '../seo/pages';
 import { BookingForm } from '../components/forms/SimpleForms';
 import { CanvasFallback, CtaBand } from '../components/sections/shared';
 import { FLOORS, ROOMS } from '../data/rooms';
@@ -108,10 +110,7 @@ export default function Infrastructure() {
 
   return (
     <>
-      <Seo
-        title={L('Хоналар ва лабораториялар — 3D режа · Ёшлар технопарки', 'Пространства и лаборатории — 3D-план · Молодёжный технопарк')}
-        description={L('Коворкинг, конференц зал, FabLab, робототехника, IT ва AI лабораторияси, медиа студия ва инкубация офислари. Онлайн бронлаш.', 'Коворкинг, конференц-зал, FabLab, робототехника, лаборатория IT и AI, медиастудия и офисы инкубации. Онлайн-бронирование.')}
-      />
+      <Seo {...SEO.infratuzilma} />
       <PageHero
         eyebrow={L('Технопарк имконияти · Инфратузилма', 'Возможности технопарка · Инфраструктура')}
         title={
@@ -131,9 +130,11 @@ export default function Infrastructure() {
                 <div className="absolute left-4 top-4 z-10 text-[11px] font-semibold uppercase tracking-[0.16em] text-slate-500">
                   {t(L('Технопарк биноси · интерактив режа', 'Здание технопарка · интерактивный план'))}
                 </div>
-                <Suspense fallback={<CanvasFallback />}>
-                  <Building3D selectedId={selected} onSelect={select} />
-                </Suspense>
+                <SceneBoundary fallback={<CanvasFallback />}>
+                  <Suspense fallback={<CanvasFallback />}>
+                    <Building3D selectedId={selected} onSelect={select} />
+                  </Suspense>
+                </SceneBoundary>
                 <div className="pointer-events-none absolute bottom-4 left-4 flex items-center gap-2 rounded-full border border-white/10 bg-ink-950/70 px-3 py-1.5 text-xs text-slate-300 backdrop-blur">
                   <MousePointerClick className="h-3.5 w-3.5 text-cyanx-400" />
                   {t(L('Хонани босинг', 'Нажмите на помещение'))}

@@ -4,6 +4,7 @@ import { L, useLang } from '../i18n/LangContext';
 import { Button, PageHero, Reveal, SectionHead, TiltCard, cx } from '../components/ui';
 import { Icon } from '../lib/icons';
 import Seo from '../components/Seo';
+import { SEO } from '../seo/pages';
 import { InvestorForm } from '../components/forms/SimpleForms';
 import { CtaBand, EventsList, FundingGrid } from '../components/sections/shared';
 import { CLUB_STEPS, EVENT_FORMATS, INVESTOR_PERKS, INVESTOR_TYPES } from '../data/content';
@@ -91,10 +92,7 @@ export default function Investors() {
   const { t } = useLang();
   return (
     <>
-      <Seo
-        title={L('Инвесторлар бизнес клуби · Ёшлар технопарки', 'Бизнес-клуб инвесторов · Молодёжный технопарк')}
-        description={L('Pitch Day, Demo Day ва ёпиқ учрашувлар. Саралаб олинган стартаплар, ҳаммолиялаш ва корпоратив пилотлар.', 'Pitch Day, Demo Day и закрытые встречи. Отобранные стартапы, софинансирование и корпоративные пилоты.')}
-      />
+      <Seo {...SEO.investorlar} />
       <PageHero
         eyebrow={L('Технопарк имконияти · Инвестиция', 'Возможности технопарка · Инвестиции')}
         title={

@@ -4,6 +4,7 @@ import { L, useLang } from '../i18n/LangContext';
 import { Badge, Button, Reveal, SectionHead, cx } from '../components/ui';
 import { Icon } from '../lib/icons';
 import Seo from '../components/Seo';
+import { residentSeo } from '../seo/pages';
 import { ResCard, companyTitle, initials, projectsOfRes, resHref, sectorOfRes, usePerson } from '../components/sections/resParts';
 import { InnoCard, nf } from '../components/sections/innoParts';
 import { RESIDENTS, RES_SOURCE, RES_STATUS } from '../data/residents';
@@ -40,7 +41,7 @@ export default function Resident() {
 
   return (
     <>
-      <Seo title={{ lat: `${companyTitle(r)} — Guliston yoshlar texnoparki`, ru: `${companyTitle(r)} — Гулистанский молодёжный технопарк` }} description={L(`${companyTitle(r)} — СТИР ${r.stir}`, `${companyTitle(r)} — ИНН ${r.stir}`)} />
+      <Seo {...residentSeo(r, { title: companyTitle(r), sector: sector?.label, region })} />
 
       {/* HERO */}
       <section className="relative overflow-hidden pb-12 pt-28 sm:pt-36">

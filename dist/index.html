@@ -4,21 +4,37 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
     <meta name="theme-color" content="#040815" />
-    <title>Guliston yoshlar texnoparki — gʻoyadan bozorgacha</title>
-    <meta
-      name="description"
-      content="Startaplar uchun laboratoriya, mentorlik va investitsiya. Tadbirkorlar uchun — korxona muammolariga innovatsion yechim. Guliston, Sirdaryo viloyati."
-    />
-    <meta name="keywords" content="Guliston yoshlar texnoparki, InnoX, Innoweek, Sirdaryo, Guliston, texnopark, startap, innovatsiya, inkubatsiya, biznes muammosi, технопарк, Сырдарья" />
-    <meta name="robots" content="index, follow" />
-    <meta property="og:type" content="website" />
+    <!--
+      SEO: quyidagi blok build paytida avtomatik qayta yoziladi (scripts/prerender.mjs).
+      Matnlar manbai — src/seo/pages.js. data-rh="true" teglarini sahifa ochilgach
+      react-helmet-async boshqaradi (har bir sahifada o'z title / description / canonical).
+    -->
+    <title>Guliston texnoparki — Guliston yoshlar texnoparki rasmiy sayti</title>
+    <meta name="description" content="Guliston texnopark — Sirdaryo viloyatidagi yoshlar texnoparki: InnoX inkubatori, laboratoriyalar, mentorlar va investitsiya. Tadbirkorlarga — korxona muammolariga innovatsion yechim." data-rh="true" />
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" data-rh="true" />
+    <meta property="og:type" content="website" data-rh="true" />
+    <meta property="og:title" content="Guliston texnoparki — Guliston yoshlar texnoparki rasmiy sayti" data-rh="true" />
+    <meta property="og:description" content="Guliston texnopark — Sirdaryo viloyatidagi yoshlar texnoparki: InnoX inkubatori, laboratoriyalar, mentorlar va investitsiya. Tadbirkorlarga — korxona muammolariga innovatsion yechim." data-rh="true" />
+    <meta property="og:locale" content="uz_UZ" data-rh="true" />
+    <meta property="og:locale:alternate" content="ru_RU" data-rh="true" />
+    <meta property="og:image" content="https://gulistontechnopark.uz/og-image.jpg" data-rh="true" />
+    <meta property="og:image:width" content="1200" data-rh="true" />
+    <meta property="og:image:height" content="630" data-rh="true" />
+    <meta property="og:image:alt" content="Guliston texnoparki — Guliston yoshlar texnoparki rasmiy sayti" data-rh="true" />
+    <meta name="twitter:title" content="Guliston texnoparki — Guliston yoshlar texnoparki rasmiy sayti" data-rh="true" />
+    <meta name="twitter:description" content="Guliston texnopark — Sirdaryo viloyatidagi yoshlar texnoparki: InnoX inkubatori, laboratoriyalar, mentorlar va investitsiya. Tadbirkorlarga — korxona muammolariga innovatsion yechim." data-rh="true" />
+    <meta name="twitter:image" content="https://gulistontechnopark.uz/og-image.jpg" data-rh="true" />
+    <meta name="keywords" content="Guliston texnoparki, Guliston texnopark, Guliston yoshlar texnoparki, Sirdaryo texnoparki, yoshlar texnoparki, texnopark, InnoX, Innoweek, startap, inkubator, akselerator, innovatsiya, FabLab, Guliston, Sirdaryo viloyati, Гулистон технопарки, Гулистон ёшлар технопарки, технопарк Гулистан, Гулистанский технопарк, молодёжный технопарк, Сырдарья" />
+    <meta name="author" content="Guliston yoshlar texnoparki" />
+    <meta name="geo.region" content="UZ-SI" />
+    <meta name="geo.placename" content="Guliston" />
+    <meta name="format-detection" content="telephone=no" />
     <meta property="og:site_name" content="Guliston yoshlar texnoparki" />
-    <meta property="og:title" content="Guliston yoshlar texnoparki — gʻoyadan bozorgacha" />
-    <meta property="og:description" content="Startaplar uchun laboratoriya va investitsiya. Korxonalar uchun — muammolarga innovatsion yechim." />
-    <meta property="og:url" content="https://startap-texnopark.netlify.app/" />
-    <meta property="og:image" content="https://startap-texnopark.netlify.app/og-image.jpg" />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="google-site-verification" content="nJ8hrd6jzqxcMB8TtLqv9Rhjqun0mLcZZXDgZIQt0XY" />
+    <!-- Yandex Webmaster tasdiqlash kodi olingach shu yerga qo'ying:
+    <meta name="yandex-verification" content="..." /> -->
+    <link rel="manifest" href="/site.webmanifest" />
     <link rel="icon" type="image/x-icon" href="/favicon.ico" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
 
@@ -29,45 +45,41 @@
       rel="stylesheet"
     />
 
-    <script type="application/ld+json">
-      {
-        "@context": "https://schema.org",
-        "@type": "Organization",
-        "name": "Guliston yoshlar texnoparki",
-        "alternateName": ["Гулистон ёшлар технопарки", "Гулистанский молодёжный технопарк"],
-        "url": "https://startap-texnopark.netlify.app/",
-        "logo": "https://startap-texnopark.netlify.app/favicon.svg",
-        "address": {
-          "@type": "PostalAddress",
-          "addressLocality": "Guliston",
-          "addressRegion": "Sirdaryo viloyati",
-          "addressCountry": "UZ"
-        }
-      }
+    <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":["Organization","EducationalOrganization"],"@id":"https://gulistontechnopark.uz/#organization","name":"Guliston yoshlar texnoparki","alternateName":["Guliston texnoparki","Guliston texnopark","Guliston yoshlar texnoparki","Sirdaryo yoshlar texnoparki","Гулистон ёшлар технопарки","Гулистон технопарки","Гулистанский молодёжный технопарк","Технопарк Гулистан","Guliston Youth Technopark"],"url":"https://gulistontechnopark.uz/","logo":{"@type":"ImageObject","url":"https://gulistontechnopark.uz/favicon.svg"},"image":"https://gulistontechnopark.uz/og-image.jpg","description":"Guliston yoshlar texnoparki — Sirdaryo viloyatidagi startaplar, innovatsion loyihalar va tadbirkorlar uchun inkubatsiya, laboratoriya va investitsiya markazi.","address":{"@type":"PostalAddress","addressLocality":"Guliston","addressRegion":"Sirdaryo viloyati","addressCountry":"UZ"},"areaServed":{"@type":"AdministrativeArea","name":"Sirdaryo viloyati"},"knowsLanguage":["uz","ru"]},{"@type":"WebSite","@id":"https://gulistontechnopark.uz/#website","url":"https://gulistontechnopark.uz/","name":"Guliston yoshlar texnoparki","alternateName":["Guliston texnoparki","Guliston texnopark","Guliston yoshlar texnoparki","Sirdaryo yoshlar texnoparki","Гулистон ёшлар технопарки","Гулистон технопарки","Гулистанский молодёжный технопарк","Технопарк Гулистан","Guliston Youth Technopark"],"inLanguage":["uz-Latn","uz-Cyrl","ru"],"publisher":{"@id":"https://gulistontechnopark.uz/#organization"}}]}</script>
+
+    <!-- JavaScript ishlayotgan brauzerda statik (qidiruv robotlari uchun) mazmun ko'rinmaydi; ilova 5 soniyada ochilmasa — ko'rsatiladi -->
+    <script>
+      document.documentElement.classList.add('js');
+      setTimeout(function () {
+        document.documentElement.classList.remove('js');
+      }, 5000);
     </script>
-    <script type="module" crossorigin src="/assets/index-C_sc8yNo.js"></script>
+    <style>
+      .js .seo-shell { display: none; }
+      .seo-shell { max-width: 1100px; margin: 0 auto; padding: 24px 20px 64px; color: #cbd5e1; font: 16px/1.6 Inter, system-ui, sans-serif; }
+      .seo-shell a { color: #8fb0ff; }
+      .seo-shell nav { display: flex; flex-wrap: wrap; gap: 6px 18px; font-size: 14px; }
+      .seo-shell h1 { margin: 36px 0 14px; color: #fff; font-size: clamp(26px, 5vw, 42px); line-height: 1.15; }
+      .seo-shell h2 { margin: 32px 0 10px; color: #fff; font-size: 20px; }
+      .seo-shell ul { margin: 0; padding-left: 20px; }
+      .seo-shell li { margin: 6px 0; }
+      .seo-shell footer { margin-top: 44px; font-size: 14px; color: #94a3b8; }
+    </style>
+    <script type="module" crossorigin src="/assets/index-C0s6TlBL.js"></script>
     <link rel="modulepreload" crossorigin href="/assets/vendor-BkcgpX-p.js">
-    <link rel="stylesheet" crossorigin href="/assets/index-B1D7Fsh-.css">
+    <link rel="stylesheet" crossorigin href="/assets/index-DG6LlRb3.css">
   </head>
 
   <body>
-    <div id="root"></div>
-    <noscript>Saytdan foydalanish uchun JavaScript’ni yoqing. / Включите JavaScript для работы сайта.</noscript>
+    <div id="root"><div class="seo-shell"><nav aria-label="Guliston yoshlar texnoparki"><a href="/">Bosh sahifa</a><a href="/yonalishlar">Yoʻnalishlar</a><a href="/innox">InnoX</a><a href="/biznes">Biznes uchun</a><a href="/muammolar">Muammolar banki</a><a href="/startaplar">Startaplar</a><a href="/infratuzilma">Laboratoriyalar</a><a href="/investorlar">Investorlar</a><a href="/haqida">Biz haqimizda</a></nav><main><h1>Guliston yoshlar texnoparki — gʻoyadan bozorgacha</h1><p>Guliston texnopark — Sirdaryo viloyatidagi yoshlar texnoparki: InnoX inkubatori, laboratoriyalar, mentorlar va investitsiya. Tadbirkorlarga — korxona muammolariga innovatsion yechim.</p><h2>Texnopark imkoniyatlari</h2><ul><li><a href="/startaplar">Yangi gʻoya va startaplar</a> — Saralash, ekspertiza, mentorlik va inkubatsiya — gʻoyadan ishlaydigan mahsulotgacha.</li><li><a href="/infratuzilma">Xonalar va laboratoriyalar</a> — Kovorking, FabLab, IT va AI laboratoriyasi, robototexnika va media studiya — bir binoda.</li><li><a href="/investorlar">Investorlar biznes klubi</a> — Pitch-sessiyalar, hammoliyalash va investitsiya — loyiha moliyalashtirilguncha yoningizdamiz.</li><li><a href="/startaplar#smm">SMM jamoasi</a> — Brend, kontent, target reklama va analitika — mahsulotingizni mijozga yetkazamiz.</li></ul><h2>Texnoparkning 6 yoʻnalishi</h2><ul><li><a href="/yonalishlar/yoshlar-kuni">«Yoshlar kuni» tadbirlari</a> — OTM rektorlarining «Yoshlar kuni» tadbirlari — yagona reja-grafik asosida texnoparkda</li><li><a href="/yonalishlar/tanlovlar">Startap va innovatsion tanlovlar</a> — OTM tanlovlari texnoparkda — gʻoyalarni aniqlash, ekspertiza va inkubatsiyaga yoʻnaltirish</li><li><a href="/innox">«InnoX» biznes-inkubator va akselerator</a> — Targʻibot, saralash, mentor va trekerlar, amaliy oʻqitish</li><li><a href="/yonalishlar/innoweek">«Innoweek.uz-2026» koʻrgazmasi</a> — OTM va tadbirkorlarning innovatsion mahsulotlari yagona platformada</li><li><a href="/yonalishlar/ilm-fan">Ilm-fan va ishlab chiqarish integratsiyasi</a> — Forsayt, spin-off taqdimotlari, Project va Industrial based dasturlari</li><li><a href="/yonalishlar/tadbirkorlar">Tadbirkorlarni jalb qilish va rezidentlik</a> — Texnoturlar, «Inno» imkoniyatlari, hammoliyalash va startap-investitsiya</li></ul><h2>2026 yil maqsadlari</h2><ul><li>800 yosh texnopark faoliyatiga jalb etiladi</li><li>300 innovatsion va kreativ gʻoya aniqlanadi</li><li>35 startap loyiha shakllantiriladi</li><li>91 tadbir — 3 oylik taqvimda</li></ul><h2>Koʻp beriladigan savollar</h2><ul><li>Texnopark rezidenti qanday boʻlish mumkin? — «Startaplar» sahifasida ariza qoldiring. Ekspert kengashi loyihani 6 mezon boʻyicha baholaydi va mos dasturga — pre-inkubatsiya, inkubatsiya yoki akseleratsiyaga taklif qiladi.</li><li>Laboratoriyalardan kim foydalana oladi? — Rezidentlar — dastur doirasida imtiyozli shartlarda. Talabalar, ixtirochilar va korxonalar — oldindan bronlash orqali, kelishuv asosida.</li><li>Korxona muammosini qanday yuboraman? — «Biznes uchun» sahifasidagi 4 qadamli formani toʻldiring. 3 ish kuni ichida ekspert bogʻlanadi, 2–3 haftada innovatsion yechim taklifi tayyorlanadi.</li><li>Xizmatlar pullikmi? — Ariza, diagnostika, mentor maslahatlari va tadbirlar bepul. Ofis va laboratoriya ijarasi rezidentlar uchun imtiyozli, boshqalar uchun — kelishuv asosida.</li><li>Investor sifatida qanday qoʻshilaman? — «Investorlar» sahifasida ariza qoldiring — sizni yaqin Pitch Day ga taklif qilamiz va qiziqish sohalaringiz boʻyicha loyihalar roʻyxatini yuboramiz.</li></ul><h2>Manzil</h2><p>Guliston shahri, Sirdaryo viloyati, Oʻzbekiston</p><p>Dush–Jum: 09:00–18:00 · Shanba: 10:00–15:00</p></main><footer><p>© 2026 Guliston yoshlar texnoparki · Guliston shahri, Sirdaryo viloyati, Oʻzbekiston</p><p><a href="/" hreflang="uz-Latn" lang="uz-Latn">Oʻzbekcha</a> · <a href="/cyr" hreflang="uz-Cyrl" lang="uz-Cyrl">Ўзбекча</a> · <a href="/ru" hreflang="ru" lang="ru">Русский</a></p></footer></div></div>
+    <noscript>Saytning to‘liq ko‘rinishi uchun JavaScript’ni yoqing. / Для полной версии сайта включите JavaScript.</noscript>
 
     <!--
       Netlify Forms aniqlashi uchun yashirin formalar (build paytida o'qiladi).
       Maydon nomlari src/components/forms/* dagi qiymatlar bilan mos bo'lishi shart.
     -->
+    
     <div hidden aria-hidden="true">
-      <form name="biznes-muammo" data-netlify="true" netlify-honeypot="bot-field" enctype="multipart/form-data" hidden>
-        <input name="bot-field" /><input name="request_id" /><input name="page" /><input name="lang" />
-        <input name="company" /><input name="sector" /><input name="district" /><input name="size" />
-        <input name="title" /><textarea name="description"></textarea><input name="problem_types" />
-        <input name="problem_age" /><input name="attempts" /><input name="expected" /><input type="file" name="attachment" />
-        <input name="budget" /><input name="urgency" /><input name="pilot" /><input name="publish" /><input name="nda" />
-        <input name="name" /><input name="position" /><input name="phone" /><input name="email" /><input name="telegram" />
-        <input name="contact_method" /><input name="consent" /><input name="solution_interest" />
-      </form>
       <form name="yechim-taklifi" data-netlify="true" netlify-honeypot="bot-field" hidden>
         <input name="bot-field" /><input name="request_id" /><input name="page" /><input name="lang" />
         <input name="challenge" /><input name="solver_type" /><input name="team" /><textarea name="idea"></textarea>
@@ -103,6 +115,7 @@
         <input name="needs" /><input name="source" /><input name="selection_day" /><input name="consent" />
       </form>
     </div>
+    
 
   </body>
 </html>

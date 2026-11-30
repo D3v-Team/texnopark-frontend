@@ -3,7 +3,7 @@
 Сайт молодёжного технопарка Сырдарьинской области: стартапы, лаборатории, инвесторы и главная функция — **бизнесмены оставляют проблемы своих предприятий, технопарк предлагает инновационное решение**.
 
 **Стек:** React 18 · Vite 5 · Tailwind CSS 3 · Three.js (@react-three/fiber + drei) · Motion · Lenis
-**Языки:** узбекский (латиница), узбекский (кириллица), русский.
+**Языки:** узбекский (латиница), узбекский (кириллица), русский — у каждого свой адрес (`/`, `/cyr`, `/ru`).
 
 ## Страницы
 
@@ -22,7 +22,7 @@
 ```bash
 npm install
 npm run dev      # http://localhost:5173
-npm run build    # сборка в dist/
+npm run build    # сборка в dist/ + SEO-страницы, sitemap.xml, robots.txt
 ```
 
 В режиме разработки формы (кроме «Biznes muammosi», которая идёт в backend) не отправляются на сервер — данные выводятся в консоль браузера.
@@ -38,6 +38,33 @@ npm run build    # сборка в dist/
 - `src/data/content.js` — программы, события (`EVENTS`), FAQ и прочие тексты.
 
 Тексты пишутся парой `L('узбекский кириллицей', 'русский')`; латиница формируется автоматически (`src/i18n/translit.js`).
+
+## SEO
+
+Домен сайта задаётся в одном месте — `SITE.url` в `src/data/site.js` (сейчас `https://gulistontechnopark.uz`). От него строятся canonical, hreflang, Open Graph, JSON-LD, `sitemap.xml` и `robots.txt`.
+
+- **Тексты для поиска** (title, description, h1 каждой страницы) — `src/seo/pages.js`. Title: 50–65 знаков, ключевое слово в начале; description: 140–190 знаков.
+- **Языки в адресе**: `/biznes` — узбекский (латиница), `/cyr/biznes` — кириллица, `/ru/biznes` — русский. Каждая версия индексируется отдельно и связана через `hreflang`. Переключатель языка меняет адрес.
+- **`npm run build`** после сборки Vite запускает `scripts/prerender.mjs`: для каждой страницы × 3 языка создаётся готовый HTML (`dist/biznes/index.html`, `dist/ru/biznes/index.html` …) со своими мета-тегами, JSON-LD и текстом, который виден без JavaScript; там же генерируются `dist/sitemap.xml` и `dist/robots.txt`. Список страниц — `src/seo/routes.js` (новые проекты и резиденты попадают туда автоматически из `src/data/`).
+- В `index.html` не удаляйте комментарии-метки `<!--seo:…-->` — по ним скрипт вставляет теги.
+
+### Настройка сервера (nginx)
+
+Чтобы сервер отдавал готовые HTML-страницы, а не один `index.html` на все адреса, в `location /` нужна такая строка:
+
+```nginx
+location / {
+    try_files $uri $uri/index.html /index.html;
+}
+```
+
+Без неё сайт работает как раньше (теги выставляет JavaScript — Google их увидит), но Yandex, Bing и превью ссылок в Telegram/Facebook для внутренних страниц будут показывать данные главной. Желательно также сделать 301-редирект с `www.gulistontechnopark.uz` на адрес без `www`.
+
+### После публикации
+
+1. [Google Search Console](https://search.google.com/search-console) и [Яндекс Вебмастер](https://webmaster.yandex.ru): добавить `gulistontechnopark.uz`, подтвердить права (код Яндекса — в `index.html`, там оставлено место) и отправить `https://gulistontechnopark.uz/sitemap.xml`.
+2. Заменить контакты-заглушки в `src/data/site.js` на настоящие и поставить `contactsVerified: true` — тогда телефон, e-mail и соцсети попадут в JSON-LD организации.
+3. Завести карточку организации в Google Business Profile и Яндекс Бизнес с тем же названием и адресом.
 
 ## Backend и панель `/admin`
 

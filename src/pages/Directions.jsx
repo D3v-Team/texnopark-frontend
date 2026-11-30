@@ -4,6 +4,7 @@ import { L, useLang } from '../i18n/LangContext';
 import { Button, PageHero, Reveal, SectionHead } from '../components/ui';
 import { Icon } from '../lib/icons';
 import Seo from '../components/Seo';
+import { SEO } from '../seo/pages';
 import { CtaBand } from '../components/sections/shared';
 import { WeekStrip } from '../components/sections/directionParts';
 import { DirectionCards, TotalFunnel } from '../components/sections/DirectionBlocks';
@@ -80,10 +81,7 @@ export default function Directions() {
   const { t } = useLang();
   return (
     <>
-      <Seo
-        title={L('6 йўналиш — Гулистон ёшлар технопарки', '6 направлений — Гулистанский молодёжный технопарк')}
-        description={L('«Йўл харитаси 2026»: Ёшлар куни, танловлар, InnoX, Innoweek, илм-фан интеграцияси ва тадбиркорлар билан ишлаш.', '«Дорожная карта 2026»: День молодёжи, конкурсы, InnoX, Innoweek, интеграция науки и работа с бизнесом.')}
-      />
+      <Seo {...SEO.yonalishlar} />
       <PageHero
         eyebrow={L('Сирдарё вилояти · «Йўл харитаси» · 2026', 'Сырдарьинская область · «Дорожная карта» · 2026')}
         title={
