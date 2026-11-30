@@ -86,6 +86,7 @@ export const SEASON_PROJECTS = [
   {
     n: 5,
     cat: 'agro',
+    cat02: 'food', // 02-yo'nalishdagi umumiy ro'yxatda «Oziq-ovqat»
     title: { lat: 'Mevalardan tabiiy va sog‘lom batonlar ishlab chiqarish', ru: 'Натуральные фруктовые батончики без сахара' },
     author: 'Xayrullayeva Shahzoda',
     org: dept(GULDU, 'Oziq-ovqat kafedrasi'),

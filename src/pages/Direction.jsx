@@ -9,9 +9,7 @@ import MediaGallery from '../components/sections/MediaGallery';
 import StartupProjects from '../components/sections/StartupProjects';
 import InnovationProjects from '../components/sections/InnovationProjects';
 import Residents from '../components/sections/Residents';
-import InnoxSeason from '../components/sections/InnoxSeason';
-import { SEASON_PROJECTS } from '../data/innoxSeason1';
-import { PROJECTS_2026 } from '../data/projects2026';
+import { ALL_STARTUPS } from '../data/startups2026';
 import { CtaBand } from '../components/sections/shared';
 import { Funnel, KpiGrid, PathSteps, WeekStrip } from '../components/sections/directionParts';
 import { DIRECTIONS, directionBySlug, directionHref } from '../data/directions';
@@ -112,14 +110,7 @@ export default function Direction() {
                   {d.slug === 'tanlovlar' && (
                     <Link to="/yonalishlar/tanlovlar#loyihalar" className="flex items-center gap-2 rounded-full border border-[#f472b6]/50 bg-[#f472b6]/15 px-4 py-2 text-sm font-semibold text-white transition hover:bg-[#f472b6]/25">
                       <Target className="h-4 w-4" style={{ color: c }} />
-                      {PROJECTS_2026.length} {t(L('та стартап лойиҳа', 'стартап-проектов'))}
-                      <ArrowRight className="h-4 w-4" />
-                    </Link>
-                  )}
-                  {d.slug === 'tanlovlar' && (
-                    <Link to="/yonalishlar/tanlovlar#mavsum" className="flex items-center gap-2 rounded-full border border-[#a78bfa]/50 bg-[#a78bfa]/15 px-4 py-2 text-sm font-semibold text-white transition hover:bg-[#a78bfa]/25">
-                      <Target className="h-4 w-4 text-[#a78bfa]" />
-                      {SEASON_PROJECTS.length} {t(L('та InnoX 1-мавсум лойиҳаси', 'проектов 1-го сезона InnoX'))}
+                      {ALL_STARTUPS.length} {t(L('та стартап лойиҳа', 'стартап-проектов'))}
                       <ArrowRight className="h-4 w-4" />
                     </Link>
                   )}
@@ -304,7 +295,6 @@ export default function Direction() {
 
       {/* 2-YO'NALISH: 2026 STARTAP LOYIHALARI */}
       {d.slug === 'tanlovlar' && <StartupProjects />}
-      {d.slug === 'tanlovlar' && <InnoxSeason />}
       {d.slug === 'ilm-fan' && <InnovationProjects />}
       {d.slug === 'tadbirkorlar' && <Residents />}
 

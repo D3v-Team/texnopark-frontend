@@ -14,6 +14,10 @@ export const PROJECT_CATS = [
   { id: 'energy', label: L('Энергетика ва биогаз', 'Энергетика и биогаз'), color: '#3FE0F5', icon: 'Zap' },
   { id: 'it', label: L('IT ва рақамли платформалар', 'IT и цифровые платформы'), color: '#a78bfa', icon: 'Monitor' },
   { id: 'cosmetics', label: L('Табиий косметика', 'Натуральная косметика'), color: '#f472b6', icon: 'FlaskConical' },
+  // InnoX 2026 · 1-mavsum loyihalari uchun qo'shimcha yo'nalishlar
+  { id: 'health', label: L('Соғлиқ ва фармацевтика', 'Здоровье и фармацевтика'), color: '#fb7185', icon: 'Stethoscope' },
+  { id: 'edu', label: L('Таълим', 'Образование'), color: '#FFC24D', icon: 'GraduationCap' },
+  { id: 'culture', label: L('Маданият ва дизайн', 'Культура и дизайн'), color: '#ff9f43', icon: 'Shirt' },
 ];
 
 export const CONTEST_INFO = {

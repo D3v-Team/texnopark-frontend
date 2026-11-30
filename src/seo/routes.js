@@ -10,6 +10,7 @@ import { CHALLENGES } from '../data/challenges';
 import { ROOMS } from '../data/rooms';
 import { INNOX_FAQ, INNOX_STAGES } from '../data/innox';
 import { INNOX_SEASON, SEASON_PROJECTS, seasonCatOf } from '../data/innoxSeason1';
+import { ALL_STARTUPS, STARTUP_SOURCES } from '../data/startups2026';
 import { SEO, directionSeo, innovationProjectSeo, innoxProjectSeo, residentSeo, startupProjectSeo } from './pages';
 
 /**
@@ -28,7 +29,7 @@ const sectorOfRes = (id) => RES_SECTORS.find((s) => s.id === id) || RES_SECTORS[
 const regionOf = (id) => INNO_DISTRICTS.find((d) => d.id === id)?.label || L('Сирдарё вилояти', 'Сырдарьинская область');
 const MLN = L('млн сўм', 'млн сум');
 
-/** 2026 yil InnoX 1-mavsum ro'yxati — InnoX (03) va Tanlovlar (02) sahifalarida */
+/** 2026 yil InnoX 1-mavsum ro'yxati — InnoX (03) sahifasida */
 const seasonBlock = {
   h2: INNOX_SEASON.title,
   list: SEASON_PROJECTS.map((p) => item(p.title, `/innox/loyiha/${p.n}`, p.author ? { lat: p.author } : p.org)),
@@ -137,10 +138,9 @@ function directionPages() {
     if (d.results?.length) blocks.push({ h2: L('Кутилаётган натижалар', 'Ожидаемые результаты'), list: d.results.map((r) => item(r)) });
     if (d.slug === 'tanlovlar') {
       blocks.push({
-        h2: L('2026 йил стартап лойиҳалари', 'Стартап-проекты 2026 года'),
-        list: PROJECTS_2026.map((p) => item(p.title, `/yonalishlar/tanlovlar/loyiha/${p.n}`)),
+        h2: L(`2026 йил: ${ALL_STARTUPS.length} та стартап лойиҳа`, `2026 год: ${ALL_STARTUPS.length} стартап-проектов`),
+        list: ALL_STARTUPS.map((p) => item(p.title, p.href, p.source === 'innox' ? STARTUP_SOURCES.innox.label : null)),
       });
-      blocks.push(seasonBlock);
     }
     if (d.slug === 'ilm-fan') {
       blocks.push({

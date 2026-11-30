@@ -7,6 +7,7 @@ import Seo from '../components/Seo';
 import { startupProjectSeo } from '../seo/pages';
 import { MLN, PassportBody, ProjectCard, catOf, fmt, projectHref } from '../components/sections/projectParts';
 import { CONTEST_INFO, PROJECTS_2026 } from '../data/projects2026';
+import { ALL_STARTUPS } from '../data/startups2026';
 
 export default function StartupProject() {
   const { n } = useParams();
@@ -234,7 +235,7 @@ export default function StartupProject() {
               <SectionHead eyebrow={c?.label} title={L('Шу соҳадаги бошқа лойиҳалар', 'Другие проекты этой отрасли')} />
               <Button to="/yonalishlar/tanlovlar#loyihalar" variant="ghost" icon>
                 <Hash className="h-4 w-4" />
-                {t(L('Барча 20 та лойиҳа', 'Все 20 проектов'))}
+                {t(L(`Барча ${ALL_STARTUPS.length} та лойиҳа`, `Все ${ALL_STARTUPS.length} проектов`))}
               </Button>
             </div>
             <div className="mt-10 grid gap-4 sm:grid-cols-2 xl:grid-cols-4">
