@@ -681,6 +681,12 @@ export const PROJECTS_2026 = [
       },
       {
         "lat": "mahalliy ishlab chiqarish"
+      },
+      {
+        "lat": "yem ta’minoti"
+      },
+      {
+        "lat": "tannarxni kamaytirish"
       }
     ],
     "equipment": [
@@ -1029,7 +1035,29 @@ export const PROJECTS_2026 = [
         "lat": "yangi ish o‘rinlari"
       }
     ],
-    "equipment": [],
+    "equipment": [
+      {
+        "lat": "Sanoat tikuv mashinasi"
+      },
+      {
+        "lat": "Overlok tikuv mashinasi"
+      },
+      {
+        "lat": "Mato kesish mashinasi"
+      },
+      {
+        "lat": "Mato maydalash/qayta ishlash uskunasi"
+      },
+      {
+        "lat": "Dazmollash uskunasi"
+      },
+      {
+        "lat": "Ish stoli va tikuvchilik jihozlari"
+      },
+      {
+        "lat": "Mato saqlash stellajlari"
+      }
+    ],
     "products": [
       {
         "name": {
@@ -1167,7 +1195,32 @@ export const PROJECTS_2026 = [
         "lat": "agrotexnologiya"
       }
     ],
-    "equipment": [],
+    "equipment": [
+      {
+        "lat": "Aqlli boshqaruv moduli (mikrokontroller)"
+      },
+      {
+        "lat": "Suv nasosi"
+      },
+      {
+        "lat": "Avtomatik suv klapani"
+      },
+      {
+        "lat": "Quyosh paneli"
+      },
+      {
+        "lat": "Akkumulyator va zaryadlash qurilmasi"
+      },
+      {
+        "lat": "Ma’lumotlarni uzatish moduli (Wi-Fi/GSM)"
+      },
+      {
+        "lat": "Noutbuk"
+      },
+      {
+        "lat": "Montaj va sinov uchun asbob-uskunalar to‘plami"
+      }
+    ],
     "products": [
       {
         "name": {
@@ -2207,7 +2260,26 @@ export const PROJECTS_2026 = [
         "lat": "oziq-ovqat xavfsizligi"
       }
     ],
-    "equipment": [],
+    "equipment": [
+      {
+        "lat": "Don va dukkakli ekinlarni saralash va tozalash qurilmasi"
+      },
+      {
+        "lat": "Don va dukkakli mahsulotlarni maydalash qurilmasi (maydalagich)"
+      },
+      {
+        "lat": "Aralashtirish va qorish qurilmasi"
+      },
+      {
+        "lat": "Quritish va termik ishlov berish qurilmasi"
+      },
+      {
+        "lat": "Tayyor mahsulotlarni qadoqlash uskunasi"
+      },
+      {
+        "lat": "Elektron tarozi va yordamchi ishlab chiqarish inventarlari to‘plami"
+      }
+    ],
     "products": [
       {
         "name": {
