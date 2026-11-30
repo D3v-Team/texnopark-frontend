@@ -11,6 +11,7 @@ import { ROOMS } from '../data/rooms';
 import { INNOX_FAQ, INNOX_STAGES } from '../data/innox';
 import { INNOX_SEASON, SEASON_PROJECTS } from '../data/innoxSeason1';
 import { ALL_STARTUPS, SEASON1_PARTICIPANTS } from '../data/startups2026';
+import { VORISLAR, VORISLAR_PARTICIPANTS, VORISLAR_WINNERS } from '../data/vorislar2026';
 import { SEO, directionSeo, innovationProjectSeo, innoxProjectSeo, residentSeo, startupProjectSeo } from './pages';
 
 /**
@@ -135,6 +136,11 @@ function directionPages() {
     const blocks = [];
     if (d.steps?.length) blocks.push({ h2: L('Чора-тадбирлар', 'Мероприятия'), list: d.steps.map((s) => item(s.text)) });
     if (d.results?.length) blocks.push({ h2: L('Кутилаётган натижалар', 'Ожидаемые результаты'), list: d.results.map((r) => item(r)) });
+    if (d.slug === 'yoshlar-kuni') {
+      const row = (p) => item({ lat: `${p.name} — ${p.project}` }, null, { lat: `${p.district}${p.school ? `, ${p.school}` : ''}` });
+      blocks.push({ h2: L(`${VORISLAR.title.uz}: 2-босқич ғолиблари`, `${VORISLAR.title.ru}: победители 2-го этапа`), list: VORISLAR_WINNERS.map(row) });
+      blocks.push({ h2: L('Туманлар бўйича иштирокчилар', 'Участники по районам'), list: VORISLAR_PARTICIPANTS.map(row) });
+    }
     if (d.slug === 'tanlovlar') {
       blocks.push({
         h2: L(`2026 йил: ${ALL_STARTUPS.length} та стартап лойиҳа`, `2026 год: ${ALL_STARTUPS.length} стартап-проектов`),

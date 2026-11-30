@@ -9,6 +9,8 @@ import MediaGallery from '../components/sections/MediaGallery';
 import StartupProjects from '../components/sections/StartupProjects';
 import InnovationProjects from '../components/sections/InnovationProjects';
 import Residents from '../components/sections/Residents';
+import Vorislar from '../components/sections/Vorislar';
+import { VORISLAR_WINNERS } from '../data/vorislar2026';
 import { ALL_STARTUPS } from '../data/startups2026';
 import { CtaBand } from '../components/sections/shared';
 import { Funnel, KpiGrid, PathSteps, WeekStrip } from '../components/sections/directionParts';
@@ -93,6 +95,13 @@ export default function Direction() {
                     <Wallet className="h-4 w-4" style={{ color: c }} />
                     {t(d.funding)}
                   </span>
+                  {d.slug === 'yoshlar-kuni' && (
+                    <Link to="/yonalishlar/yoshlar-kuni#vorislar" className="flex items-center gap-2 rounded-full border border-amberx-400/50 bg-amberx-400/15 px-4 py-2 text-sm font-semibold text-white transition hover:bg-amberx-400/25">
+                      <Target className="h-4 w-4" style={{ color: c }} />
+                      {t(L(`«Mirzo Ulug‘bek vorislari»: ${VORISLAR_WINNERS.length} та ғолиб`, `«Mirzo Ulug‘bek vorislari»: ${VORISLAR_WINNERS.length} победителей`))}
+                      <ArrowRight className="h-4 w-4" />
+                    </Link>
+                  )}
                   {d.slug === 'tadbirkorlar' && (
                     <Link to="/yonalishlar/tadbirkorlar#rezidentlar" className="flex items-center gap-2 rounded-full border border-amberx-400/50 bg-amberx-400/15 px-4 py-2 text-sm font-semibold text-white transition hover:bg-amberx-400/25">
                       <Target className="h-4 w-4" style={{ color: c }} />
@@ -294,6 +303,7 @@ export default function Direction() {
       )}
 
       {/* 2-YO'NALISH: 2026 STARTAP LOYIHALARI */}
+      {d.slug === 'yoshlar-kuni' && <Vorislar />}
       {d.slug === 'tanlovlar' && <StartupProjects />}
       {d.slug === 'ilm-fan' && <InnovationProjects />}
       {d.slug === 'tadbirkorlar' && <Residents />}
