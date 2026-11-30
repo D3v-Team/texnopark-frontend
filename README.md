@@ -25,7 +25,7 @@ npm run dev      # http://localhost:5173
 npm run build    # сборка в dist/
 ```
 
-В режиме разработки формы не отправляются на сервер — данные выводятся в консоль браузера.
+В режиме разработки формы (кроме «Biznes muammosi», которая идёт в backend) не отправляются на сервер — данные выводятся в консоль браузера.
 
 ## ⚙️ Что заменить перед запуском
 
@@ -39,9 +39,22 @@ npm run build    # сборка в dist/
 
 Тексты пишутся парой `L('узбекский кириллицей', 'русский')`; латиница формируется автоматически (`src/i18n/translit.js`).
 
+## Backend и панель `/admin`
+
+Форма «Biznes muammosi» (`/biznes`) отправляет заявки в backend: `POST /appeals` (`src/lib/appeals.js`). Каждая смена страницы пишет визит `POST /visits` (`src/lib/visits.js`; в `npm run dev` выключено, включить — `VITE_TRACK_VISITS=true`).
+
+Панель — `/admin` (тот же сайт, отдельный lazy-чанк, `noindex`):
+
+- **Super admin** — «Kelib tushganlar» (новые заявки) → направляет в организацию (вуз, отдел), все заявки, статистика, рейтинг организаций, посещаемость сайта, организации (роли) и логины.
+- **Кабинет организации** (любая роль с `is_super: false`) — только свои заявки: взять в работу, ожидание, выполнено, отклонить, комментарии, вернуть супер-админу; своя статистика.
+
+API: `src/lib/api.js`. В dev запросы идут через Vite-прокси `/api` → `https://dev.gulistontechnopark.uz` (чтобы refresh-cookie работала на localhost); в production — напрямую, адрес меняется через `VITE_API_URL`. Access-токен хранится только в памяти, refresh — httpOnly cookie; при `401` токен обновляется один раз даже при нескольких вкладках (Web Locks).
+
+> Панель должна открываться с домена из CORS-списка backend (`https://gulistontechnopark.uz`). Для другого домена (например, `*.netlify.app`) попросите backend добавить origin.
+
 ## Заявки: куда они приходят
 
-Сайт рассчитан на хостинг **Netlify** (настройки в `netlify.toml`). Все 6 форм работают через **Netlify Forms** без отдельного бэкенда:
+Сайт рассчитан на хостинг **Netlify** (настройки в `netlify.toml`). Остальные формы (кроме «Biznes muammosi») пока работают через **Netlify Forms**:
 
 1. Задеплойте сайт на Netlify (Build command: `npm run build`, Publish directory: `dist`).
 2. Заявки появятся в панели Netlify → **Forms** (`biznes-muammo`, `yechim-taklifi`, `startap-ariza`, `xona-bron`, `investor-ariza`, `aloqa`). Там же можно включить уведомления на e-mail.

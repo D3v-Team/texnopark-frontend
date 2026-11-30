@@ -4,6 +4,8 @@ import Lenis from 'lenis';
 import Header from './Header';
 import Footer from './Footer';
 import FloatingCta from './FloatingCta';
+import { useLang } from '../../i18n/LangContext';
+import { trackVisit } from '../../lib/visits';
 
 function useSmoothScroll() {
   useEffect(() => {
@@ -51,9 +53,21 @@ function useScrollManager() {
   }, [pathname, hash, key]);
 }
 
+/** Har route o'zgarishida POST /visits (super admin statistikasi uchun) */
+function useVisitTracking() {
+  const { pathname } = useLocation();
+  const { lang } = useLang();
+  const langRef = useRef(lang);
+  langRef.current = lang;
+  useEffect(() => {
+    trackVisit(pathname, langRef.current);
+  }, [pathname]);
+}
+
 export default function Layout() {
   useSmoothScroll();
   useScrollManager();
+  useVisitTracking();
   return (
     <div className="relative min-h-screen">
       <a

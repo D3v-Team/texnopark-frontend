@@ -204,12 +204,13 @@ export function Checkbox({ checked, onChange, children, error }) {
   );
 }
 
-export function FileInput({ label, hint, value, onChange, accept = '.pdf,.doc,.docx,.xls,.xlsx,.jpg,.jpeg,.png', maxMb = 8 }) {
+export function FileInput({ label, hint, value, onChange, error, accept = '.pdf,.doc,.docx,.xls,.xlsx,.jpg,.jpeg,.png', maxMb = 8 }) {
   const { t } = useLang();
   const ref = useRef(null);
   const [err, setErr] = useState('');
+  const shown = err || error || null;
   return (
-    <Field label={label} hint={!err ? hint : null} error={err || null}>
+    <Field label={label} hint={!shown ? hint : null} error={shown}>
       {value ? (
         <div className="flex items-center justify-between gap-3 rounded-2xl border border-leaf-400/30 bg-leaf-400/[0.06] px-4 py-3">
           <span className="flex min-w-0 items-center gap-2 text-sm text-white">
@@ -303,15 +304,24 @@ export function FormSuccess({ id, title, text, steps, onReset, resetLabel }) {
   );
 }
 
-export function FormError({ show }) {
+export function FormError({ show, message, messages }) {
   const { t } = useLang();
   if (!show) return null;
   return (
     <div className="rounded-2xl border border-coral-400/40 bg-coral-400/10 px-4 py-3 text-sm text-coral-400" role="alert">
-      {t(
-        L(
-          'Юборишда хатолик юз берди. Интернет алоқасини текшириб, қайта уриниб кўринг ёки бизга телефон орқали мурожаат қилинг.',
-          'Не удалось отправить. Проверьте подключение к интернету и попробуйте снова или свяжитесь с нами по телефону.'
+      {messages?.length ? (
+        <ul className="grid gap-1">
+          {messages.map((m, i) => (
+            <li key={i}>{m}</li>
+          ))}
+        </ul>
+      ) : (
+        t(
+          message ||
+            L(
+              'Юборишда хатолик юз берди. Интернет алоқасини текшириб, қайта уриниб кўринг ёки бизга телефон орқали мурожаат қилинг.',
+              'Не удалось отправить. Проверьте подключение к интернету и попробуйте снова или свяжитесь с нами по телефону.'
+            )
         )
       )}
     </div>

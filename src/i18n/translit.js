@@ -59,3 +59,74 @@ export function toLatin(input) {
   cache.set(input, out);
   return out;
 }
+
+/**
+ * O'zbek lotin → kirill (asl matni lotinda bo'lgan ma'lumotlar uchun, masalan loyiha pasportlari).
+ * Inglizcha so'zlar (c/w harfli) va qisqartmalar (IT, MVP, B2B) o'zgarishsiz qoladi.
+ */
+const L2C = {
+  a: 'а', b: 'б', d: 'д', f: 'ф', g: 'г', h: 'ҳ', i: 'и', j: 'ж', k: 'к', l: 'л', m: 'м', n: 'н', o: 'о',
+  p: 'п', q: 'қ', r: 'р', s: 'с', t: 'т', u: 'у', v: 'в', x: 'х', y: 'й', z: 'з',
+};
+const cacheC = new Map();
+
+function wordToCyr(w) {
+  if (/[wW0-9]|[cC](?![hH])/.test(w) || /^[A-Z]{2,4}$/.test(w)) return w;
+  const caps = w.length > 1 && w === w.toUpperCase();
+  const lw = w.toLowerCase();
+  let out = '';
+  for (let i = 0; i < lw.length; i++) {
+    const c = lw[i];
+    const n = lw[i + 1];
+    const prev = lw[i - 1];
+    let r;
+    let len = 1;
+    if ((c === 'o' || c === 'g') && n === "'") {
+      r = c === 'o' ? 'ў' : 'ғ';
+      len = 2;
+    } else if (c === 's' && n === 'h') {
+      r = 'ш';
+      len = 2;
+    } else if (c === 'c' && n === 'h') {
+      r = 'ч';
+      len = 2;
+    } else if (c === 'y' && n === 'o' && lw[i + 2] !== "'") {
+      r = 'ё';
+      len = 2;
+    } else if (c === 'y' && n === 'u') {
+      r = 'ю';
+      len = 2;
+    } else if (c === 'y' && n === 'a') {
+      r = 'я';
+      len = 2;
+    } else if (c === 'y' && n === 'e') {
+      r = 'е';
+      len = 2;
+    } else if (c === 't' && n === 's' && /^(iya|ion|ent|iy)/.test(lw.slice(i + 2))) {
+      r = 'ц';
+      len = 2;
+    } else if (c === 'e') {
+      r = i === 0 || 'aeiou'.includes(prev) ? 'э' : 'е';
+    } else if (c === "'") {
+      r = i === 0 || i === lw.length - 1 ? "'" : 'ъ';
+    } else {
+      r = L2C[c] ?? c;
+    }
+    const orig = w.slice(i, i + len);
+    if (caps) r = r.toUpperCase();
+    else if (orig[0] !== orig[0].toLowerCase()) r = r[0].toUpperCase() + r.slice(1);
+    out += r;
+    i += len - 1;
+  }
+  return out;
+}
+
+export function toCyrillic(input) {
+  if (!input || typeof input !== 'string') return input;
+  const hit = cacheC.get(input);
+  if (hit !== undefined) return hit;
+  const s = input.replace(/[ʻ‘’ʼ`]/g, "'");
+  const out = s.replace(/[A-Za-z']+/g, (w) => wordToCyr(w));
+  cacheC.set(input, out);
+  return out;
+}

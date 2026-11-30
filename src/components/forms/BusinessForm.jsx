@@ -7,7 +7,8 @@ import {
   BUDGETS, COMPANY_SIZES, CONTACT_METHODS, DISTRICTS, PROBLEM_AGE, PROBLEM_TYPES, SECTORS, SOLUTIONS, URGENCY,
 } from '../../data/business';
 import { RESPONSE_DAYS } from '../../data/site';
-import { FORM_NAMES, draft, isEmailValid, isPhoneValid, makeRequestId, submitForm } from '../../lib/forms';
+import { FORM_NAMES, draft, isEmailValid, isPhoneValid } from '../../lib/forms';
+import { APPEAL_FIELD_STEP, isTelegramValid, submitAppeal } from '../../lib/appeals';
 import { Icon } from '../../lib/icons';
 import { Button, cx } from '../ui';
 import {
@@ -38,42 +39,51 @@ const EMPTY = {
   solution_interest: '',
 };
 
+const NAME_RE = /^[\p{L}\p{M}\s'’ʻʼ`.-]+$/u;
+
+/** Backend cheklovlari bilan bir xil — server 400 qaytarmasligi uchun avval shu yerda tekshiramiz */
 function validate(step, d) {
   const e = {};
   if (step === 0) {
     if (!d.company.trim()) e.company = REQUIRED;
+    else if (d.company.trim().length < 2) e.company = L('Камида 2 белги', 'Минимум 2 символа');
     if (!d.sector) e.sector = REQUIRED;
     if (!d.district) e.district = REQUIRED;
   }
   if (step === 1) {
     if (!d.title.trim()) e.title = REQUIRED;
+    else if (d.title.trim().length < 3) e.title = L('Камида 3 белги', 'Минимум 3 символа');
     if (d.description.trim().length < 30)
       e.description = L('Муаммони камида 30 белгида тавсифланг', 'Опишите проблему минимум в 30 символах');
   }
   if (step === 3) {
-    if (!d.name.trim()) e.name = REQUIRED;
+    const name = d.name.trim();
+    if (!name) e.name = REQUIRED;
+    else if (name.length < 2) e.name = L('Камида 2 белги', 'Минимум 2 символа');
+    else if (!NAME_RE.test(name)) e.name = L('Исмда фақат ҳарфлар бўлсин', 'Имя должно содержать только буквы');
     if (!isPhoneValid(d.phone)) e.phone = BAD_PHONE;
     if (!isEmailValid(d.email)) e.email = BAD_EMAIL;
+    if (!isTelegramValid(d.telegram))
+      e.telegram = L('@username ёки t.me/username кўринишида (4–32 белги)', 'В виде @username или t.me/username (4–32 символа)');
     if (!d.consent) e.consent = CONSENT_ERR;
   }
   return e;
 }
 
-/** Texnopark xodimlari uchun o'qiladigan qiymatlar (lotin yozuvida) */
-function humanize(d) {
-  const lab = (list, id) => translate(list.find((x) => x.id === id)?.label, 'lat') || id;
-  return {
-    ...d,
-    sector: lab(SECTORS, d.sector),
-    district: lab(DISTRICTS, d.district),
-    size: lab(COMPANY_SIZES, d.size),
-    problem_types: d.problem_types.map((id) => lab(PROBLEM_TYPES, id)),
-    problem_age: lab(PROBLEM_AGE, d.problem_age),
-    budget: lab(BUDGETS, d.budget),
-    urgency: lab(URGENCY, d.urgency),
-    pilot: lab(PILOT, d.pilot),
-    contact_method: lab(CONTACT_METHODS, d.contact_method),
-  };
+function useCountdown() {
+  const [left, setLeft] = useState(0);
+  useEffect(() => {
+    if (left <= 0) return undefined;
+    const id = setTimeout(() => setLeft((s) => s - 1), 1000);
+    return () => clearTimeout(id);
+  }, [left]);
+  return [left, setLeft];
+}
+
+function fmtWait(sec) {
+  const m = Math.floor(sec / 60);
+  const s = sec % 60;
+  return m ? `${m}:${String(s).padStart(2, '0')}` : `${s}`;
 }
 
 export default function BusinessForm() {
@@ -87,6 +97,9 @@ export default function BusinessForm() {
   const [status, setStatus] = useState('idle');
   const [resultId, setResultId] = useState('');
   const [savedAt, setSavedAt] = useState(null);
+  const [serverError, setServerError] = useState(null);
+  const [fileError, setFileError] = useState('');
+  const [wait, setWait] = useCountdown();
   const topRef = useRef(null);
 
   // Katalogdan tanlangan yechim (?yechim=smart-irrigation)
@@ -144,28 +157,67 @@ export default function BusinessForm() {
     scrollTop();
   }
 
+  function goToStep(i) {
+    if (i === step) return;
+    setDir(i < step ? -1 : 1);
+    setStep(i);
+    scrollTop();
+  }
+
   async function submit(ev) {
     ev.preventDefault();
     if (step < STEPS.length - 1) return next();
-    const e = validate(3, data);
-    setErrors(e);
-    if (Object.keys(e).length) return;
+    // Oldingi qadamlar ham — qoralamadan tiklanganda bo'sh qolgan bo'lishi mumkin
+    for (let i = 0; i < STEPS.length; i++) {
+      const e = validate(i, data);
+      if (Object.keys(e).length) {
+        setErrors(e);
+        goToStep(i);
+        return;
+      }
+    }
+    if (wait > 0) return;
     setStatus('sending');
+    setServerError(null);
+    setFileError('');
     try {
-      const id = makeRequestId(FORM_NAMES.business);
-      await submitForm(FORM_NAMES.business, {
-        ...humanize(data),
-        attachment: file,
-        request_id: id,
-        lang,
-      });
-      setResultId(id);
+      const res = await submitAppeal({ ...data, lang }, file);
+      setResultId(res?.number || '');
       setStatus('done');
       draft.clear(DRAFT_KEY);
       scrollTop();
-    } catch {
+    } catch (err) {
       setStatus('error');
+      handleError(err);
     }
+  }
+
+  function handleError(err) {
+    if (err?.status === 429) {
+      const sec = err.retryAfter || 600;
+      setWait(sec);
+      setServerError({ kind: 'limit' });
+      return;
+    }
+    if (err?.status === 413) {
+      setFileError(L('Файл ҳажми 8 MB дан ошмасин', 'Размер файла не должен превышать 8 МБ'));
+      goToStep(1);
+      setServerError(null);
+      return;
+    }
+    if (err?.status === 400) {
+      const { fields, rest } = err.splitFields(Object.keys(APPEAL_FIELD_STEP));
+      const steps = Object.keys(fields).map((k) => APPEAL_FIELD_STEP[k]);
+      if (fields.attachment) {
+        setFileError(fields.attachment);
+        delete fields.attachment;
+      }
+      setErrors(fields);
+      if (steps.length) goToStep(Math.min(...steps));
+      setServerError(rest.length ? { kind: 'messages', messages: rest } : null);
+      return;
+    }
+    setServerError({ kind: err?.isNetwork ? 'network' : 'server' });
   }
 
   function reset() {
@@ -175,6 +227,8 @@ export default function BusinessForm() {
     setStatus('idle');
     setErrors({});
     setSavedAt(null);
+    setServerError(null);
+    setFileError('');
   }
 
   if (status === 'done') {
@@ -281,6 +335,7 @@ export default function BusinessForm() {
                 <TextInput
                   label={L('Корхона ёки хўжалик номи', 'Название компании или хозяйства')}
                   required
+                  maxLength={200}
                   value={data.company}
                   onChange={setInput('company')}
                   error={errors.company}
@@ -315,7 +370,7 @@ export default function BusinessForm() {
                 <TextInput
                   label={L('Муаммони бир жумлада номланг', 'Назовите проблему одной фразой')}
                   required
-                  maxLength={120}
+                  maxLength={200}
                   value={data.title}
                   onChange={setInput('title')}
                   error={errors.title}
@@ -324,6 +379,7 @@ export default function BusinessForm() {
                 <TextArea
                   label={L('Муаммони батафсил тавсифланг', 'Опишите проблему подробнее')}
                   required
+                  maxLength={5000}
                   value={data.description}
                   onChange={setInput('description')}
                   error={errors.description}
@@ -338,6 +394,7 @@ export default function BusinessForm() {
                   <Chips label={L('Муаммо қачондан бери бор?', 'Как давно существует?')} options={PROBLEM_AGE} value={data.problem_age} onChange={set('problem_age')} />
                   <TextInput
                     label={L('Кутилаётган натижа', 'Ожидаемый результат')}
+                    maxLength={2000}
                     value={data.expected}
                     onChange={setInput('expected')}
                     placeholder={L('Масалан: йўқотишни 2 баравар камайтириш', 'Например: снизить потери в 2 раза')}
@@ -345,6 +402,7 @@ export default function BusinessForm() {
                 </div>
                 <TextInput
                   label={L('Аввал нима қилиб кўргансиз? (ихтиёрий)', 'Что уже пробовали? (необязательно)')}
+                  maxLength={2000}
                   value={data.attempts}
                   onChange={setInput('attempts')}
                   placeholder={L('Масалан: қўшимча қоровул қўйдик, лекин ёрдам бермади', 'Например: поставили дежурного, но это не помогло')}
@@ -353,7 +411,11 @@ export default function BusinessForm() {
                   label={L('Фото, ҳужжат ёки жадвал (ихтиёрий)', 'Фото, документ или таблица (необязательно)')}
                   hint={L('8 MB гача. Жараён фотоси экспертга муаммони тезроқ тушунишга ёрдам беради.', 'До 8 МБ. Фото процесса помогает эксперту быстрее понять задачу.')}
                   value={file}
-                  onChange={setFile}
+                  onChange={(f) => {
+                    setFile(f);
+                    setFileError('');
+                  }}
+                  error={fileError}
                 />
               </>
             )}
@@ -382,16 +444,17 @@ export default function BusinessForm() {
             {step === 3 && (
               <>
                 <div className="grid gap-6 sm:grid-cols-2">
-                  <TextInput label={L('Исм-шарифингиз', 'Ваше имя')} required value={data.name} onChange={setInput('name')} error={errors.name} autoComplete="name" />
+                  <TextInput label={L('Исм-шарифингиз', 'Ваше имя')} required maxLength={100} value={data.name} onChange={setInput('name')} error={errors.name} autoComplete="name" />
                   <TextInput
                     label={L('Лавозим', 'Должность')}
+                    maxLength={100}
                     value={data.position}
                     onChange={setInput('position')}
                     placeholder={L('Раҳбар, бош муҳандис…', 'Директор, главный инженер…')}
                   />
                   <PhoneInput label={L('Телефон', 'Телефон')} required value={data.phone} onChange={set('phone')} error={errors.phone} />
-                  <TextInput label="E-mail" type="email" value={data.email} onChange={setInput('email')} error={errors.email} placeholder="name@company.uz" autoComplete="email" />
-                  <TextInput label="Telegram" value={data.telegram} onChange={setInput('telegram')} placeholder="@username" />
+                  <TextInput label="E-mail" type="email" maxLength={150} value={data.email} onChange={setInput('email')} error={errors.email} placeholder="name@company.uz" autoComplete="email" />
+                  <TextInput label="Telegram" value={data.telegram} onChange={setInput('telegram')} error={errors.telegram} placeholder="@username" maxLength={60} />
                   <Chips label={L('Қулай алоқа усули', 'Удобный способ связи')} options={CONTACT_METHODS} value={data.contact_method} onChange={set('contact_method')} />
                 </div>
                 <Checkbox checked={data.consent} onChange={set('consent')} error={errors.consent}>
@@ -403,7 +466,23 @@ export default function BusinessForm() {
                   )}
                   <span className="text-cyanx-400"> *</span>
                 </Checkbox>
-                <FormError show={status === 'error'} />
+                {serverError?.kind === 'limit' && (
+                  <FormError
+                    show
+                    message={L(
+                      `Қисқа вақт ичида жуда кўп ариза юборилди. ${wait > 0 ? fmtWait(wait) + ' сониядан' : 'Бироздан'} кейин қайта уриниб кўринг.`,
+                      `Слишком много заявок за короткое время. Попробуйте снова через ${wait > 0 ? fmtWait(wait) + ' сек.' : 'некоторое время'}.`
+                    )}
+                  />
+                )}
+                {serverError?.kind === 'messages' && <FormError show messages={serverError.messages} />}
+                {serverError?.kind === 'server' && (
+                  <FormError
+                    show
+                    message={L('Серверда хатолик. Бироздан кейин қайта уриниб кўринг.', 'Ошибка сервера. Попробуйте немного позже.')}
+                  />
+                )}
+                {serverError?.kind === 'network' && <FormError show />}
               </>
             )}
           </motion.div>
@@ -425,9 +504,11 @@ export default function BusinessForm() {
             <ArrowRight className="h-4 w-4" />
           </Button>
         ) : (
-          <Button type="submit" variant="leaf" disabled={status === 'sending'}>
+          <Button type="submit" variant="leaf" disabled={status === 'sending' || wait > 0}>
             {status === 'sending' ? <LoaderCircle className="h-4 w-4 animate-spin" /> : <Send className="h-4 w-4" />}
-            {t(status === 'sending' ? L('Юборилмоқда…', 'Отправка…') : L('Аризани юбориш', 'Отправить заявку'))}
+            {wait > 0
+              ? `${t(L('Кутинг', 'Подождите'))} ${fmtWait(wait)}`
+              : t(status === 'sending' ? L('Юборилмоқда…', 'Отправка…') : L('Аризани юбориш', 'Отправить заявку'))}
           </Button>
         )}
       </div>
