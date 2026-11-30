@@ -30,7 +30,6 @@ export const SMETA_KEYS = [
 export function ProjectCard({ p }) {
   const { t, lang } = useLang();
   const c = catOf(p.cat);
-  const isInnox = p.source === 'innox';
   const leader = p.team?.length > 1 ? `${p.leader} +${p.team.length - 1}` : p.leader;
   return (
     <TiltCard className="card group flex h-full flex-col overflow-hidden" max={4}>
@@ -38,23 +37,18 @@ export function ProjectCard({ p }) {
         {p.image ? (
           <img src={p.image} alt="" loading="lazy" className="absolute inset-0 h-full w-full object-cover transition-transform duration-700 group-hover:scale-105" />
         ) : (
-          <span className="absolute inset-0 grid place-items-center" style={{ background: `radial-gradient(120% 90% at 20% 10%, ${c?.color}40, transparent 60%), linear-gradient(160deg, #a78bfa26, #0b1124)` }}>
+          <span className="absolute inset-0 grid place-items-center" style={{ background: `radial-gradient(120% 90% at 20% 10%, ${c?.color}40, transparent 60%), linear-gradient(160deg, ${c?.color}1a, #0b1124)` }}>
             <span className="grid h-16 w-16 place-items-center rounded-2xl ring-1 ring-white/10 transition-transform duration-700 group-hover:scale-110" style={{ background: `${c?.color}22`, color: c?.color }}>
               <Icon name={c?.icon} className="h-8 w-8" />
             </span>
           </span>
         )}
         <span className="absolute inset-0 bg-gradient-to-t from-ink-900 via-ink-900/10 to-transparent" />
-        <span className="absolute left-3 top-3 rounded-full bg-ink-950/80 px-2.5 py-1 font-mono text-xs text-white backdrop-blur">
-          {isInnox ? 'InnoX ' : ''}№ {p.n}
-        </span>
+        <span className="absolute left-3 top-3 rounded-full bg-ink-950/80 px-2.5 py-1 font-mono text-xs text-white backdrop-blur">№ {p.n}</span>
         {p.contest && (
           <span className="absolute right-3 top-3 rounded-full bg-[#f472b6]/90 px-2.5 py-1 text-[11px] font-semibold text-ink-950">
             {t(L('Ариза', 'Заявка'))} {p.contest.app}
           </span>
-        )}
-        {isInnox && (
-          <span className="absolute right-3 top-3 rounded-full bg-[#a78bfa]/90 px-2.5 py-1 text-[11px] font-semibold text-ink-950">{t(L('1-мавсум', '1-й сезон'))}</span>
         )}
       </div>
       <div className="flex flex-1 flex-col p-5">
@@ -79,7 +73,7 @@ export function ProjectCard({ p }) {
             <div className="text-[11px] text-slate-500">{t(L('сўралган маблағ', 'запрашиваемая сумма'))}</div>
           </div>
           <span className="flex items-center gap-1 text-sm font-semibold text-white">
-            {t(isInnox ? L('Батафсил', 'Подробнее') : L('Паспорт', 'Паспорт'))}
+            {t(L('Паспорт', 'Паспорт'))}
             <ArrowUpRight className="h-4 w-4 transition group-hover:-translate-y-0.5 group-hover:translate-x-0.5" />
           </span>
         </div>

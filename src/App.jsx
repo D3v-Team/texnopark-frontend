@@ -1,5 +1,5 @@
 import { Suspense, lazy, useEffect } from 'react';
-import { BrowserRouter, Navigate, Route, Routes, useLocation } from 'react-router-dom';
+import { BrowserRouter, Navigate, Route, Routes, useLocation, useParams } from 'react-router-dom';
 import { HelmetProvider } from 'react-helmet-async';
 import { LangProvider, useLang } from './i18n/LangContext';
 import { LANG_PREFIX, isAdminPath } from './i18n/langUrl';
@@ -19,7 +19,6 @@ const InnoX = lazy(() => import('./pages/InnoX'));
 const StartupProject = lazy(() => import('./pages/StartupProject'));
 const InnovationProject = lazy(() => import('./pages/InnovationProject'));
 const Resident = lazy(() => import('./pages/Resident'));
-const InnoxProject = lazy(() => import('./pages/InnoxProject'));
 const AdminApp = lazy(() => import('./admin/AdminApp'));
 
 function AdminFallback() {
@@ -28,6 +27,13 @@ function AdminFallback() {
       <div className="h-10 w-10 animate-spin rounded-full border-2 border-white/10 border-t-cyanx-400" />
     </div>
   );
+}
+
+/** Eski manzil /innox/loyiha/1–26 → yangi umumiy raqamlash /yonalishlar/tanlovlar/loyiha/21–46 */
+function OldInnoxProject() {
+  const { n } = useParams();
+  const num = Number(n);
+  return <Navigate to={num >= 1 && num <= 26 ? `/yonalishlar/tanlovlar/loyiha/${num + 20}` : '/innox#mavsum'} replace />;
 }
 
 /** Admin'dan saytga o'tilganda URL'ga til prefiksini qaytaradi (/ru, /cyr) */
@@ -70,7 +76,7 @@ function AppRoutes() {
           <Route path="yonalishlar/tadbirkorlar/rezident/:stir" element={<Resident />} />
           <Route path="malumotlar-banki" element={<Navigate to="/yonalishlar#taqvim" replace />} />
           <Route path="innox" element={<InnoX />} />
-          <Route path="innox/loyiha/:n" element={<InnoxProject />} />
+          <Route path="innox/loyiha/:n" element={<OldInnoxProject />} />
           <Route path="*" element={<NotFound />} />
         </Route>
       </Routes>

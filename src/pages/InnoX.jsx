@@ -8,7 +8,9 @@ import { Icon } from '../lib/icons';
 import Seo from '../components/Seo';
 import { SEO } from '../seo/pages';
 import InnoxForm from '../components/forms/InnoxForm';
-import InnoxSeason from '../components/sections/InnoxSeason';
+import StartupProjects from '../components/sections/StartupProjects';
+import { INNOX_SEASON } from '../data/innoxSeason1';
+import { SEASON1_PARTICIPANTS } from '../data/startups2026';
 import MediaGallery, { Lightbox } from '../components/sections/MediaGallery';
 import { Funnel, WeekStrip } from '../components/sections/directionParts';
 import { sectorOf } from '../components/sections/shared';
@@ -450,7 +452,16 @@ export default function InnoX() {
       <Benefits />
       <Labs />
       <Startups />
-      <InnoxSeason />
+      <StartupProjects
+        items={SEASON1_PARTICIPANTS}
+        id="mavsum"
+        eyebrow={L('InnoX · 2026 · 1-мавсум', 'InnoX · 2026 · 1-й сезон')}
+        title={INNOX_SEASON.title}
+        text={L(
+          `InnoX 1-мавсумида шакллантирилиб, «Bo‘lajak olim» танловига топширилган ${SEASON1_PARTICIPANTS.length} та лойиҳа: мақсад, кутилаётган натижалар, смета ва паспорт. Карточкани босинг — лойиҳа паспорти очилади.`,
+          `${SEASON1_PARTICIPANTS.length} проектов, сформированных в 1-м сезоне InnoX и поданных на конкурс «Bo‘lajak olim»: цель, ожидаемые результаты, смета и паспорт. Нажмите на карточку — откроется паспорт проекта.`
+        )}
+      />
 
       <section className="section">
         <div className="container">

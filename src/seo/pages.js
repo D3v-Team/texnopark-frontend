@@ -166,21 +166,21 @@ export const innovationProjectSeo = (p) => {
   };
 };
 
-/** /innox/loyiha/:n — 2026 yil InnoX 1-mavsum loyihasi */
+/** /yonalishlar/tanlovlar/loyiha/21–46 — planshet asosidagi loyiha (InnoX 1-mavsum) */
 export const innoxProjectSeo = (p) => {
-  const path = `/innox/loyiha/${p.n}`;
+  const path = `/yonalishlar/tanlovlar/loyiha/${p.n}`;
   const who = p.author ? `${p.author}. ` : '';
   return {
     path,
     title: {
-      lat: `${p.title.lat} — InnoX 1-mavsum | Guliston texnoparki`,
-      cyr: p.title.cyr && `${p.title.cyr} — InnoX 1-мавсум | Гулистон технопарки`,
-      ru: `${p.title.ru} — InnoX, 1-й сезон | Технопарк Гулистан`,
+      lat: `${p.title.lat} — startap loyiha | Guliston texnoparki`,
+      cyr: p.title.cyr && `${p.title.cyr} — стартап лойиҳа | Гулистон технопарки`,
+      ru: `${p.title.ru} — стартап-проект | Технопарк Гулистан`,
     },
-    description: { lat: `InnoX 2026, 1-mavsum loyihasi. ${who}${p.goal.lat}`, ru: `Проект 1-го сезона InnoX 2026. ${who}${p.goal.lat}` },
+    description: { lat: `${who}${p.goal.lat}`, ru: `${who}${p.goal.lat}` },
     h1: p.title,
     type: 'article',
-    crumbs: [{ name: 'InnoX', path: '/innox' }, { name: p.title, path }],
+    crumbs: [CRUMB.dirs, dirCrumb('tanlovlar'), { name: p.title, path }],
   };
 };
 

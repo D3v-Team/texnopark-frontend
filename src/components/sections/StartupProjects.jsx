@@ -9,22 +9,25 @@ import { CONTEST_INFO, PROJECTS_2026, PROJECT_CATS } from '../../data/projects20
 import { ALL_STARTUPS, STARTUP_SOURCES, startupsTotal } from '../../data/startups2026';
 
 /* ───────── Umumiy statistika ───────── */
-function Summary() {
+function Summary({ items }) {
   const { t, lang } = useLang();
-  const total = startupsTotal(PROJECTS_2026); // smeta bosqichlari — faqat tanlov loyihalari bo'yicha
-  const allTotal = startupsTotal(ALL_STARTUPS);
-  const innoxCount = ALL_STARTUPS.filter((p) => p.source === 'innox').length;
-  const submitted = PROJECTS_2026.filter((p) => p.contest).length;
-  const fundings = PROJECTS_2026.map((p) => p.funding);
-  const stages = [0, 1, 2].map((i) => PROJECTS_2026.reduce((a, p) => a + (p.stageAmounts[i] || 0), 0));
+  const contest = items.filter((p) => p.stageAmounts); // smeta bosqichlari — tanlov pasportlari bo'yicha
+  const total = startupsTotal(contest);
+  const allTotal = startupsTotal(items);
+  const innoxCount = items.filter((p) => p.source === 'innox').length;
+  const submitted = items.filter((p) => p.contest).length;
+  const fundings = contest.map((p) => p.funding);
+  const stages = [0, 1, 2].map((i) => contest.reduce((a, p) => a + (p.stageAmounts[i] || 0), 0));
   const byCat = PROJECT_CATS.map((c) => {
-    const list = ALL_STARTUPS.filter((p) => p.cat === c.id);
+    const list = items.filter((p) => p.cat === c.id);
     return { ...c, count: list.length, sum: startupsTotal(list) };
   }).filter((c) => c.count > 0);
   const facts = [
-    { v: ALL_STARTUPS.length, l: L('стартап лойиҳа', 'стартап-проектов') },
+    { v: items.length, l: L('стартап лойиҳа', 'стартап-проектов') },
     { v: submitted, l: L('«Bo‘lajak olim» танловига топширилди', 'подано на конкурс «Bo‘lajak olim»') },
-    { v: innoxCount, l: L('InnoX 2026 · 1-мавсум лойиҳаси', 'проектов InnoX 2026 · 1-й сезон') },
+    innoxCount
+      ? { v: innoxCount, l: L('InnoX 2026 · 1-мавсум лойиҳаси', 'проектов InnoX 2026 · 1-й сезон') }
+      : { v: fmt(allTotal / (items.length || 1), lang), u: MLN, l: L('ўртача бир лойиҳага', 'в среднем на проект') },
     { v: fmt(allTotal, lang), u: MLN, l: L('жами сўралган маблағ', 'общая запрашиваемая сумма') },
   ];
   return (
@@ -45,7 +48,7 @@ function Summary() {
           <div className="text-xs font-semibold uppercase tracking-[0.14em] text-slate-400">{t(L('Соҳалар бўйича тақсимот', 'Распределение по отраслям'))}</div>
           <div className="mt-4 flex h-3 overflow-hidden rounded-full">
             {byCat.map((c) => (
-              <span key={c.id} style={{ width: `${(c.count / ALL_STARTUPS.length) * 100}%`, background: c.color }} title={t(c.label)} />
+              <span key={c.id} style={{ width: `${(c.count / items.length) * 100}%`, background: c.color }} title={t(c.label)} />
             ))}
           </div>
           <ul className="mt-5 grid gap-2.5 sm:grid-cols-2">
@@ -62,6 +65,7 @@ function Summary() {
             ))}
           </ul>
         </div>
+        {contest.length > 0 && (
         <div className="card p-6">
           <div className="text-xs font-semibold uppercase tracking-[0.14em] text-slate-400">{t(L('«Bo‘lajak olim» лойиҳалари: смета босқичлари', '«Bo‘lajak olim»: этапы сметы'))}</div>
           <ul className="mt-4 grid gap-3">
@@ -90,16 +94,18 @@ function Summary() {
             <span>{t(L('Бажариш: 2027 йил', 'Реализация: 2027 год'))}</span>
           </div>
         </div>
+        )}
       </div>
     </div>
   );
 }
 
 /* ───────── Topshirilganlar ro'yxati ───────── */
-function SubmissionTable() {
+function SubmissionTable({ items }) {
   const navigate = useNavigate();
   const { t, lang } = useLang();
-  const rows = PROJECTS_2026.filter((p) => p.contest).sort((a, b) => a.contest.no - b.contest.no);
+  const rows = items;
+  const contestName = (p) => (p.contest ? `«${p.contest.name}»` : p.source === 'innox' ? '«InnoX»' : '—');
   return (
     <div className="overflow-hidden rounded-3xl border border-white/[0.08]">
       <div className="no-scrollbar overflow-x-auto" data-lenis-prevent>
@@ -116,15 +122,15 @@ function SubmissionTable() {
           </thead>
           <tbody className="divide-y divide-white/[0.05]">
             {rows.map((p) => (
-              <tr key={p.id} className="cursor-pointer bg-ink-900/40 transition hover:bg-white/[0.04]" onClick={() => navigate(projectHref(p))}>
-                <td className="px-4 py-3 text-slate-500">{p.contest.no}</td>
-                <td className="px-4 py-3 font-medium text-white">{lang === 'cyr' ? t({ lat: p.leader }) : p.leader}</td>
+              <tr key={p.key} className="cursor-pointer bg-ink-900/40 transition hover:bg-white/[0.04]" onClick={() => navigate(p.href)}>
+                <td className="px-4 py-3 text-slate-500">{p.n}</td>
+                <td className="px-4 py-3 font-medium text-white">{p.leader ? (lang === 'cyr' ? t({ lat: p.leader }) : p.leader) : <span className="font-normal text-slate-400">{p.org ? t(p.org) : '—'}</span>}</td>
                 <td className="max-w-[320px] px-4 py-3 text-slate-300">
                   <span className="line-clamp-2">{t(p.title)}</span>
                 </td>
-                <td className="px-4 py-3 text-slate-300">«{p.contest.name}»</td>
-                <td className="px-4 py-3 text-slate-300">{p.contest.date}</td>
-                <td className="px-4 py-3 font-mono text-cyanx-300">{p.contest.app}</td>
+                <td className="whitespace-nowrap px-4 py-3 text-slate-300">{contestName(p)}</td>
+                <td className="px-4 py-3 text-slate-300">{p.contest?.date || '—'}</td>
+                <td className="px-4 py-3 font-mono text-cyanx-300">{p.contest?.app || <span className="font-sans text-slate-600">—</span>}</td>
               </tr>
             ))}
           </tbody>
@@ -135,7 +141,12 @@ function SubmissionTable() {
 }
 
 /* ───────── Asosiy bo'lim ───────── */
-export default function StartupProjects() {
+/**
+ * 2026 yil startap loyihalari ro'yxati (kartochkalar + topshirilganlar jadvali).
+ *   02 (Tanlovlar) — barcha 46 ta loyiha;  03 (InnoX) — «Bo‘lajak olim»ga topshirilgan 19 ta (InnoX 1-mavsum).
+ * `items` — ko'rsatiladigan loyihalar; `id`, `eyebrow`, `title`, `text` — bo'lim sarlavhasi.
+ */
+export default function StartupProjects({ items = ALL_STARTUPS, id = 'loyihalar', eyebrow, title, text }) {
   const { t, lang } = useLang();
   const [params] = useSearchParams();
   const [source, setSource] = useState('all');
@@ -143,7 +154,8 @@ export default function StartupProjects() {
   const [q, setQ] = useState('');
   const [sort, setSort] = useState('n');
   const legacy = PROJECTS_2026.find((p) => p.id === params.get('loyiha'));
-  const bySource = useMemo(() => ALL_STARTUPS.filter((p) => source === 'all' || p.source === source), [source]);
+  const sources = Object.entries(STARTUP_SOURCES).filter(([sid]) => items.some((p) => p.source === sid));
+  const bySource = useMemo(() => items.filter((p) => source === 'all' || p.source === source), [items, source]);
   const cats = PROJECT_CATS.filter((c) => bySource.some((p) => p.cat === c.id));
   const list = useMemo(() => {
     const needle = q.trim().toLowerCase();
@@ -160,19 +172,19 @@ export default function StartupProjects() {
   if (legacy) return <Navigate to={projectHref(legacy)} replace />;
 
   return (
-    <section id="loyihalar" className="section scroll-mt-24">
+    <section id={id} className="section scroll-mt-24">
       <div className="container">
         <SectionHead
-          eyebrow={L('2026 йил · «Bo‘lajak olim» танлови ва InnoX 1-мавсум', '2026 · конкурс «Bo‘lajak olim» и 1-й сезон InnoX')}
-          title={L(`2026 йил: ${ALL_STARTUPS.length} та стартап лойиҳа`, `2026 год: ${ALL_STARTUPS.length} стартап-проектов`)}
-          text={L(
+          eyebrow={eyebrow || L('2026 йил · «Bo‘lajak olim» танлови ва InnoX 1-мавсум', '2026 · конкурс «Bo‘lajak olim» и 1-й сезон InnoX')}
+          title={title || L(`2026 йил: ${items.length} та стартап лойиҳа`, `2026 год: ${items.length} стартап-проектов`)}
+          text={text || L(
             `«Bo‘lajak olim» танловига тайёрланган ${PROJECTS_2026.length} та лойиҳа ва InnoX 2026 · 1-мавсум иштирокчиларининг ${ALL_STARTUPS.length - PROJECTS_2026.length} та лойиҳаси: мақсад, кутилаётган натижалар, маблағ. Карточкани босинг — лойиҳа саҳифаси очилади.`,
             `${PROJECTS_2026.length} проектов к конкурсу «Bo‘lajak olim» и ${ALL_STARTUPS.length - PROJECTS_2026.length} проектов участников 1-го сезона InnoX 2026: цель, ожидаемые результаты, сумма. Нажмите на карточку — откроется страница проекта.`
           )}
         />
         <Reveal delay={0.1}>
           <div className="mt-10">
-            <Summary />
+            <Summary items={items} />
           </div>
         </Reveal>
 
@@ -196,19 +208,21 @@ export default function StartupProjects() {
               <ArrowDownWideNarrow className="h-4 w-4" />
               {sort === 'n' ? t(L('Тартиб рақами бўйича', 'По номеру')) : t(L('Маблағ бўйича', 'По сумме'))}
             </button>
-            <div className="no-scrollbar -mx-1 flex gap-2 overflow-x-auto px-1 lg:col-span-2">
-              <button type="button" className="chip shrink-0" data-active={source === 'all'} onClick={() => pickSource('all')}>
-                {t(L('Барча лойиҳалар', 'Все проекты'))}
-                <span className="rounded-full bg-white/10 px-1.5 text-[11px]">{ALL_STARTUPS.length}</span>
-              </button>
-              {Object.entries(STARTUP_SOURCES).map(([id, s]) => (
-                <button key={id} type="button" className="chip shrink-0" data-active={source === id} onClick={() => pickSource(id)}>
-                  <span className="h-2 w-2 rounded-full" style={{ background: s.color }} />
-                  {t(s.label)}
-                  <span className="rounded-full bg-white/10 px-1.5 text-[11px]">{ALL_STARTUPS.filter((p) => p.source === id).length}</span>
+            {sources.length > 1 && (
+              <div className="no-scrollbar -mx-1 flex gap-2 overflow-x-auto px-1 lg:col-span-2">
+                <button type="button" className="chip shrink-0" data-active={source === 'all'} onClick={() => pickSource('all')}>
+                  {t(L('Барча лойиҳалар', 'Все проекты'))}
+                  <span className="rounded-full bg-white/10 px-1.5 text-[11px]">{items.length}</span>
                 </button>
-              ))}
-            </div>
+                {sources.map(([sid, s]) => (
+                  <button key={sid} type="button" className="chip shrink-0" data-active={source === sid} onClick={() => pickSource(sid)}>
+                    <span className="h-2 w-2 rounded-full" style={{ background: s.color }} />
+                    {t(s.label)}
+                    <span className="rounded-full bg-white/10 px-1.5 text-[11px]">{items.filter((p) => p.source === sid).length}</span>
+                  </button>
+                ))}
+              </div>
+            )}
             <div className="no-scrollbar -mx-1 flex gap-2 overflow-x-auto px-1 lg:col-span-2">
               <button type="button" className="chip shrink-0" data-active={cat === 'all'} onClick={() => setCat('all')}>
                 {t(L('Барча йўналишлар', 'Все направления'))}
@@ -245,14 +259,21 @@ export default function StartupProjects() {
           <SectionHead
             eyebrow={L('«Guliston» ёшлар технопарки', 'Молодёжный технопарк «Guliston»')}
             title={L('Танловга топширилганлар рўйхати', 'Список поданных на конкурс')}
-            text={L(
-              `«Bo‘lajak olim» танловига ${PROJECTS_2026.filter((p) => p.contest).length} та лойиҳа топширилди. Қаторни босинг — лойиҳа паспорти очилади.`,
-              `На конкурс «Bo‘lajak olim» подано ${PROJECTS_2026.filter((p) => p.contest).length} проектов. Нажмите на строку — откроется паспорт проекта.`
-            )}
+            text={
+              items.some((p) => p.source === 'innox')
+                ? L(
+                    `Рўйхатда ${items.length} та лойиҳа: ${items.filter((p) => p.contest).length} таси «Bo‘lajak olim» танловига топширилган, ${items.filter((p) => p.source === 'innox').length} таси — InnoX 1-мавсум лойиҳалари. Қаторни босинг — лойиҳа паспорти очилади.`,
+                    `В списке ${items.length} проектов: ${items.filter((p) => p.contest).length} поданы на конкурс «Bo‘lajak olim», ${items.filter((p) => p.source === 'innox').length} — проекты 1-го сезона InnoX. Нажмите на строку — откроется паспорт проекта.`
+                  )
+                : L(
+                    `«Bo‘lajak olim» танловига ${items.filter((p) => p.contest).length} та лойиҳа топширилди. Қаторни босинг — лойиҳа паспорти очилади.`,
+                    `На конкурс «Bo‘lajak olim» подано ${items.filter((p) => p.contest).length} проектов. Нажмите на строку — откроется паспорт проекта.`
+                  )
+            }
           />
           <Reveal delay={0.1}>
             <div className="mt-8">
-              <SubmissionTable />
+              <SubmissionTable items={items} />
             </div>
           </Reveal>
           <p className="mt-4 text-xs leading-relaxed text-slate-500">

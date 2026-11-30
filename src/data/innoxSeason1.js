@@ -4,8 +4,13 @@ import { L } from '../i18n/LangContext';
  * 3-yo'nalish «InnoX»: 2026 yil InnoX 1-mavsum ishtirokchilari va loyihalari.
  * Manba: «InnoX 5 Mavsum» arxivi — ishtirokchilarning loyiha plakatlari (planshetlar, .ppt/.pptx/.pdf).
  * Telefon raqamlari va e-mail manzillar ataylab kiritilmagan — aloqa texnopark orqali.
+ * `image` — planshetdagi rasmlardan yig'ilgan kollaj (public/media/loyihalar/p21–p46.jpg).
  * Matnlar {lat} — o'zbek lotin (asl), kirill avtomatik; rus tilida faqat nomlar tarjima qilingan.
  * `funding` — plakatda ko'rsatilgan so'ralgan / ajratilgan mablag' (mln so'm), ko'rsatilmagan bo'lsa null.
+ * `n` — umumiy 2026 ro'yxatidagi raqam: «Bo‘lajak olim» loyihalaridan keyin davom etadi (21–46).
+ * `cat` — PROJECT_CATS (projects2026.js) dagi yo'nalish.
+ * `stages` — planshetdagi smeta bosqichlari (mln so'm): inventar va texnika / ehtiyot qism va xomashyo / boshqa xarajatlar.
+ * `stagesNamed` — bosqich nomlari boshqacha bo'lgan smeta; `deadline`, `region`, `consumers` — planshetdagi qo'shimcha ma'lumot.
  */
 export const INNOX_SEASON = {
   year: 2026,
@@ -13,15 +18,6 @@ export const INNOX_SEASON = {
   title: L('2026 йил InnoX 1-мавсум иштирокчилари ва лойиҳалари', 'Участники и проекты 1-го сезона InnoX 2026'),
 };
 
-export const SEASON_CATS = [
-  { id: 'energy', label: L('Энергетика ва қуёш', 'Энергетика и солнце'), color: '#3FE0F5', icon: 'Sun' },
-  { id: 'eco', label: L('Экология ва қайта ишлаш', 'Экология и переработка'), color: '#34d399', icon: 'Sprout' },
-  { id: 'agro', label: L('Агро ва озиқ-овқат', 'Агро и продукты питания'), color: '#4FE08A', icon: 'Wheat' },
-  { id: 'health', label: L('Соғлиқ ва фармацевтика', 'Здоровье и фармацевтика'), color: '#f472b6', icon: 'Stethoscope' },
-  { id: 'it', label: L('IT ва рақамли хизматлар', 'IT и цифровые сервисы'), color: '#a78bfa', icon: 'Monitor' },
-  { id: 'edu', label: L('Таълим', 'Образование'), color: '#FFC24D', icon: 'GraduationCap' },
-  { id: 'culture', label: L('Маданият ва дизайн', 'Культура и дизайн'), color: '#ff9f43', icon: 'Shirt' },
-];
 
 const GULDU = { lat: 'Guliston davlat universiteti' };
 const GDPI = { lat: 'Guliston davlat pedagogika instituti' };
@@ -30,12 +26,15 @@ const dept = (org, d) => ({ lat: `${org.lat}, ${d}` });
 
 export const SEASON_PROJECTS = [
   {
-    n: 1,
+    n: 21,
+    image: '/media/loyihalar/p21.jpg',
     cat: 'energy',
     title: { lat: 'MTD Refrigerator — quyosh energiyasida ishlaydigan muzlatgich', cyr: 'MTD Refrigerator — қуёш энергиясида ишлайдиган музлатгич', ru: 'MTD Refrigerator — холодильник на солнечной энергии' },
     author: 'Firmamatov Muhammadqodir',
     org: dept(GULDU, 'Fizika kafedrasi'),
     funding: 200,
+    stages: [75, 75, 50],
+    deadline: { lat: '2025 yil' },
     goal: { lat: 'Quyosh energiyasi bilan ishlaydigan muzlatgich ishlab chiqarish hamda muzlatgich ehtiyot qismlarini tayyorlab sotishni yo‘lga qo‘yish.' },
     results: [
       { lat: 'Muzlatgich bilan birga uning ehtiyot qismlarini ham ishlab chiqarib sotish.' },
@@ -44,12 +43,15 @@ export const SEASON_PROJECTS = [
     ],
   },
   {
-    n: 2,
+    n: 22,
+    image: '/media/loyihalar/p22.jpg',
     cat: 'edu',
     title: { lat: '3D printerda odam organlari maketlarini yaratish', ru: 'Макеты органов человека на 3D-принтере' },
     author: 'Qurbonova Gulsanam Oybek qizi',
     org: GDPI,
     funding: 400,
+    stages: [75, 75, 50],
+    deadline: { lat: '2025 yil' },
     goal: { lat: 'Maktab, litsey, texnikum va oliy ta’lim muassasalaridagi anatomiya darslarini 3D bosma organ maketlari yordamida osonlashtirish va ko‘rgazmali qilish.' },
     results: [
       { lat: 'O‘zbekistonda 10 mingga yaqin maktab, 47 ta jamoat salomatligi texnikumi va 210 ta oliy ta’lim muassasasi bor — ulardan 5% i (512 ta tashkilot) mijoz bo‘lishi mumkin.' },
@@ -57,12 +59,15 @@ export const SEASON_PROJECTS = [
     ],
   },
   {
-    n: 3,
+    n: 23,
+    image: '/media/loyihalar/p23.jpg',
     cat: 'it',
     title: { lat: 'Fast Cafe — kafe va restoranlarga oldindan buyurtma berish tizimi', cyr: 'Fast Cafe — кафе ва ресторанларга олдиндан буюртма бериш тизими', ru: 'Fast Cafe — система предзаказа в кафе и ресторанах' },
     author: 'Obloqulov Nurullojon',
     org: GULDU,
     funding: 500,
+    stages: [75, 75, 50],
+    deadline: { lat: '2025 yil' },
     goal: { lat: 'Mijozlarga istalgan kafe yoki restoranga oldindan buyurtma berish va joy band qilish imkonini berish; avtomatlashtirilgan tizim orqali tezkor xizmat ko‘rsatish.' },
     results: [
       { lat: 'Mijoz veb-sayt, Telegram-bot yoki ilova orqali to‘g‘ridan-to‘g‘ri oshpazga buyurtma beradi.' },
@@ -70,12 +75,15 @@ export const SEASON_PROJECTS = [
     ],
   },
   {
-    n: 4,
+    n: 24,
+    image: '/media/loyihalar/p24.jpg',
     cat: 'health',
     title: { lat: 'Tuxum po‘chog‘idan tabiiy kalsiy tayyorlash', ru: 'Натуральный кальций из яичной скорлупы' },
     author: 'Qazaqova Sarvinoz',
     org: null,
     funding: 500,
+    stages: [80, 100, 124],
+    deadline: { lat: '2025 yil' },
     goal: { lat: 'Tuxum po‘chog‘idagi kalsiy karbonatni qayta ishlab, undan tabiiy kalsiy manbai sifatida foydalanish.' },
     results: [
       { lat: 'Tuxum po‘chog‘i kalsiy, magniy, fosfor kabi minerallarga boy — suyak, tish va yurak faoliyati uchun foydali.' },
@@ -84,13 +92,15 @@ export const SEASON_PROJECTS = [
     ],
   },
   {
-    n: 5,
-    cat: 'agro',
-    cat02: 'food', // 02-yo'nalishdagi umumiy ro'yxatda «Oziq-ovqat»
+    n: 25,
+    image: '/media/loyihalar/p25.jpg',
+    cat: 'food',
     title: { lat: 'Mevalardan tabiiy va sog‘lom batonlar ishlab chiqarish', ru: 'Натуральные фруктовые батончики без сахара' },
     author: 'Xayrullayeva Shahzoda',
     org: dept(GULDU, 'Oziq-ovqat kafedrasi'),
     funding: 350,
+    stages: [116, 116, 116],
+    deadline: { lat: '2025 yil' },
     goal: { lat: 'Quritilgan meva va yong‘oqlardan shakar qo‘shmasdan tabiiy, sog‘lom batonlar ishlab chiqarish va ekologik qadoqlash orqali atrof-muhitni asrash.' },
     results: [
       { lat: 'Parhezbop, yengil va tezkor nonushta uchun tabiiy mahsulot.' },
@@ -99,12 +109,14 @@ export const SEASON_PROJECTS = [
     ],
   },
   {
-    n: 6,
+    n: 26,
+    image: '/media/loyihalar/p26.jpg',
     cat: 'health',
     title: { lat: 'Antifume — tamaki tutunini yutib oluvchi qurilma', ru: 'Antifume — устройство, поглощающее табачный дым' },
     author: 'Rabbimov Oybek',
     org: GULDU,
     funding: 1000,
+    deadline: { lat: '2025 yil' },
     goal: { lat: 'Tamakidan chiqayotgan birlamchi va ikkilamchi tutunni o‘ziga yutib oluvchi qurilma — chekuvchilar yonidagi odamlarni, ayniqsa bolalarni ikkilamchi tutundan himoya qilish.' },
     results: [
       { lat: 'Bozorda to‘g‘ridan-to‘g‘ri raqobatchisi yo‘q.' },
@@ -113,12 +125,15 @@ export const SEASON_PROJECTS = [
     ],
   },
   {
-    n: 7,
+    n: 27,
+    image: '/media/loyihalar/p27.jpg',
     cat: 'culture',
     title: { lat: 'Lace Art — ip va mixlardan san’at asarlari', cyr: 'Lace Art — ип ва михлардан санъат асарлари', ru: 'Lace Art — картины из нитей и гвоздей' },
     author: 'Shokirova Sitora',
     org: dept(GULDU, 'Axborot kafedrasi'),
     funding: 350,
+    stages: [80, 100, 134],
+    deadline: { lat: '2025 yil' },
     goal: { lat: 'Yog‘och taxta, mix va rangli iplardan san’at asarlari yaratish — bu jarayon stressni kamaytiradi, ruhiy holatni yaxshilaydi va ijodiy fikrlashni rivojlantiradi.' },
     results: [
       { lat: 'Tasvir yoki shakl tanlanadi: yulduz, yurak, hayvonlar, geometrik shakllar.' },
@@ -127,12 +142,15 @@ export const SEASON_PROJECTS = [
     ],
   },
   {
-    n: 8,
+    n: 28,
+    image: '/media/loyihalar/p28.jpg',
     cat: 'health',
     title: { lat: 'Radiola o‘simligini yetishtirib, farmatsevtikaga yo‘naltirish', ru: 'Выращивание родиолы для фармацевтики' },
     author: 'Abdulhaqova Zulfiya Abdusolihovna',
     org: dept(GDPI, 'Kimyo kafedrasi'),
     funding: 403,
+    stages: [20, 173, 58],
+    deadline: { lat: '2025 yil' },
     goal: { lat: 'O‘simlik tarkibidagi 140 dan ortiq faol moddadan foydalanib, 40 ga yaqin kasallikka qarshi qo‘llaniladigan dori preparatlarini tayyorlash.' },
     results: [
       { lat: 'Qishloq xo‘jaligi, farmatsevtika va eksportda yangi imkoniyatlar.' },
@@ -141,7 +159,8 @@ export const SEASON_PROJECTS = [
     ],
   },
   {
-    n: 9,
+    n: 29,
+    image: '/media/loyihalar/p29.jpg',
     cat: 'edu',
     title: { lat: 'Huquqiy savodxonlikni raqamlashtirish — o‘yin ilovasi', ru: 'Цифровая правовая грамотность — игровое приложение' },
     author: 'Sharifova Adiba',
@@ -156,12 +175,15 @@ export const SEASON_PROJECTS = [
     ],
   },
   {
-    n: 10,
+    n: 30,
+    image: '/media/loyihalar/p30.jpg',
     cat: 'energy',
     title: { lat: 'Ko‘chma quyosh fotoelektr stansiyasi', ru: 'Мобильная солнечная фотоэлектростанция' },
     author: 'Avazov Sunnatbek O‘ktam o‘g‘li',
     org: dept(GULDU, 'Fizika kafedrasi'),
     funding: 200,
+    stages: [75, 75, 50],
+    deadline: { lat: '2025 yil' },
     goal: { lat: 'Fermer va baliqchilik xo‘jaliklari, qurilish maydonlari va dala hovlilarni elektr energiyasi bilan ta’minlash.' },
     results: [
       { lat: 'Elektr energiyasida mustaqillik va favqulodda vaziyatlar uchun zaxira manba.' },
@@ -170,12 +192,15 @@ export const SEASON_PROJECTS = [
     ],
   },
   {
-    n: 11,
+    n: 31,
+    image: '/media/loyihalar/p31.jpg',
     cat: 'it',
     title: { lat: '«Innoshop» onlayn platformasi', ru: 'Онлайн-платформа «Innoshop»' },
     author: 'Suvonqulova Zarinabonu Akmalovna',
     org: GULDU,
     funding: 216.6,
+    deadline: { lat: '20.02.2025 – 20.02.2026' },
+    region: { lat: 'Guliston shahri' },
     goal: { lat: '«Innoshop» onlayn platformasini ishlab chiqish, sinovdan o‘tkazish va respublika bo‘ylab keng joriy etish.' },
     results: [
       { lat: 'Loyiha uchun kerakli jihozlar va maxsus joy tayyorlash.' },
@@ -185,12 +210,15 @@ export const SEASON_PROJECTS = [
     ],
   },
   {
-    n: 12,
+    n: 32,
+    image: '/media/loyihalar/p32.jpg',
     cat: 'eco',
     title: { lat: 'Nurli jilva — ishdan chiqqan LED chiroqlarni qayta ishlash', ru: 'Nurli jilva — переработка отслуживших LED-ламп' },
     author: 'Xabibullayeva Muxlisa Xayrullo qizi',
     org: dept(GULDU, 'Matematika kafedrasi'),
     funding: 300,
+    stages: [100, 100, 100],
+    deadline: { lat: '2025 yil' },
     goal: { lat: 'Ishdan chiqqan LED chiroqlarni qayta ishlash va ulardan qayta foydalanish.' },
     results: [
       { lat: 'Respublikada 300 ga yaqin qayta ishlash korxonasi bor, lekin LED chiqindilariga ixtisoslashgani kam.' },
@@ -199,12 +227,15 @@ export const SEASON_PROJECTS = [
     ],
   },
   {
-    n: 13,
+    n: 33,
+    image: '/media/loyihalar/p33.jpg',
     cat: 'culture',
     title: { lat: 'O‘zbek milliy an’analari va kiyimlarini dunyoga taqdim etuvchi onlayn platforma', ru: 'Онлайн-платформа узбекских национальных традиций и одежды' },
     author: 'Fayziev Elbek',
     org: GULDU,
     funding: 600,
+    stages: [75, 75, 50],
+    deadline: { lat: '2025 yil' },
     goal: { lat: 'Hunarmandlarga milliy kiyim va mahsulotlarini kengroq auditoriyaga taqdim etish imkonini berish, an’anaviy san’at va madaniy merosni saqlash.' },
     results: [
       { lat: 'Platformani boshqa mamlakatlarga chiqarish va milliy kiyimlarni dunyoga tanishtirish.' },
@@ -213,12 +244,15 @@ export const SEASON_PROJECTS = [
     ],
   },
   {
-    n: 14,
+    n: 34,
+    image: '/media/loyihalar/p34.jpg',
     cat: 'edu',
     title: { lat: 'Sun’iy vulqon — o‘quv tajriba to‘plami', ru: 'Искусственный вулкан — учебный набор для опытов' },
     author: 'Tirkashova Sevinch',
     org: GULDU,
     funding: 485,
+    stages: [100, 100, 285],
+    deadline: { lat: '2025 yil' },
     goal: { lat: 'Sun’iy vulqon orqali vulqonlar faoliyati va ichki tuzilishini ko‘rsatish — kimyo va fizika asoslarini o‘rganish uchun ham foydali tajriba.' },
     results: [
       { lat: 'O‘quvchi va talabalar geologiya va vulqonlar haqidagi ilmiy tushunchalarni amalda o‘rganadi.' },
@@ -227,12 +261,15 @@ export const SEASON_PROJECTS = [
     ],
   },
   {
-    n: 15,
+    n: 35,
+    image: '/media/loyihalar/p35.jpg',
     cat: 'it',
     title: { lat: '«InfoU» — universitetlar, grantlar va stipendiyalar ilovasi', ru: '«InfoU» — приложение о вузах, грантах и стипендиях' },
     author: 'Abduqayumova Madina',
     org: null,
     funding: 250,
+    stages: [100, 200, 285],
+    deadline: { lat: '2025 yil' },
     goal: { lat: 'Talaba va magistrlar uchun dunyo universitetlari, grantlar, stipendiyalar va ariza berish jarayonlari haqidagi ma’lumotni bitta qulay ilovada jamlash.' },
     results: [
       { lat: 'Sohangizni yozasiz — ilova O‘zbekiston va jahondagi mos universitetlarni tavsiya qiladi.' },
@@ -241,12 +278,15 @@ export const SEASON_PROJECTS = [
     ],
   },
   {
-    n: 16,
+    n: 36,
+    image: '/media/loyihalar/p36.jpg',
     cat: 'energy',
     title: { lat: 'Shaffof quyosh paneli', ru: 'Прозрачная солнечная панель' },
     author: 'Yusupov Nurbek',
     org: dept(GULDU, 'Fizika kafedrasi'),
     funding: 400,
+    stages: [200, 100, 100],
+    deadline: { lat: '2025 yil' },
     goal: { lat: 'Deraza, svetofor va hatto smartfon ekranlariga o‘rnatiladigan shaffof panellar orqali quyosh energiyasidan foydalanish.' },
     results: [
       { lat: 'Panellar deraza, svetofor va ekranlarga muammosiz birlashtiriladi.' },
@@ -255,22 +295,28 @@ export const SEASON_PROJECTS = [
     ],
   },
   {
-    n: 17,
+    n: 37,
+    image: '/media/loyihalar/p37.jpg',
     cat: 'eco',
     title: { lat: 'Smart Lego — plastik chiqindilardan konstruktor o‘yinchoqlari', cyr: 'Smart Lego — пластик чиқиндилардан конструктор ўйинчоқлари', ru: 'Smart Lego — конструктор из переработанного пластика' },
     author: 'Bahromova Rayhona',
     org: dept(GULDU, 'Fizika kafedrasi'),
     funding: 160,
+    stages: [100, 30, 30],
+    deadline: { lat: '2025 yil' },
     goal: { lat: 'Plastik chiqindilarni qayta ishlash orqali Lego tipidagi o‘yinchoqlar ishlab chiqarish.' },
     results: [{ lat: 'Ekologik, ijtimoiy va iqtisodiy afzalliklar: plastik chiqindilar kamayadi, mahalliy o‘yinchoq ishlab chiqariladi.' }],
   },
   {
-    n: 18,
+    n: 38,
+    image: '/media/loyihalar/p38.jpg',
     cat: 'eco',
     title: { lat: 'Ofis qog‘ozlarini qayta ishlash', ru: 'Переработка офисной бумаги' },
     author: 'Xolmatova Ozoda',
     org: TEXNOPARK,
     funding: null,
+    region: { lat: 'Sirdaryo viloyati Yoshlar texnoparki' },
+    consumers: { lat: 'Arxiv tashkilotlari, fotolaboratoriyalar, OTMlar, maktablar, davlat tashkilotlari' },
     goal: { lat: 'Korxona, ta’lim muassasalari va tashkilotlarda ishlatilgan qog‘ozlarni yangi texnologiya orqali joyida tez va sifatli qayta ishlab, yangi qog‘oz olish.' },
     results: [
       { lat: 'Qog‘oz «binodan chiqmasdan» — joyida qayta ishlanadi.' },
@@ -284,12 +330,15 @@ export const SEASON_PROJECTS = [
     ],
   },
   {
-    n: 19,
+    n: 39,
+    image: '/media/loyihalar/p39.jpg',
     cat: 'eco',
     title: { lat: 'ECO SYSTEM — avtonom kanalizatsiya tizimi', ru: 'ECO SYSTEM — автономная канализационная система' },
     author: 'Xoliqov Qurbonali',
     org: TEXNOPARK,
     funding: null,
+    region: { lat: 'Sirdaryo viloyati, Xovos tumani' },
+    consumers: { lat: 'Chorvachilik va parrandachilik xo‘jaliklari, aholi uy xo‘jaliklari, ko‘p qavatli uylar, SNS boshqarmasi, «Toza hudud» DUK' },
     goal: { lat: 'Zamonaviy qurilmalar yordamida oqova suvlarni qayta ishlab, aholining suvga bo‘lgan ehtiyojini qondirish va atrof-muhit ifloslanishini oldini olish.' },
     results: [
       { lat: 'Ko‘p qavatli uylar atrofida ekologik muhit yaxshilanadi.' },
@@ -303,12 +352,15 @@ export const SEASON_PROJECTS = [
     ],
   },
   {
-    n: 20,
+    n: 40,
+    image: '/media/loyihalar/p40.jpg',
     cat: 'agro',
     title: { lat: 'BioDeposit — tuproqni yaxshilovchi sapropel o‘g‘iti', ru: 'BioDeposit — сапропелевое удобрение для почвы' },
     author: null,
     org: TEXNOPARK,
     funding: null,
+    region: { lat: 'Sirdaryo viloyati' },
+    consumers: { lat: 'Qishloq xo‘jaligi va bog‘dorchilik, farmatsevtika va kosmetologiya tashkilotlari' },
     goal: { lat: 'Sapropelni qazib olib, qayta ishlab, organik o‘g‘it holida iste’molchilarga yetkazish.' },
     results: [
       { lat: 'Unumdorligi past yerlarning hosildorligini oshiradi.' },
@@ -322,12 +374,15 @@ export const SEASON_PROJECTS = [
     ],
   },
   {
-    n: 21,
+    n: 41,
+    image: '/media/loyihalar/p41.jpg',
     cat: 'energy',
     title: { lat: 'Panel Cleaning Machine — quyosh panellarini tozalash mashinasi', cyr: 'Panel Cleaning Machine — қуёш панелларини тозалаш машинаси', ru: 'Panel Cleaning Machine — машина для очистки солнечных панелей' },
     author: null,
     org: TEXNOPARK,
     funding: 485.2,
+    region: { lat: 'Sirdaryo viloyati, Guliston shahri' },
+    consumers: { lat: 'Guliston davlat universiteti, davlat va nodavlat tashkilotlari hamda xo‘jaliklardagi quyosh panellari' },
     goal: { lat: 'Quyosh panellaridagi changlanish muammosini hal qilish: chang bosgan panellarda energiya ishlab chiqarish keskin kamayadi, tozalash mashinasi ularning samaradorligini tiklaydi.' },
     results: [
       { lat: 'Davlat va nodavlat tashkilotlari hamda xo‘jaliklardagi quyosh panellari uchun.' },
@@ -340,12 +395,14 @@ export const SEASON_PROJECTS = [
     ],
   },
   {
-    n: 22,
+    n: 42,
+    image: '/media/loyihalar/p42.jpg',
     cat: 'agro',
     title: { lat: 'Fizika yutuqlari asosidagi o‘simliklarni himoya qiluvchi vosita', ru: 'Средство защиты растений на основе достижений физики' },
     author: null,
     org: TEXNOPARK,
     funding: null,
+    region: { lat: 'Sirdaryo viloyatidagi ekin maydonlari va aholi tomorqalari' },
     goal: { lat: 'Turli yorug‘lik spektrlari yordamida zararkunanda hasharotlarni jalb qilib tutadigan, yarimo‘tkazgichli materiallar asosidagi qurilma — hosilni kimyoviy preparatlarsiz himoya qilish.' },
     results: [
       { lat: 'Ko‘sak qurtini tutish hajmi 180% ga ortadi.' },
@@ -359,12 +416,15 @@ export const SEASON_PROJECTS = [
     ],
   },
   {
-    n: 23,
+    n: 43,
+    image: '/media/loyihalar/p43.jpg',
     cat: 'agro',
     title: { lat: 'Organik chiqindilardan gumin kislotali o‘g‘itlar ishlab chiqarish', ru: 'Гуминовые удобрения из местных органических отходов' },
-    author: null,
+    author: 'Sevinch', // planshet fayli nomidan; familiyasi ko'rsatilmagan
     org: TEXNOPARK,
     funding: 300,
+    region: { lat: 'Sirdaryo viloyati Yoshlar texnoparki' },
+    consumers: { lat: 'Qishloq xo‘jaliklari hamda aholi tomorqa xo‘jaliklari' },
     goal: { lat: 'Mahalliy organik chiqindilar asosida gumin kislotali o‘g‘it ishlab chiqarib, qishloq xo‘jaligi va tomorqalarda tuproq unumdorligini yaxshilash va yuqori hosil olishga yordam berish.' },
     results: [
       { lat: 'Kimyoviy tarkibsiz organik o‘g‘it tuproq unumdorligini uzoq vaqt saqlaydi.' },
@@ -378,12 +438,16 @@ export const SEASON_PROJECTS = [
     ],
   },
   {
-    n: 24,
+    n: 44,
+    image: '/media/loyihalar/p44.jpg',
     cat: 'energy',
     title: { lat: 'Quyosh havo isituvchi kollektor ishlab chiqarish', ru: 'Производство солнечных воздушных коллекторов' },
-    author: null,
+    author: 'Otabek', // planshet fayli nomidan; familiyasi ko'rsatilmagan
     org: TEXNOPARK,
     funding: 245.9,
+    deadline: { lat: '1 yil' },
+    region: { lat: 'Sirdaryo yoshlar texnoparki' },
+    stagesNamed: [{ label: { lat: 'Xomashyoni to‘plash va sotib olish' }, sum: 38.9 }, { label: { lat: 'Ishlab chiqarish uskunalari' }, sum: 210.1 }, { label: { lat: 'Boshqa xarajatlar' }, sum: 23.6 }],
     goal: { lat: 'Quyosh energiyasi yordamida binolarni isitib, gaz va elektr energiyasi sarfini qisqartirish.' },
     results: [
       { lat: 'Gaz va elektr energiyasi sarfi kamayadi.' },
@@ -393,12 +457,15 @@ export const SEASON_PROJECTS = [
     facts: [{ k: L('Амалга ошириш муддати', 'Срок реализации'), v: { lat: '1 yil' } }],
   },
   {
-    n: 25,
+    n: 45,
+    image: '/media/loyihalar/p45.jpg',
     cat: 'health',
     title: { lat: 'L-intybus o‘simlik surtmasini amaliyotga joriy etish', ru: 'Растительная мазь L-intybus' },
-    author: null,
+    author: 'Sevinch', // planshet fayli nomidan; familiyasi ko'rsatilmagan
     org: null,
     funding: null,
+    region: { lat: 'Sirdaryo viloyati, Sirdaryo va Sayxunobod tumanlari' },
+    consumers: { lat: 'Farmatsevtika va kosmetika do‘konlari' },
     goal: { lat: 'Egzema va shunga o‘xshash teri kasalliklariga qarshi o‘simlik xomashyosidan tayyorlanadigan, tez, samarali va arzon surtma ishlab chiqarish.' },
     results: [
       { lat: 'Tabiiy xomashyodan tayyorlangan, nojo‘ya ta’siri kam mahsulot.' },
@@ -412,12 +479,15 @@ export const SEASON_PROJECTS = [
     ],
   },
   {
-    n: 26,
+    n: 46,
+    image: '/media/loyihalar/p46.jpg',
     cat: 'eco',
     title: { lat: 'Chiqindi plastik idishlardan 3D printer filamenti ishlab chiqarish', ru: 'Филамент для 3D-принтеров из пластиковых бутылок' },
     author: null,
     org: TEXNOPARK,
     funding: null,
+    region: { lat: 'Sirdaryo viloyati, Guliston shahri, 4-mavze' },
+    consumers: { lat: 'O‘zbekistondagi barcha 3D printer xizmatlari' },
     goal: { lat: 'O‘zbekistonda ilk bor 3D printer filamenti ishlab chiqarish zavodini tashkil etib, respublikadagi 3D printer xizmatlarini mahalliy mahsulot bilan ta’minlash.' },
     results: [
       { lat: 'Hozir filament chetdan qimmat narxda keltiriladi.' },
@@ -432,6 +502,5 @@ export const SEASON_PROJECTS = [
   },
 ];
 
-export const seasonCatOf = (id) => SEASON_CATS.find((c) => c.id === id);
-export const seasonHref = (p) => `/innox/loyiha/${p.n}`;
-export const seasonAuthors = SEASON_PROJECTS.reduce((a, p) => a + (p.team?.length || (p.author ? 1 : 0)), 0);
+/** Umumiy raqamlash: 1–20 — «Bo‘lajak olim», 21–46 — InnoX 1-mavsum; sahifalar bitta manzilda */
+export const seasonHref = (p) => `/yonalishlar/tanlovlar/loyiha/${p.n}`;

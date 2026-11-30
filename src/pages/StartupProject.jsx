@@ -1,25 +1,28 @@
-import { Link, Navigate, useParams } from 'react-router-dom';
-import { ArrowLeft, ArrowRight, CalendarDays, Coins, Hash, MapPin, Send, Timer, TrendingUp, User } from 'lucide-react';
+import { Link, useParams } from 'react-router-dom';
+import { CalendarDays, Coins, Hash, MapPin, Send, Timer, TrendingUp, User } from 'lucide-react';
 import { L, useLang } from '../i18n/LangContext';
 import { Badge, Button, Reveal, SectionHead, cx } from '../components/ui';
 import { Icon } from '../lib/icons';
 import Seo from '../components/Seo';
 import { startupProjectSeo } from '../seo/pages';
-import { MLN, PassportBody, ProjectCard, catOf, fmt, projectHref } from '../components/sections/projectParts';
+import { MLN, PassportBody, ProjectCard, catOf, fmt } from '../components/sections/projectParts';
 import { CONTEST_INFO, PROJECTS_2026 } from '../data/projects2026';
 import { ALL_STARTUPS } from '../data/startups2026';
+import InnoxProject, { ProjectNav } from './InnoxProject';
 
 export default function StartupProject() {
   const { n } = useParams();
   const { t, lang } = useLang();
   const idx = PROJECTS_2026.findIndex((p) => String(p.n) === String(n));
-  if (idx < 0) return <Navigate to="/yonalishlar/tanlovlar#loyihalar" replace />;
+  // 21–46 — planshet asosidagi loyihalar (InnoX 1-mavsum), sahifasi boshqacha
+  if (idx < 0) return <InnoxProject />;
 
   const p = PROJECTS_2026[idx];
   const c = catOf(p.cat);
-  const prev = PROJECTS_2026[(idx - 1 + PROJECTS_2026.length) % PROJECTS_2026.length];
-  const next = PROJECTS_2026[(idx + 1) % PROJECTS_2026.length];
-  const related = PROJECTS_2026.filter((x) => x.cat === p.cat && x.id !== p.id).slice(0, 4);
+  const all = ALL_STARTUPS.findIndex((x) => x.key === p.id);
+  const prev = ALL_STARTUPS[(all - 1 + ALL_STARTUPS.length) % ALL_STARTUPS.length];
+  const next = ALL_STARTUPS[(all + 1) % ALL_STARTUPS.length];
+  const related = ALL_STARTUPS.filter((x) => x.cat === p.cat && x.key !== p.id).slice(0, 4);
   const name = (s) => (lang === 'cyr' ? t({ lat: s }) : s);
   const stageTotal = p.stageAmounts.reduce((a, b) => a + b, 0);
 
@@ -63,7 +66,7 @@ export default function StartupProject() {
             <div>
               <Reveal>
                 <div className="flex flex-wrap items-center gap-2">
-                  <Badge tone="slate">№ {p.n} / {PROJECTS_2026.length}</Badge>
+                  <Badge tone="slate">№ {p.n} / {ALL_STARTUPS.length}</Badge>
                   <span className="inline-flex items-center gap-1.5 rounded-full border px-2.5 py-1 text-xs font-medium" style={{ color: c?.color, borderColor: `${c?.color}55`, background: `${c?.color}14` }}>
                     <Icon name={c?.icon} className="h-3.5 w-3.5" />
                     {t(c?.label)}
@@ -206,27 +209,7 @@ export default function StartupProject() {
       </section>
 
       {/* NAVIGATSIYA */}
-      <section className="pb-6">
-        <div className="container grid gap-3 sm:grid-cols-2">
-          {[prev, next].map((x, i) => (
-            <Link
-              key={x.id}
-              to={projectHref(x)}
-              className={cx('group flex items-center gap-4 rounded-3xl border border-white/[0.07] bg-white/[0.02] p-4 transition hover:border-white/20', i === 1 && 'sm:flex-row-reverse sm:text-right')}
-            >
-              <img src={x.image} alt="" loading="lazy" className="h-16 w-20 shrink-0 rounded-xl object-cover" />
-              <span className="min-w-0">
-                <span className="flex items-center gap-1 text-xs text-slate-500 sm:inline-flex">
-                  {i === 0 && <ArrowLeft className="h-3.5 w-3.5" />}
-                  № {x.n}
-                  {i === 1 && <ArrowRight className="h-3.5 w-3.5" />}
-                </span>
-                <span className="line-clamp-2 block text-sm font-semibold text-white">{t(x.title)}</span>
-              </span>
-            </Link>
-          ))}
-        </div>
-      </section>
+      <ProjectNav prev={prev} next={next} />
 
       {related.length > 0 && (
         <section className="section pt-10">
@@ -240,7 +223,7 @@ export default function StartupProject() {
             </div>
             <div className="mt-10 grid gap-4 sm:grid-cols-2 xl:grid-cols-4">
               {related.map((x) => (
-                <ProjectCard key={x.id} p={x} />
+                <ProjectCard key={x.key} p={x} />
               ))}
             </div>
           </div>
