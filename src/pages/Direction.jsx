@@ -10,6 +10,8 @@ import StartupProjects from '../components/sections/StartupProjects';
 import InnovationProjects from '../components/sections/InnovationProjects';
 import Residents from '../components/sections/Residents';
 import Vorislar from '../components/sections/Vorislar';
+import Registry2026 from '../components/sections/Registry2026';
+import { REGISTRY_COMPANIES, REGISTRY_STARTUPS } from '../data/registry2026';
 import { VORISLAR_WINNERS } from '../data/vorislar2026';
 import { ALL_STARTUPS } from '../data/startups2026';
 import { CtaBand } from '../components/sections/shared';
@@ -120,6 +122,13 @@ export default function Direction() {
                     <Link to="/yonalishlar/tanlovlar#loyihalar" className="flex items-center gap-2 rounded-full border border-[#f472b6]/50 bg-[#f472b6]/15 px-4 py-2 text-sm font-semibold text-white transition hover:bg-[#f472b6]/25">
                       <Target className="h-4 w-4" style={{ color: c }} />
                       {ALL_STARTUPS.length} {t(L('та стартап лойиҳа', 'стартап-проектов'))}
+                      <ArrowRight className="h-4 w-4" />
+                    </Link>
+                  )}
+                  {d.slug === 'tanlovlar' && (
+                    <Link to="/yonalishlar/tanlovlar#startaplar-2023-2026" className="flex items-center gap-2 rounded-full border border-white/15 bg-white/[0.06] px-4 py-2 text-sm font-semibold text-white transition hover:bg-white/[0.1]">
+                      <Target className="h-4 w-4" style={{ color: c }} />
+                      {t(L(`2023–2026: ${REGISTRY_STARTUPS.length} стартап · ${REGISTRY_COMPANIES.length} корхона`, `2023–2026: ${REGISTRY_STARTUPS.length} стартапов · ${REGISTRY_COMPANIES.length} предприятий`))}
                       <ArrowRight className="h-4 w-4" />
                     </Link>
                   )}
@@ -305,6 +314,7 @@ export default function Direction() {
       {/* 2-YO'NALISH: 2026 STARTAP LOYIHALARI */}
       {d.slug === 'yoshlar-kuni' && <Vorislar />}
       {d.slug === 'tanlovlar' && <StartupProjects />}
+      {d.slug === 'tanlovlar' && <Registry2026 />}
       {d.slug === 'ilm-fan' && <InnovationProjects />}
       {d.slug === 'tadbirkorlar' && <Residents />}
 

@@ -12,6 +12,7 @@ import { INNOX_FAQ, INNOX_STAGES } from '../data/innox';
 import { INNOX_SEASON, SEASON_PROJECTS } from '../data/innoxSeason1';
 import { ALL_STARTUPS, SEASON1_PARTICIPANTS } from '../data/startups2026';
 import { VORISLAR, VORISLAR_PARTICIPANTS, VORISLAR_WINNERS } from '../data/vorislar2026';
+import { REGISTRY_COMPANIES, REGISTRY_COMPANIES_TITLE, REGISTRY_STARTUPS, REGISTRY_STARTUPS_TITLE } from '../data/registry2026';
 import { SEO, directionSeo, innovationProjectSeo, innoxProjectSeo, residentSeo, startupProjectSeo } from './pages';
 
 /**
@@ -146,6 +147,8 @@ function directionPages() {
         h2: L(`2026 йил: ${ALL_STARTUPS.length} та стартап лойиҳа`, `2026 год: ${ALL_STARTUPS.length} стартап-проектов`),
         list: startupsList,
       });
+      blocks.push({ h2: REGISTRY_STARTUPS_TITLE, list: REGISTRY_STARTUPS.map((p) => item({ lat: p.title }, null, { lat: `${p.leader}, ${p.org}` })) });
+      blocks.push({ h2: REGISTRY_COMPANIES_TITLE, list: REGISTRY_COMPANIES.map((c) => item({ lat: c.name }, null, { lat: c.text.length > 240 ? `${c.text.slice(0, 237)}…` : c.text })) });
     }
     if (d.slug === 'ilm-fan') {
       blocks.push({
