@@ -483,7 +483,7 @@ export const SEASON_PROJECTS = [
     image: '/media/loyihalar/p46.jpg',
     cat: 'eco',
     title: { lat: 'Chiqindi plastik idishlardan 3D printer filamenti ishlab chiqarish', ru: 'Филамент для 3D-принтеров из пластиковых бутылок' },
-    author: null,
+    author: 'Alijonov Jasurbek Rustambek o‘g‘li', // «2023–2026 startaplar» ro'yxati: «Flament – PET lenta», Guliston yoshlar texnoparki
     org: TEXNOPARK,
     funding: null,
     region: { lat: 'Sirdaryo viloyati, Guliston shahri, 4-mavze' },
